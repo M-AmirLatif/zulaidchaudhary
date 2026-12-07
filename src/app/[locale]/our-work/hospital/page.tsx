@@ -128,9 +128,12 @@ export default function HospitalPage() {
               <span className="font-bold text-slate-900 text-[11px] block">Dr. Muhammad Zahid Abbas</span>
             </div>
             <div>
-              <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Verification / WhatsApp</span>
+              <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Verification / Helpline</span>
               <a href="https://wa.me/923016242067" target="_blank" rel="noopener noreferrer" className="font-mono font-bold text-[#005972] text-sm hover:underline block">
-                0301-6242067
+                WhatsApp: 0301-6242067
+              </a>
+              <a href="tel:+923021102682" className="font-mono font-bold text-emerald-700 text-xs hover:underline block">
+                Helpline: 0302-1102682
               </a>
               <span className="text-[10px] text-amber-700 font-semibold block">JazzCash: 0301-6242067 (Zulaid Chaudhary)</span>
               <span className="text-[10px] text-slate-400 block">Bank Account: Pending</span>

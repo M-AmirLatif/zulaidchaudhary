@@ -127,9 +127,12 @@ export default function ContactPage() {
                   <span className="text-[11px] text-amber-300 block font-semibold mt-0.5">
                     JazzCash Account: 0301-6242067 (Title: Zulaid Chaudhary)
                   </span>
-                  <span className="text-[10px] text-zinc-400 block mt-0.5">
-                    Official Helpline: Not Confirmed for Now
-                  </span>
+                  <a
+                    href="tel:+923021102682"
+                    className="text-[11px] text-emerald-300 hover:text-accent-gold block font-semibold mt-1 transition-colors"
+                  >
+                    Official Helpline: +92 302 1102682 (0302-1102682)
+                  </a>
                 </div>
               </div>
 

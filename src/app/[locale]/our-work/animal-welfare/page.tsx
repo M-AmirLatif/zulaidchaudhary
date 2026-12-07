@@ -481,10 +481,10 @@ export default function AnimalWelfarePage() {
                 For critically bleeding horses or active hit-and-run emergencies, call our animal emergency line directly.
               </p>
               <a
-                href="tel:+923000000000"
+                href="tel:+923021102682"
                 className="font-mono font-bold text-accent-gold hover:text-accent-gold-light text-xl transition-colors inline-block"
               >
-                +92 300 000 0000
+                0302-1102682 (+92 302 1102682)
               </a>
             </div>
           </div>

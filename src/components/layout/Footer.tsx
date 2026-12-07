@@ -48,7 +48,10 @@ export function Footer() {
                   ✉️ zulaidchaudharyfoundation@gmail.com
                 </a>
                 <a href="https://wa.me/923016242067" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-600 font-mono">
-                  📞 Contact / WhatsApp: +92 301 6242067
+                  📞 Founder / WhatsApp: +92 301 6242067
+                </a>
+                <a href="tel:+923021102682" className="hover:text-[#009ee2] font-mono">
+                  ☎️ Official Helpline: 0302-1102682
                 </a>
                 <span className="text-amber-800 font-semibold font-mono bg-amber-50 px-2 py-0.5 rounded border border-amber-200 self-start">
                   JazzCash: 0301-6242067 (Zulaid Chaudhary)
@@ -73,53 +76,73 @@ export function Footer() {
               </Link>
             </div>
 
-            {/* Social Media Circular Links */}
-            <div className="flex items-center gap-2 pt-2">
-              <a
-                href="https://facebook.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
-                aria-label="Facebook"
-              >
-                <span className="font-bold text-xs">f</span>
-              </a>
-              <a
-                href="https://instagram.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
-                aria-label="Instagram"
-              >
-                <span className="font-bold text-xs">ig</span>
-              </a>
-              <a
-                href="https://youtube.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-[#CD201F] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
-                aria-label="YouTube"
-              >
-                <span className="font-bold text-xs">yt</span>
-              </a>
-              <a
-                href="https://linkedin.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-[#0A66C2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
-                aria-label="LinkedIn"
-              >
-                <span className="font-bold text-xs">in</span>
-              </a>
-              <a
-                href="https://wa.me/923016242067"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-9 h-9 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
-                aria-label="WhatsApp"
-              >
-                <span className="font-bold text-xs">wa</span>
-              </a>
+            {/* Founder Social Media Circular Links */}
+            <div className="flex flex-col gap-1.5 pt-2">
+              <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                Founder&apos;s Official Social Channels (Foundation accounts coming soon)
+              </span>
+              <div className="flex items-center gap-2">
+                <a
+                  href="https://www.facebook.com/share/1Wmqhen3Z3/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-[#1877F2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="Founder Facebook (Zulaid Chaudhary)"
+                  title="Facebook: Zulaid Chaudhary"
+                >
+                  <span className="font-bold text-xs">f</span>
+                </a>
+                <a
+                  href="https://www.instagram.com/zulaidchaudhary?utm_source=qr&gwpx=MW1reWM5eGN0MzlpaQ=="
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-gradient-to-tr from-amber-500 via-pink-500 to-purple-600 text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="Founder Instagram (Zulaidchaudhary)"
+                  title="Instagram: Zulaidchaudhary"
+                >
+                  <span className="font-bold text-xs">ig</span>
+                </a>
+                <a
+                  href="https://x.com/zulaidchaudhary"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-slate-900 text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="Founder X / Twitter (Zulaidchaudhary)"
+                  title="X / Twitter: Zulaidchaudhary"
+                >
+                  <span className="font-bold text-xs">X</span>
+                </a>
+                <a
+                  href="https://youtube.com/@teamzulaidchaudhary?si=3JzV9M0uK8btHv4U"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-[#CD201F] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="Founder YouTube (Team Zulaid Chaudhary)"
+                  title="YouTube: Team Zulaid Chaudhary"
+                >
+                  <span className="font-bold text-xs">yt</span>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/zulaid-chaudhary-2aa32b319?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-[#0A66C2] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="Founder LinkedIn (Zulaid Chaudhary)"
+                  title="LinkedIn: Zulaid Chaudhary"
+                >
+                  <span className="font-bold text-xs">in</span>
+                </a>
+                <a
+                  href="https://wa.me/923016242067"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-9 h-9 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition-transform shadow-sm"
+                  aria-label="WhatsApp"
+                  title="WhatsApp: 0301-6242067"
+                >
+                  <span className="font-bold text-xs">wa</span>
+                </a>
+              </div>
             </div>
           </div>
 

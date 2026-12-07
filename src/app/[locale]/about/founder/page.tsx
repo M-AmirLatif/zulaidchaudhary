@@ -138,6 +138,12 @@ export default function FounderPage() {
                 +92 301 6242067
               </a>
               <span className="text-[11px] text-zinc-400 font-mono">0301-6242067</span>
+              <a
+                href="tel:+923021102682"
+                className="text-[11px] text-emerald-300 hover:text-accent-gold font-mono mt-1"
+              >
+                Helpline: 0302-1102682
+              </a>
             </div>
 
             {/* JazzCash Account */}
@@ -167,6 +173,30 @@ export default function FounderPage() {
                 zulaidchaudharyfoundation@gmail.com
               </a>
               <span className="text-[11px] text-zinc-400">Official Correspondence Desk</span>
+            </div>
+          </div>
+
+          {/* Founder Social Accounts */}
+          <div className="pt-4 border-t border-primary-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+            <span className="text-zinc-400 font-medium">
+              Founder&apos;s Official Social Channels <span className="text-zinc-500">(Foundation accounts will be added soon)</span>:
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <a href="https://www.facebook.com/share/1Wmqhen3Z3/" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full bg-primary-900 border border-primary-700 hover:border-accent-gold text-zinc-200 hover:text-accent-gold transition-colors">
+                Facebook
+              </a>
+              <a href="https://www.instagram.com/zulaidchaudhary?utm_source=qr&gwpx=MW1reWM5eGN0MzlpaQ==" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full bg-primary-900 border border-primary-700 hover:border-accent-gold text-zinc-200 hover:text-accent-gold transition-colors">
+                Instagram
+              </a>
+              <a href="https://x.com/zulaidchaudhary" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full bg-primary-900 border border-primary-700 hover:border-accent-gold text-zinc-200 hover:text-accent-gold transition-colors">
+                X (Twitter)
+              </a>
+              <a href="https://www.linkedin.com/in/zulaid-chaudhary-2aa32b319?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full bg-primary-900 border border-primary-700 hover:border-accent-gold text-zinc-200 hover:text-accent-gold transition-colors">
+                LinkedIn
+              </a>
+              <a href="https://youtube.com/@teamzulaidchaudhary?si=3JzV9M0uK8btHv4U" target="_blank" rel="noopener noreferrer" className="px-3 py-1.5 rounded-full bg-primary-900 border border-primary-700 hover:border-accent-gold text-zinc-200 hover:text-accent-gold transition-colors">
+                YouTube
+              </a>
             </div>
           </div>
         </div>

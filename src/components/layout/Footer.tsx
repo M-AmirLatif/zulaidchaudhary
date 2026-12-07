@@ -322,26 +322,26 @@ export function Footer() {
         </div>
 
         {/* Bottom Copyright & Payment Methods Bar */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center md:text-start">
           <div>
             © {new Date().getFullYear()} Zulaid Chaudhary Foundation. All rights reserved.
           </div>
 
-          <div className="flex items-center gap-2.5">
-            <span className="text-[11px] font-medium text-slate-500">Payment Gateways (Test Mode):</span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm">
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-2">
+            <span className="text-[11px] font-medium text-slate-500 w-full sm:w-auto">Payment Gateways (Test Mode):</span>
+            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               VISA
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm">
+            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Mastercard
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm">
+            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Meezan Bank
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm">
+            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               JazzCash
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm">
+            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Easypaisa
             </span>
           </div>

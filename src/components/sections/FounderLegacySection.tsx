@@ -38,14 +38,14 @@ export function FounderLegacySection() {
                 Supported by a dedicated family of medical doctors in Pakistan (including supervising physicians Dr. Muhammad Khalid Abbas and Dr. Muhammad Zahid Abbas) and the United States, Zulaid Chaudhary has personally arranged and facilitated free clinical surgeries, OPD consultations, and life-saving medicines for <strong>approximately 25–30 destitute patients</strong> to date.
               </p>
 
-              <div className="grid grid-cols-2 gap-3 pt-2">
-                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm">
-                  <div className="text-xl font-bold font-serif text-[#16a34a]">~25–30</div>
-                  <div className="text-[11px] font-semibold text-slate-600">Free Surgeries Arranged</div>
+              <div className="grid grid-cols-2 gap-2.5 sm:gap-3 pt-2">
+                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm min-w-0">
+                  <div className="text-lg sm:text-xl font-bold font-serif text-[#16a34a]">~25–30</div>
+                  <div className="text-[11px] font-semibold text-slate-600 leading-snug">Free Surgeries Arranged</div>
                 </div>
-                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm">
-                  <div className="text-xl font-bold font-serif text-[#005972]">Under Construction</div>
-                  <div className="text-[11px] font-semibold text-slate-600">ZCF - General &amp; Welfare Hospital</div>
+                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm min-w-0">
+                  <div className="text-sm sm:text-lg lg:text-xl font-bold font-serif text-[#005972] leading-tight break-words">Under Construction</div>
+                  <div className="text-[11px] font-semibold text-slate-600 leading-snug mt-0.5">ZCF - General &amp; Welfare Hospital</div>
                 </div>
               </div>
 

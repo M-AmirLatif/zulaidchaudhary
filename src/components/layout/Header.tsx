@@ -41,12 +41,12 @@ export function Header() {
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
           
           {/* Left: Email & Phone */}
-          <div className="flex items-center gap-3 sm:gap-6 min-w-0">
+          <div className="flex items-center gap-3 sm:gap-6 min-w-0 flex-1">
             <a
               href="mailto:zulaidchaudharyfoundation@gmail.com"
-              className="inline-flex items-center gap-1.5 hover:text-white/80 transition-colors font-sans text-[11px] sm:text-xs"
+              className="inline-flex items-center gap-1.5 hover:text-white/80 transition-colors font-sans text-[11px] sm:text-xs min-w-0 max-w-full"
             >
-              <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg className="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
               <span className="truncate">zulaidchaudharyfoundation@gmail.com</span>
@@ -97,10 +97,11 @@ export function Header() {
             {/* Donate Globally Pill */}
             <Link
               href="/donate"
-              className="inline-flex items-center gap-1.5 bg-white text-[#009ee2] hover:bg-white/90 px-3 py-0.5 rounded-full text-[11px] font-bold shadow-sm transition-all"
+              className="inline-flex items-center gap-1 sm:gap-1.5 bg-white text-[#009ee2] hover:bg-white/90 px-2.5 sm:px-3 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold shadow-sm transition-all whitespace-nowrap shrink-0"
             >
-              <Globe className="w-3 h-3 text-[#009ee2]" />
-              <span>Donate Globally</span>
+              <Globe className="w-3 h-3 text-[#009ee2] shrink-0" />
+              <span className="hidden xs:inline sm:inline">Donate Globally</span>
+              <span className="xs:hidden sm:hidden">Donate</span>
             </Link>
 
             <span className="text-white/40">|</span>
@@ -109,7 +110,7 @@ export function Header() {
             <Link
               href={pathname}
               locale={otherLocale}
-              className="inline-flex items-center gap-1 text-white hover:text-white/80 text-[11px] font-medium transition-colors"
+              className="inline-flex items-center gap-1 text-white hover:text-white/80 text-[11px] font-medium transition-colors whitespace-nowrap shrink-0"
             >
               <span>{otherLocaleLabel}</span>
             </Link>
@@ -122,12 +123,12 @@ export function Header() {
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-3">
           
           {/* Logo & Brand Wordmark */}
-          <Link href="/" className="flex items-center gap-2.5 group shrink-0">
-            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#009ee2] to-[#005972] text-white flex items-center justify-center font-bold text-base sm:text-lg shadow shrink-0">
+          <Link href="/" className="flex items-center gap-2 sm:gap-2.5 group min-w-0 flex-1 lg:flex-initial">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#009ee2] to-[#005972] text-white flex items-center justify-center font-bold text-sm sm:text-lg shadow shrink-0">
               ZCF
             </div>
-            <div className="flex flex-col">
-              <span className="font-bold text-base sm:text-lg lg:text-xl text-[#1e293b] leading-tight font-sans">
+            <div className="flex flex-col min-w-0">
+              <span className="font-bold text-[13px] sm:text-base lg:text-xl text-[#1e293b] leading-tight font-sans truncate">
                 Zulaid Chaudhary Foundation
               </span>
             </div>
@@ -227,23 +228,23 @@ export function Header() {
             </Link>
           </div>
 
-          {/* Mobile Right Controls: Donate Button + Hamburger Toggle */}
-          <div className="flex sm:hidden items-center gap-2">
+          {/* Mobile & Tablet Right Controls: Donate Button + Hamburger Toggle (Always visible below lg) */}
+          <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
             <Link
               href="/donate"
-              className="bg-[#d92525] hover:bg-[#c81e1e] text-white px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1"
+              className="sm:hidden bg-[#d92525] hover:bg-[#c81e1e] text-white px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1 whitespace-nowrap shrink-0"
             >
-              <Heart className="w-3.5 h-3.5 fill-white" />
+              <Heart className="w-3 h-3 fill-white shrink-0" />
               <span>Donate</span>
             </Link>
 
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-1.5 rounded-lg text-gray-700 hover:text-gray-900 hover:bg-gray-100 transition-colors"
+              className="p-2 rounded-lg text-gray-700 hover:text-gray-900 hover:bg-gray-100 transition-colors shrink-0 border border-gray-200 sm:border-transparent"
               aria-label="Toggle menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <Menu className="w-5 h-5 sm:w-6 sm:h-6" />}
             </button>
           </div>
 

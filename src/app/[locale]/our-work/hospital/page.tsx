@@ -98,7 +98,7 @@ export default function HospitalPage() {
         <div className="flex flex-col gap-4 text-center items-center">
           <div className="inline-flex items-center gap-2 bg-emerald-100 text-[#166534] border border-emerald-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Building2 className="w-4 h-4" />
-            <span>ZCF GENERAL & WELFARE HOSPITAL (TEMPORARY NAME)</span>
+            <span>ZCF - GENERAL AND WELFARE HOSPITAL</span>
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">
@@ -106,20 +106,20 @@ export default function HospitalPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-charcoal-muted max-w-2xl leading-relaxed">
-            Transitioning from individual patient sponsorships to a permanent healthcare institution. The foundation is actively constructing <strong>ZCF General & Welfare Hospital</strong> in Tehsil Shorkot, District Jhang to serve underprivileged families across Shorkot, Jhang, Athara Hazari, and Ahmedpur Sial.
+            Transitioning from individual patient sponsorships to a permanent healthcare institution. The foundation is actively constructing <strong>ZCF - General and Welfare Hospital</strong> in Tehsil Shorkot, District Jhang to serve underprivileged families across Shorkot, Jhang, Athara Hazari, and Ahmedpur Sial.
           </p>
 
           {/* Official Registered Specs Strip */}
           <div className="w-full max-w-4xl bg-white border border-emerald-200 rounded-3xl p-5 sm:p-6 shadow-sm text-left grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
             <div>
-              <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Hospital Name (Temp)</span>
-              <span className="font-serif font-bold text-slate-900 text-sm">ZCF General & Welfare Hospital</span>
-              <span className="text-[10px] text-emerald-700 block mt-0.5">Address is permanent</span>
+              <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Hospital Name</span>
+              <span className="font-serif font-bold text-slate-900 text-sm">ZCF - General and Welfare Hospital</span>
+              <span className="text-[10px] text-emerald-700 block mt-0.5">Permanent Healthcare Facility</span>
             </div>
             <div>
               <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Permanent Location</span>
               <span className="font-medium text-slate-800 text-[11px] leading-snug block">
-                Opposite Govt Elementary School, Mirali Wala, Dabklan Road, Shorkot
+                Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang
               </span>
             </div>
             <div>
@@ -169,7 +169,7 @@ export default function HospitalPage() {
                 Shorkot Healthcare Facility
               </span>
               <h3 className="text-lg sm:text-xl font-bold font-serif text-white">
-                ZCF General & Welfare Hospital Groundwork
+                ZCF - General and Welfare Hospital Groundwork
               </h3>
             </div>
           </div>

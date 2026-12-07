@@ -166,7 +166,7 @@ export default function ContactPage() {
                   </span>
                   <div className="pt-2 border-t border-primary-800/60 flex flex-col gap-1 text-[11px] text-zinc-300">
                     <span className="font-semibold text-accent-gold">Hospital Permanent Site:</span>
-                    <span>Opposite Government Elementary School, Mirali Wala, Dabklan Road, Tehsil Shorkot, District Jhang</span>
+                    <span>ZCF - General and Welfare Hospital, Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang</span>
                     <span className="font-semibold text-accent-gold mt-1">Regional Branch Centers:</span>
                     <span>Jhang • Athara Hazari • Ahmedpur Sial</span>
                   </div>

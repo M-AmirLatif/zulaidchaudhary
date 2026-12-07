@@ -772,10 +772,10 @@ export default function MedicalAssistancePage() {
                   🏥
                 </div>
                 <h4 className="font-serif font-bold text-lg text-primary-900">
-                  ZCF General & Welfare Hospital
+                  ZCF - General and Welfare Hospital
                 </h4>
                 <p className="text-xs text-charcoal-muted leading-relaxed">
-                  Actively under construction on Dabklan Road, Shorkot, providing a permanent institutional haven for free clinical care.
+                  Actively under construction opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang, providing a permanent institutional haven for free clinical care.
                 </p>
                 <Link
                   href="/our-work/hospital"

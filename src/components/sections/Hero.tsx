@@ -60,7 +60,7 @@ const PROJECT_OPTIONS: Record<string, string[]> = {
     "Prescription Medicine & Pharmacy Pool",
   ],
   "Hospital Construction Fund": [
-    "ZCF General & Welfare Hospital Groundwork (Shorkot)",
+    "ZCF - General and Welfare Hospital Groundwork (Shorkot)",
     "Future Emergency & Clinical Zones",
     "Charity Dialysis & Diagnostic Ward",
   ],

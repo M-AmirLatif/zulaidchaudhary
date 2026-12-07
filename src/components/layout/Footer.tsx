@@ -263,11 +263,11 @@ export function Footer() {
                 Shorkot (Main Branch)
               </span>
               <p className="text-[11px] leading-relaxed text-slate-500">
-                Opposite Government Elementary School, Mirali Wala, Dabklan Road, Tehsil Shorkot, District Jhang
+                Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang
               </p>
               <div className="mt-auto pt-2 border-t border-slate-100 flex flex-col gap-0.5 text-[11px] font-mono text-[#005972]">
                 <span>WhatsApp: 0301-6242067</span>
-                <span className="text-[10px] text-emerald-700 font-sans font-semibold">ZCF General & Welfare Hospital</span>
+                <span className="text-[10px] text-emerald-700 font-sans font-semibold">ZCF - General and Welfare Hospital</span>
               </div>
             </div>
 

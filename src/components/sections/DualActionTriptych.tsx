@@ -75,10 +75,10 @@ export function DualActionTriptych() {
                 Institutional Sanctuary
               </span>
               <h3 className="font-serif font-extrabold text-2xl sm:text-3xl text-white mb-2">
-                ZCF General & Welfare Hospital
+                ZCF - General and Welfare Hospital
               </h3>
               <p className="text-xs sm:text-sm text-slate-200 mb-6 leading-relaxed">
-                Help build our charitable hospital on Dabklan Road, Shorkot, creating an enduring legacy of zero-fee medical treatment for District Jhang.
+                Help build our charitable hospital opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang, creating an enduring legacy of zero-fee medical treatment.
               </p>
               <Link
                 href="/donate?project=Hospital%20Construction%20Fund"

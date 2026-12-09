@@ -53,7 +53,7 @@ export function PillarsGrid() {
       desc: "Food and ration distribution, monthly family ration packages, and humanitarian support for poor families, widowed mothers, and vulnerable communities.",
       href: "/our-work/social-welfare",
       icon: Utensils,
-      badge: "03 • Relief",
+      badge: "Department • Food Security",
       image: "/images/programs/food_relief.jpg",
     },
     {
@@ -61,16 +61,16 @@ export function PillarsGrid() {
       desc: "Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.",
       href: "/our-work/animal-welfare",
       icon: PawPrint,
-      badge: "04 • Animal Welfare",
-      image: "/images/programs/animal_welfare.jpg",
+      badge: "Department • Animal Welfare",
+      image: "/images/animal1.jpg",
     },
     {
       title: "5. Climate Action & Environmental Conservation",
       desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
       href: "/our-work/environment",
       icon: Droplet,
-      badge: "05 • Environment",
-      image: "/images/programs/water_environment.jpg",
+      badge: "Department • Climate & Water",
+      image: "/images/environment.jpg",
     },
   ];
 
@@ -133,7 +133,7 @@ export function PillarsGrid() {
                     href={pillar.href}
                     className="text-xs sm:text-sm font-semibold text-[#0B3B24] hover:text-accent-gold-dark flex items-center justify-between transition-colors"
                   >
-                    <span>{tCommon("learnMore")}</span>
+                    <span>Explore</span>
                     <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />
                   </Link>
                 </div>

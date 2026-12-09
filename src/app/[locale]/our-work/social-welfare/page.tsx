@@ -101,7 +101,7 @@ export default function SocialWelfarePage() {
         <div className="flex flex-col gap-4 text-center items-center">
           <div className="inline-flex items-center gap-2 bg-amber-100 text-amber-900 border border-amber-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Utensils className="w-4 h-4" />
-            <span>FOOD SECURITY, MEDICINES & SOCIAL WELFARE</span>
+            <span>WELFARE DEPARTMENT • FOOD SECURITY &amp; HUMANITARIAN RELIEF</span>
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">

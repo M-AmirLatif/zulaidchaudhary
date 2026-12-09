@@ -137,9 +137,9 @@ export default function AnimalWelfarePage() {
         
         {/* Header */}
         <div className="flex flex-col gap-4 text-center items-center max-w-3xl mx-auto">
-          <div className="inline-flex items-center gap-2 bg-emerald-100 text-status-green border border-emerald-300 px-3.5 py-1.5 rounded-full text-xs font-semibold">
+          <div className="inline-flex items-center gap-2 bg-emerald-100 text-[#143D2B] border border-emerald-300 px-3.5 py-1.5 rounded-full text-xs font-semibold">
             <PawPrint className="w-3.5 h-3.5" />
-            <span>Voice for the Voiceless</span>
+            <span>WELFARE DEPARTMENT • ANIMAL WELFARE &amp; PROTECTION</span>
           </div>
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight">
             Animal Welfare &amp; Protection

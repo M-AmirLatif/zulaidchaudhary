@@ -29,30 +29,33 @@ const HEALTH_SUBCATEGORIES = [
   },
 ];
 
-const REMAINING_CATEGORIES = [
+const WELFARE_DEPARTMENTS = [
   {
     number: "03",
+    departmentCode: "Department 01",
     title: "Food Security & Humanitarian Relief",
     desc: "Food and ration distribution, monthly family ration packages, and humanitarian support for poor families, widowed mothers, and vulnerable communities.",
     image: "/images/programs/food_relief.jpg",
     href: "/our-work/social-welfare",
-    cta: "Explore Food Security",
+    cta: "Explore",
   },
   {
     number: "04",
+    departmentCode: "Department 02",
     title: "Animal Welfare & Protection",
     desc: "Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.",
     image: "/images/animal1.jpg",
     href: "/our-work/animal-welfare",
-    cta: "Explore Animal Welfare",
+    cta: "Explore",
   },
   {
     number: "05",
+    departmentCode: "Department 03",
     title: "Climate Action & Environmental Conservation",
     desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
     image: "/images/environment.jpg",
     href: "/our-work/environment",
-    cta: "Explore Climate Action",
+    cta: "Explore",
   },
 ];
 
@@ -222,47 +225,69 @@ export function CoreInitiativesCarousel() {
             </div>
           </div>
 
-          {/* Bottom Row: 03 (Food & Ration), 04 (Animal Care), 05 (Environment) */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {REMAINING_CATEGORIES.map((cat) => (
-              <div
-                key={cat.number}
-                className="bg-white rounded-2xl border border-[#CADBD0] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
-              >
-                <div>
-                  <div className="relative h-48 w-full overflow-hidden">
-                    <Image
-                      src={cat.image}
-                      alt={cat.title}
-                      fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-xs font-extrabold px-3 py-1 rounded-lg shadow">
-                      {cat.number}
+          {/* Bottom Row: Dedicated Welfare Departments & Initiatives */}
+          <div className="flex flex-col gap-5 pt-2">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-[#DDE6DF] pb-3">
+              <div>
+                <span className="text-[11px] font-bold uppercase tracking-[0.18em] text-[#B48327] block">
+                  Specialized Foundation Departments
+                </span>
+                <h3 className="font-serif font-extrabold text-xl sm:text-2xl text-[#143D2B]">
+                  Welfare Programs &amp; Field Initiatives
+                </h3>
+              </div>
+              <p className="text-xs text-slate-600 max-w-md">
+                Operated as dedicated departments under Zulaid Chaudhary Foundation to scale targeted humanitarian, animal, and environmental relief.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {WELFARE_DEPARTMENTS.map((dept) => (
+                <div
+                  key={dept.number}
+                  className="bg-white rounded-2xl border border-[#CADBD0] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
+                >
+                  <div>
+                    <div className="relative h-48 w-full overflow-hidden">
+                      <Image
+                        src={dept.image}
+                        alt={dept.title}
+                        fill
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                        {dept.number}
+                      </div>
+                      <div className="absolute top-3 right-3 bg-white/95 backdrop-blur text-[#143D2B] text-[10px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full shadow-sm">
+                        Welfare Department
+                      </div>
+                    </div>
+
+                    <div className="p-5 flex flex-col gap-2">
+                      <span className="text-[10px] uppercase tracking-widest font-bold text-[#B48327]">
+                        {dept.departmentCode}
+                      </span>
+                      <h3 className="font-serif font-bold text-lg text-[#143D2B]">
+                        {dept.number}. {dept.title}
+                      </h3>
+                      <p className="text-xs text-slate-600 leading-relaxed">
+                        {dept.desc}
+                      </p>
                     </div>
                   </div>
 
-                  <div className="p-5 flex flex-col gap-2">
-                    <h3 className="font-serif font-bold text-lg text-[#143D2B]">
-                      {cat.number}. {cat.title}
-                    </h3>
-                    <p className="text-xs text-slate-600 leading-relaxed">
-                      {cat.desc}
-                    </p>
+                  <div className="p-5 pt-0">
+                    <Link
+                      href={dept.href}
+                      className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
+                    >
+                      <span>{dept.cta}</span>
+                      <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                    </Link>
                   </div>
                 </div>
-
-                <div className="p-5 pt-0">
-                  <Link
-                    href={cat.href}
-                    className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
-                  >
-                    <span>{cat.cta}</span>
-                    <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                  </Link>
-                </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </div>

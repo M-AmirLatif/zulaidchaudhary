@@ -19,31 +19,31 @@ import {
 const ECO_PROJECTS = [
   {
     icon: "🌱",
-    title: "Urban Tree Plantation & Afforestation",
+    title: "Tree Plantation Campaigns & Climate Change Awareness",
     badge: "Climate Resilience",
-    desc: "Planting native trees (Neem, Peepal, Shisham, Moringa) in urban heat-islands and rural perimeters to combat smog, improve air quality, and restore natural biodiversity.",
-    metrics: "1,200+ Native Saplings Planted",
+    desc: "Planting native trees (Neem, Peepal, Shisham, Moringa) and conducting climate change awareness sessions in urban heat-islands and rural perimeters to combat smog and restore biodiversity.",
+    metrics: "Native Sapling & Awareness Drives",
   },
   {
     icon: "💧",
-    title: "Deep Bore Community Water Wells",
+    title: "Clean Drinking Water Projects & Water Conservation",
     badge: "Clean Water Access",
-    desc: "Installing heavy-duty solar-powered deep bore water filtration systems in drought-affected and arsenic-heavy rural communities across Punjab and Sindh.",
-    metrics: "Clean Potable Water for Thousands",
+    desc: "Installing solar-powered deep bore water filtration systems and promoting community water conservation in drought-affected and arsenic-heavy rural areas.",
+    metrics: "Clean Potable Water for Communities",
   },
   {
     icon: "🚯",
-    title: "Plastic Waste Reduction & Recycling",
+    title: "Clean Environment Initiatives & Waste Reduction",
     badge: "Zero Waste Stewardship",
-    desc: "Educational community workshops, cloth bag distributions in vegetable markets, and riverside clean-up drives discouraging single-use plastic disposal.",
+    desc: "Community clean-up drives, cloth bag distributions, and plastic waste reduction initiatives to keep neighborhoods, canals, and agricultural land clean.",
     metrics: "Community-Led Clean Drives",
   },
   {
-    icon: "🐦",
-    title: "Wildlife Habitat Conservation",
-    badge: "Ecosystem Balance",
-    desc: "Creating bird nesting boxes, earthen water bowls in summer heatwaves, and preserving indigenous tree canopies protecting local avian species.",
-    metrics: "Urban Bird Sanctuaries",
+    icon: "⚖️",
+    title: "Environmental Advocacy & Habitat Protection",
+    badge: "Policy & Ecosystems",
+    desc: "Peaceful environmental advocacy for sustainable land and water stewardship, alongside preserving indigenous tree canopies and local wildlife habitats.",
+    metrics: "Environmental Stewardship Advocacy",
   },
 ];
 
@@ -98,7 +98,7 @@ export default function EnvironmentPage() {
         <div className="flex flex-col gap-4 text-center items-center">
           <div className="inline-flex items-center gap-2 bg-emerald-100 text-[#166534] border border-emerald-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Trees className="w-4 h-4" />
-            <span>ENVIRONMENT, CLIMATE PROTECTION & CLEAN WATER</span>
+            <span>WELFARE DEPARTMENT • CLIMATE ACTION &amp; ENVIRONMENTAL CONSERVATION</span>
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">

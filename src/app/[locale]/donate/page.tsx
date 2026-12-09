@@ -61,6 +61,12 @@ const CAUSES = [
     desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
     icon: "🌱",
   },
+  {
+    id: "palestine-relief",
+    title: "Palestine Humanitarian Relief & Advocacy",
+    desc: "Gaza humanitarian assistance (food rations, clean water, medicines, emergency relief) and international human rights advocacy.",
+    icon: "🕊️",
+  },
 ];
 
 const PRESET_AMOUNTS: Record<string, number[]> = {

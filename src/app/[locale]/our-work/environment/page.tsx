@@ -144,8 +144,8 @@ export default function EnvironmentPage() {
 
           <div className="relative h-64 sm:h-72 rounded-3xl overflow-hidden shadow-md border border-slate-200">
             <Image
-              src="/images/programs/environment_tree.jpg"
-              alt="Urban Tree Plantation & Afforestation Drives"
+              src="/images/environment.jpg"
+              alt="Clean Water Conservation and Tree Plantation Campaigns"
               fill
               className="object-cover"
             />

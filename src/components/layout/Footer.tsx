@@ -190,10 +190,17 @@ export function Footer() {
               Our Core Categories
             </h4>
             <ul className="flex flex-col gap-2 text-xs font-semibold text-slate-600">
-              <li>
+              <li className="flex flex-col gap-1.5">
                 <Link href="/our-work/human-rights" className="hover:text-[#143D2B] transition-colors">
                   1. Human Rights Advocacy
                 </Link>
+                <ul className="ps-4 flex flex-col gap-1 text-[11px] font-medium text-slate-500 border-s border-[#CADBD0]">
+                  <li>
+                    <Link href="/our-work/palestine-relief" className="hover:text-[#143D2B] transition-colors">
+                      Palestine Humanitarian Relief &amp; Advocacy
+                    </Link>
+                  </li>
+                </ul>
               </li>
               <li className="flex flex-col gap-1.5">
                 <Link href="/our-work/medical-assistance" className="hover:text-[#143D2B] transition-colors">

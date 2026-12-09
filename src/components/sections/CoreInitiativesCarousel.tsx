@@ -42,7 +42,7 @@ const REMAINING_CATEGORIES = [
     number: "04",
     title: "Animal Welfare & Protection",
     desc: "Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.",
-    image: "/images/programs/animal_welfare.jpg",
+    image: "/images/animal1.jpg",
     href: "/our-work/animal-welfare",
     cta: "Explore Animal Welfare",
   },
@@ -50,7 +50,7 @@ const REMAINING_CATEGORIES = [
     number: "05",
     title: "Climate Action & Environmental Conservation",
     desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
-    image: "/images/programs/water_environment.jpg",
+    image: "/images/environment.jpg",
     href: "/our-work/environment",
     cta: "Explore Climate Action",
   },
@@ -118,13 +118,20 @@ export function CoreInitiativesCarousel() {
                 </div>
               </div>
 
-              <div className="p-6 pt-0">
+              <div className="p-6 pt-0 flex flex-col gap-2">
                 <Link
                   href="/our-work/human-rights"
                   className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
                 >
                   <span>Explore Human Rights</span>
                   <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                </Link>
+                <Link
+                  href="/our-work/palestine-relief"
+                  className="w-full bg-[#FBF4E4] hover:bg-[#F5E8C8] border border-[#E5C98B] text-[#143D2B] font-bold py-2 px-4 rounded-xl text-[11px] transition-all flex items-center justify-center gap-1.5"
+                >
+                  <span>Palestine Relief &amp; Advocacy</span>
+                  <ArrowRight className="w-3 h-3 rtl:rotate-180" />
                 </Link>
               </div>
             </div>

@@ -20,6 +20,7 @@ export function Header() {
 
   const workItems = [
     { href: "/our-work/human-rights", label: "1. Human Rights Advocacy", icon: "⚖️", isSub: false },
+    { href: "/our-work/palestine-relief", label: "Palestine Humanitarian Relief & Advocacy", icon: "🕊️", isSub: true },
     { href: "/our-work/medical-assistance", label: "2. Health (Overview)", icon: "🏥", isSub: false },
     { href: "/our-work/hospital", label: "(i) Hospital (ZCF Shorkot)", icon: "🏗️", isSub: true },
     { href: "/our-work/medical-assistance", label: "(ii) Free Medical Treatment", icon: "💊", isSub: true },

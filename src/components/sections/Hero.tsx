@@ -63,6 +63,10 @@ const PROJECT_OPTIONS: Record<string, string[]> = {
     "Legal Aid & Fundamental Rights",
     "Peaceful International Advocacy",
   ],
+  "Palestine Humanitarian Relief & Advocacy": [
+    "Gaza Humanitarian Assistance (Food, Water, Medical)",
+    "Gaza Awareness & International Advocacy",
+  ],
   "3. Food Security & Humanitarian Relief": [
     "Monthly Family Ration Packages",
     "Humanitarian Support for Vulnerable Families",

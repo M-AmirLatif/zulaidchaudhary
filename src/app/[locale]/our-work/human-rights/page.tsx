@@ -102,6 +102,13 @@ export default function HumanRightsPage() {
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Universal Declaration of Human Rights (UDHR) Aligned</span>
             </div>
+
+            <Link
+              href="/our-work/palestine-relief"
+              className="bg-[#143D2B] hover:bg-[#1D5C3E] text-white px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-bold shadow-sm transition-colors"
+            >
+              <span>Dedicated Page: Palestine Humanitarian Relief &amp; Advocacy →</span>
+            </Link>
           </div>
         </div>
 

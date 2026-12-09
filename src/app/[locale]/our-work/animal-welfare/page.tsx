@@ -171,8 +171,8 @@ export default function AnimalWelfarePage() {
 
           <div className="relative h-64 sm:h-72 rounded-3xl overflow-hidden shadow-md border border-slate-200">
             <Image
-              src="/images/programs/animal_welfare.jpg"
-              alt="Active Field Animal Rescue & Care"
+              src="/images/animal1.jpg"
+              alt="Veterinary Rescue and Rehabilitation for Injured Animals"
               fill
               className="object-cover"
             />

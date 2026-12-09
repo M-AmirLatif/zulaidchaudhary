@@ -1,19 +1,8 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { ArrowRight, Heart, Building2, Stethoscope, Pill } from "lucide-react";
+import { ArrowRight, Heart, Stethoscope, Pill } from "lucide-react";
 
 const HEALTH_SUBCATEGORIES = [
-  {
-    id: "hospital",
-    numeral: "(i)",
-    title: "Hospital",
-    subtitle: "ZCF - General & Welfare Hospital",
-    desc: "Actively under construction opposite Govt Primary School, Dabklan Road, Tehsil Shorkot for 24/7 emergency, OPD, pharmacy & diagnostic care.",
-    image: "/images/newimgofhospital.jpg",
-    href: "/our-work/hospital",
-    icon: Building2,
-    cta: "Explore Hospital",
-  },
   {
     id: "free-medical",
     numeral: "(ii)",
@@ -114,8 +103,8 @@ export function CoreInitiativesCarousel() {
               </Link>
             </div>
 
-            {/* 3 Health Sub-Categories: (i), (ii), (iii) */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* 2 Medical Treatment Sub-Categories: (ii), (iii) — (i) Hospital is showcased above */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {HEALTH_SUBCATEGORIES.map((sub) => {
                 const Icon = sub.icon;
                 return (

@@ -101,7 +101,7 @@ export function RealPeopleStories() {
                     />
                     <div className="absolute inset-0 bg-slate-950/20 group-hover:bg-slate-950/30 transition-colors" />
                     <div className="absolute bottom-3 start-3">
-                      <span className="text-[10px] font-bold bg-[#009ee2] text-white px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                      <span className="text-[10px] font-bold bg-[#0B462B] text-white px-3 py-1 rounded-full uppercase tracking-wider shadow">
                         {s.category}
                       </span>
                     </div>
@@ -110,7 +110,7 @@ export function RealPeopleStories() {
 
                 {/* Details */}
                 <div className="p-6 flex flex-col gap-3">
-                  <h3 className="font-serif font-bold text-lg text-slate-900 group-hover:text-[#009ee2] transition-colors leading-snug">
+                  <h3 className="font-serif font-bold text-lg text-slate-900 group-hover:text-[#0B462B] transition-colors leading-snug">
                     {s.title}
                   </h3>
 
@@ -141,7 +141,7 @@ export function RealPeopleStories() {
           <div className="bg-white rounded-3xl max-w-xl w-full p-6 text-center flex flex-col gap-4 shadow-2xl relative max-h-[90vh] overflow-y-auto">
             <div className="flex items-start justify-between gap-4 text-start">
               <div>
-                <span className="text-[10px] uppercase font-bold tracking-widest text-[#009ee2]">
+                <span className="text-[10px] uppercase font-bold tracking-widest text-[#0B462B]">
                   {activeStory.category} • Authentic Case Record
                 </span>
                 <h3 className="font-serif font-bold text-xl text-slate-900 mt-0.5">
@@ -187,7 +187,7 @@ export function RealPeopleStories() {
               </span>
               <button
                 onClick={() => setActiveStory(null)}
-                className="bg-[#009ee2] text-white font-bold py-2 px-6 rounded-full hover:bg-[#0085be] transition-colors text-xs shadow-sm"
+                className="bg-[#0B462B] text-white font-bold py-2 px-6 rounded-full hover:bg-[#083621] transition-colors text-xs shadow-sm"
               >
                 Close Video
               </button>

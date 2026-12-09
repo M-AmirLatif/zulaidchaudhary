@@ -7,18 +7,18 @@ export function FounderLegacySection() {
     <section className="py-12 px-4 sm:px-6 lg:px-8 bg-surface-cream overflow-hidden">
       <div className="max-w-7xl mx-auto">
         
-        {/* MTJ Exact 3-Segment Horizontal Pill Banner (bg-[#dff0fa]) */}
-        <div className="bg-[#dff0fa] border border-[#cae4f5] rounded-3xl p-6 sm:p-10 shadow-lg">
+        {/* MTJ Exact 3-Segment Horizontal Pill Banner (bg-[#EDF3EE]) */}
+        <div className="bg-[#EDF3EE] border border-[#C6D8CC] border-t-4 border-t-[#B48327] rounded-3xl p-6 sm:p-10 shadow-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* Left Column: Heading & Badge */}
             <div className="lg:col-span-4 flex flex-col gap-3">
-              <div className="inline-flex items-center gap-2 self-start bg-white/80 text-[#005972] border border-[#b8ddf2] px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
+              <div className="inline-flex items-center gap-2 self-start bg-white/80 text-[#0B3B24] border border-[#B5CCBD] px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider shadow-sm">
                 <Sparkles className="w-3.5 h-3.5 text-amber-500" />
                 <span>Our Founder&apos;s Pledge</span>
               </div>
 
-              <h2 className="font-serif font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#005972] tracking-tight leading-tight">
+              <h2 className="font-serif font-extrabold text-2xl sm:text-3xl lg:text-4xl text-[#0B3B24] tracking-tight leading-tight">
                 A Legacy of Compassion, A Future of Hope
               </h2>
 
@@ -33,18 +33,18 @@ export function FounderLegacySection() {
             </div>
 
             {/* Middle Column: Core Impact Facts */}
-            <div className="lg:col-span-5 flex flex-col gap-4 border-t lg:border-t-0 lg:border-s lg:border-e border-[#c2e2f5] py-4 lg:py-0 lg:px-8">
+            <div className="lg:col-span-5 flex flex-col gap-4 border-t lg:border-t-0 lg:border-s lg:border-e border-[#C6D8CC] py-4 lg:py-0 lg:px-8">
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed font-sans">
                 Supported by a dedicated family of medical doctors in Pakistan (including supervising physicians Dr. Muhammad Khalid Abbas and Dr. Muhammad Zahid Abbas) and the United States, Zulaid Chaudhary has personally arranged and facilitated free clinical surgeries, OPD consultations, and life-saving medicines for <strong>approximately 25–30 destitute patients</strong> to date.
               </p>
 
               <div className="grid grid-cols-2 gap-2.5 sm:gap-3 pt-2">
-                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm min-w-0">
+                <div className="bg-white/90 rounded-xl p-3 border border-[#C6D8CC] shadow-sm min-w-0">
                   <div className="text-lg sm:text-xl font-bold font-serif text-[#16a34a]">~25–30</div>
                   <div className="text-[11px] font-semibold text-slate-600 leading-snug">Free Surgeries Arranged</div>
                 </div>
-                <div className="bg-white/90 rounded-xl p-3 border border-[#cae4f5] shadow-sm min-w-0">
-                  <div className="text-sm sm:text-lg lg:text-xl font-bold font-serif text-[#005972] leading-tight break-words">Under Construction</div>
+                <div className="bg-white/90 rounded-xl p-3 border border-[#C6D8CC] shadow-sm min-w-0">
+                  <div className="text-sm sm:text-lg lg:text-xl font-bold font-serif text-[#0B3B24] leading-tight break-words">Under Construction</div>
                   <div className="text-[11px] font-semibold text-slate-600 leading-snug mt-0.5">ZCF - General &amp; Welfare Hospital</div>
                 </div>
               </div>
@@ -67,7 +67,7 @@ export function FounderLegacySection() {
 
               <Link
                 href="/about/founder"
-                className="bg-[#005972] hover:bg-[#004356] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow transition-all hover:scale-105 flex items-center gap-1.5"
+                className="bg-[#0B3B24] hover:bg-[#072818] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow transition-all hover:scale-105 flex items-center gap-1.5"
               >
                 <span>Read Full Biography</span>
                 <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
@@ -77,9 +77,9 @@ export function FounderLegacySection() {
           </div>
 
           {/* Prominent Founder Social Media Bar */}
-          <div className="mt-7 pt-5 border-t border-[#b8ddf2] flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="mt-7 pt-5 border-t border-[#B5CCBD] flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div className="flex flex-col gap-0.5">
-              <span className="text-xs font-bold uppercase tracking-wider text-[#005972]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#0B3B24]">
                 Founder&apos;s Official Social Channels
               </span>
               <span className="text-[11px] text-slate-600">

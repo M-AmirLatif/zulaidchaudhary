@@ -28,12 +28,12 @@ export function StickyQuickDonateBar() {
 
   return (
     <div className="hidden md:flex fixed bottom-5 inset-x-0 z-40 justify-center px-4 animate-in slide-in-from-bottom duration-300 pointer-events-none">
-      <div className="pointer-events-auto bg-white border border-[#cbe7f7] text-slate-800 rounded-full shadow-2xl p-2 sm:p-2.5 flex items-center gap-2.5 max-w-4xl backdrop-blur-md">
+      <div className="pointer-events-auto bg-white border border-[#C6D8CC] text-slate-800 rounded-full shadow-2xl p-2 sm:p-2.5 flex items-center gap-2.5 max-w-4xl backdrop-blur-md">
         
         {/* Label */}
         <div className="flex items-center gap-1.5 ps-3">
           <Sparkles className="w-4 h-4 text-[#16a34a] shrink-0" />
-          <span className="font-bold text-[#005972] text-xs uppercase tracking-wider whitespace-nowrap">
+          <span className="font-bold text-[#0B3B24] text-xs uppercase tracking-wider whitespace-nowrap">
             Quick Donate:
           </span>
         </div>
@@ -72,14 +72,14 @@ export function StickyQuickDonateBar() {
             value={amount}
             onChange={(e) => setAmount(e.target.value)}
             placeholder="5000"
-            className="w-full bg-slate-50 border border-slate-200 text-xs font-bold text-slate-900 rounded-full ps-11 pe-3 py-1.5 focus:outline-none focus:border-[#009ee2] focus:ring-1 focus:ring-[#009ee2] [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+            className="w-full bg-slate-50 border border-slate-200 text-xs font-bold text-slate-900 rounded-full ps-11 pe-3 py-1.5 focus:outline-none focus:border-[#0B462B] focus:ring-1 focus:ring-[#0B462B] [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
           />
         </div>
 
         {/* Donate Action Button */}
         <Link
           href={`/donate?amount=${amount}&project=${encodeURIComponent(project)}&type=${donationType}`}
-          className="bg-[#d92525] hover:bg-[#b91c1c] text-white font-bold px-5 py-1.5 rounded-full text-xs shadow-md transition-all hover:scale-105 flex items-center gap-1.5 whitespace-nowrap"
+          className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold px-5 py-1.5 rounded-full text-xs shadow-md transition-all hover:scale-105 flex items-center gap-1.5 whitespace-nowrap"
         >
           <Heart className="w-3.5 h-3.5 fill-white" />
           <span>Donate</span>

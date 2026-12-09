@@ -40,8 +40,8 @@ const INITIATIVES = [
     icon: "🏥",
     image: "/images/programs/healthcare.jpg",
     href: "/our-work/medical-assistance",
-    accent: "bg-teal-50 text-[#005972] border-teal-200",
-    btnColor: "bg-[#005972] hover:bg-[#004356]",
+    accent: "bg-teal-50 text-[#0B3B24] border-teal-200",
+    btnColor: "bg-[#0B3B24] hover:bg-[#072818]",
   },
   {
     id: "hospital",
@@ -50,8 +50,8 @@ const INITIATIVES = [
     icon: "🏗️",
     image: "/images/hospitalimg.jpg",
     href: "/our-work/hospital",
-    accent: "bg-sky-50 text-[#009ee2] border-sky-200",
-    btnColor: "bg-[#009ee2] hover:bg-[#0085be]",
+    accent: "bg-emerald-50 text-[#0B462B] border-emerald-200",
+    btnColor: "bg-[#0B462B] hover:bg-[#083621]",
   },
   {
     id: "rations",
@@ -60,8 +60,8 @@ const INITIATIVES = [
     icon: "🌾",
     image: "/images/programs/food_relief.jpg",
     href: "/our-work/social-welfare",
-    accent: "bg-rose-50 text-[#d92525] border-rose-200",
-    btnColor: "bg-[#d92525] hover:bg-[#c81e1e]",
+    accent: "bg-rose-50 text-[#B48327] border-rose-200",
+    btnColor: "bg-[#B48327] hover:bg-[#9A6E1C]",
   },
 ];
 
@@ -113,7 +113,7 @@ export function CoreInitiativesCarousel() {
 
               {/* Card Content Body */}
               <div className="p-6 flex flex-col flex-1">
-                <h3 className="font-serif font-bold text-lg text-slate-900 mb-2 leading-snug group-hover:text-[#005972] transition-colors">
+                <h3 className="font-serif font-bold text-lg text-slate-900 mb-2 leading-snug group-hover:text-[#0B3B24] transition-colors">
                   {item.title}
                 </h3>
 

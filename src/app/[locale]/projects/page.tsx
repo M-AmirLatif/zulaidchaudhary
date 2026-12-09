@@ -154,7 +154,7 @@ export default function ProjectsPage() {
               {/* Body */}
               <div className="p-6 flex flex-col flex-1 justify-between gap-4">
                 <div className="flex flex-col gap-2">
-                  <h3 className="font-serif font-bold text-xl text-primary-900 group-hover:text-[#005972] transition-colors">
+                  <h3 className="font-serif font-bold text-xl text-primary-900 group-hover:text-[#0B3B24] transition-colors">
                     {project.title}
                   </h3>
 
@@ -166,7 +166,7 @@ export default function ProjectsPage() {
                 <div className="pt-4 border-t border-zinc-100">
                   <Link
                     href={project.href}
-                    className="text-xs sm:text-sm font-semibold text-[#005972] hover:text-accent-gold-dark flex items-center justify-between transition-colors"
+                    className="text-xs sm:text-sm font-semibold text-[#0B3B24] hover:text-accent-gold-dark flex items-center justify-between transition-colors"
                   >
                     <span>{tCommon("learnMore")}</span>
                     <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />

@@ -118,7 +118,7 @@ export default function SocialWelfarePage() {
               <span>100% Direct Distribution to Deserving Widows & Daily-Wage Earners</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Zakat & Sadqa Eligible Assistance Channels</span>
             </div>
@@ -152,7 +152,7 @@ export default function SocialWelfarePage() {
             onClick={() => setActiveTab("programs")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "programs"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -163,7 +163,7 @@ export default function SocialWelfarePage() {
             onClick={() => setActiveTab("apply")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "apply"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -185,7 +185,7 @@ export default function SocialWelfarePage() {
                       <div className="w-12 h-12 rounded-2xl bg-amber-50 text-2xl flex items-center justify-center group-hover:scale-110 transition-transform">
                         {item.icon}
                       </div>
-                      <span className="text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-blue-50 text-[#1A56DB]">
+                      <span className="text-[10px] uppercase font-bold tracking-wider px-3 py-1 rounded-full bg-blue-50 text-[#0F5132]">
                         {item.badge}
                       </span>
                     </div>
@@ -203,7 +203,7 @@ export default function SocialWelfarePage() {
                     <span className="text-xs font-semibold text-zinc-400">Direct Delivery</span>
                     <Link
                       href="/donate"
-                      className="text-xs font-bold text-[#1A56DB] hover:underline flex items-center gap-1"
+                      className="text-xs font-bold text-[#0F5132] hover:underline flex items-center gap-1"
                     >
                       <span>Sponsor this Relief</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -287,7 +287,7 @@ export default function SocialWelfarePage() {
                     <span className="text-xs text-zinc-500 uppercase tracking-wider block font-semibold">
                       Your Tracking Reference
                     </span>
-                    <span className="font-mono font-bold text-xl text-[#1A56DB] block mt-1">
+                    <span className="font-mono font-bold text-xl text-[#0F5132] block mt-1">
                       {submittedRef}
                     </span>
                   </div>
@@ -307,7 +307,7 @@ export default function SocialWelfarePage() {
                         consentAgreed: false,
                       });
                     }}
-                    className="bg-[#1A56DB] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#1546b8] transition-colors mt-2"
+                    className="bg-[#0F5132] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#0B3B24] transition-colors mt-2"
                   >
                     Submit Another Request
                   </button>
@@ -332,7 +332,7 @@ export default function SocialWelfarePage() {
                         value={formData.applicantName}
                         onChange={(e) => setFormData({ ...formData, applicantName: e.target.value })}
                         placeholder="Head of Household"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -344,7 +344,7 @@ export default function SocialWelfarePage() {
                         value={formData.cnicOrId}
                         onChange={(e) => setFormData({ ...formData, cnicOrId: e.target.value })}
                         placeholder="XXXXX-XXXXXXX-X"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -357,7 +357,7 @@ export default function SocialWelfarePage() {
                         max="25"
                         value={formData.familyMembers}
                         onChange={(e) => setFormData({ ...formData, familyMembers: e.target.value })}
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -369,7 +369,7 @@ export default function SocialWelfarePage() {
                         value={formData.monthlyIncome}
                         onChange={(e) => setFormData({ ...formData, monthlyIncome: e.target.value })}
                         placeholder="e.g. 15000"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -381,7 +381,7 @@ export default function SocialWelfarePage() {
                         value={formData.city}
                         onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                         placeholder="e.g. Shorkot, Jhang, Athara Hazari, Ahmedpur Sial"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -393,7 +393,7 @@ export default function SocialWelfarePage() {
                         value={formData.contactNumber}
                         onChange={(e) => setFormData({ ...formData, contactNumber: e.target.value })}
                         placeholder="+92 3XX XXXXXXX"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
                   </div>
@@ -403,7 +403,7 @@ export default function SocialWelfarePage() {
                     <select
                       value={formData.aidType}
                       onChange={(e) => setFormData({ ...formData, aidType: e.target.value })}
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     >
                       <option value="Monthly Food Ration Bag">Monthly Food Ration Bag</option>
                       <option value="Chronic Medicine & Pharmacy Support">Chronic Medicine & Pharmacy Support</option>
@@ -420,7 +420,7 @@ export default function SocialWelfarePage() {
                       value={formData.reasonForAssistance}
                       onChange={(e) => setFormData({ ...formData, reasonForAssistance: e.target.value })}
                       placeholder="State if the family has orphans, widows, or medical disability..."
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -431,7 +431,7 @@ export default function SocialWelfarePage() {
                         required
                         checked={formData.consentAgreed}
                         onChange={(e) => setFormData({ ...formData, consentAgreed: e.target.checked })}
-                        className="mt-1 rounded text-[#1A56DB] focus:ring-[#1A56DB]"
+                        className="mt-1 rounded text-[#0F5132] focus:ring-[#0F5132]"
                       />
                       <span className="text-xs text-zinc-600 leading-snug">
                         I declare that our household meets the poverty verification criteria and authorize foundation representatives to verify our details.
@@ -442,7 +442,7 @@ export default function SocialWelfarePage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                    className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4" />
                     <span>{isSubmitting ? "Submitting Request..." : "Submit Assistance Request"}</span>

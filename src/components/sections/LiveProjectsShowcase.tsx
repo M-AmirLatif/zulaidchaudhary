@@ -84,7 +84,7 @@ export function LiveProjectsShowcase() {
                     p.imagePosition || "object-[center_top]"
                   }`}
                 />
-                <div className="absolute top-4 start-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-[#005972] shadow-sm">
+                <div className="absolute top-4 start-4 bg-white/90 backdrop-blur-md px-3 py-1 rounded-full text-xs font-bold text-[#0B3B24] shadow-sm">
                   {p.category}
                 </div>
               </div>
@@ -92,7 +92,7 @@ export function LiveProjectsShowcase() {
               {/* Card Body */}
               <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between">
                 <div>
-                  <h3 className="font-serif font-bold text-xl text-slate-900 mb-1 group-hover:text-[#009ee2] transition-colors">
+                  <h3 className="font-serif font-bold text-xl text-slate-900 mb-1 group-hover:text-[#0B462B] transition-colors">
                     {p.title}
                   </h3>
                   <p className="text-xs font-semibold text-[#16a34a] mb-3">
@@ -141,7 +141,7 @@ export function LiveProjectsShowcase() {
         <div className="mt-10">
           <Link
             href="/projects"
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#009ee2] hover:text-[#007cb0] transition-colors"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0B462B] hover:text-[#083621] transition-colors"
           >
             <span>View All Active Foundation Projects</span>
             <ArrowRight className="w-4 h-4 rtl:rotate-180" />

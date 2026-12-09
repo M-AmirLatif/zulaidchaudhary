@@ -129,7 +129,7 @@ export default function HospitalPage() {
             </div>
             <div>
               <span className="text-[10px] uppercase font-bold text-slate-400 block tracking-wider">Verification / Helpline</span>
-              <a href="https://wa.me/923016242067" target="_blank" rel="noopener noreferrer" className="font-mono font-bold text-[#005972] text-sm hover:underline block">
+              <a href="https://wa.me/923016242067" target="_blank" rel="noopener noreferrer" className="font-mono font-bold text-[#0B3B24] text-sm hover:underline block">
                 WhatsApp: 0301-6242067
               </a>
               <a href="tel:+923021102682" className="font-mono font-bold text-emerald-700 text-xs hover:underline block">
@@ -147,7 +147,7 @@ export default function HospitalPage() {
               <span>Current Status: Hospital Actively Under Construction (Shorkot)</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Serving District Jhang: Shorkot • Jhang • Athara Hazari • Ahmedpur Sial</span>
             </div>
@@ -198,7 +198,7 @@ export default function HospitalPage() {
               </div>
               <div className="flex justify-between">
                 <span className="text-zinc-500">WhatsApp / JazzCash:</span>
-                <span className="font-mono font-bold text-[#005972]">0301-6242067</span>
+                <span className="font-mono font-bold text-[#0B3B24]">0301-6242067</span>
               </div>
             </div>
           </div>
@@ -210,7 +210,7 @@ export default function HospitalPage() {
             onClick={() => setActiveTab("vision")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "vision"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -221,7 +221,7 @@ export default function HospitalPage() {
             onClick={() => setActiveTab("facilities")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "facilities"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -232,7 +232,7 @@ export default function HospitalPage() {
             onClick={() => setActiveTab("updates")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "updates"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -246,7 +246,7 @@ export default function HospitalPage() {
             {/* Overview Card */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center bg-white rounded-3xl border border-zinc-200/80 p-8 sm:p-10 shadow-xl">
               <div className="lg:col-span-7 flex flex-col gap-5 text-charcoal-muted text-sm sm:text-base leading-relaxed">
-                <span className="text-xs uppercase tracking-widest text-[#1A56DB] font-bold">
+                <span className="text-xs uppercase tracking-widest text-[#0F5132] font-bold">
                   Founder-Led Healthcare Mission
                 </span>
                 <h3 className="font-serif font-bold text-2xl sm:text-3xl text-primary-900 leading-snug">
@@ -362,7 +362,7 @@ export default function HospitalPage() {
 
               <Link
                 href="/get-involved"
-                className="bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow whitespace-nowrap transition-colors"
+                className="bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow whitespace-nowrap transition-colors"
               >
                 Join Medical Advisory Circle
               </Link>

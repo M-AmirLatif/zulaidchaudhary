@@ -126,10 +126,10 @@ export function Hero() {
   const current = HERO_SLIDES[currentSlide];
 
   return (
-    <section className="relative w-full bg-gradient-to-b from-[#d9f1fc] via-[#edf7fd] to-[#f8fbfd] pt-6 pb-16 lg:pb-24 overflow-hidden">
+    <section className="relative w-full bg-gradient-to-b from-[#E8F0EA] via-[#F3F7F4] to-[#FAF8F3] pt-6 pb-16 lg:pb-24 overflow-hidden">
       {/* 1. MTJ Signature Hero Banner Composition */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="relative rounded-3xl bg-white/70 backdrop-blur-md border border-[#cbe7f7] p-6 sm:p-10 lg:p-12 shadow-xl shadow-sky-900/5">
+        <div className="relative rounded-3xl bg-white/70 backdrop-blur-md border border-[#C6D8CC] p-6 sm:p-10 lg:p-12 shadow-xl shadow-emerald-950/10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             
             {/* Left Column: Founder Photo & Visual Collage with Circular Arrows */}
@@ -146,14 +146,14 @@ export function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/70 via-transparent to-transparent" />
                 
                 {/* Floating Badge */}
-                <div className="absolute top-4 start-4 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-[#005972] shadow flex items-center gap-1.5">
+                <div className="absolute top-4 start-4 bg-white/90 backdrop-blur-md px-3.5 py-1.5 rounded-full text-xs font-bold text-[#0B3B24] shadow flex items-center gap-1.5">
                   <Sparkles className="w-3.5 h-3.5 text-amber-500" />
                   <span>{current.badge}</span>
                 </div>
 
                 {/* Bottom Photo Caption */}
                 <div className="absolute bottom-4 start-4 end-4 text-white">
-                  <p className="text-xs uppercase tracking-wider text-sky-200 font-semibold">Founder & Patron</p>
+                  <p className="text-xs uppercase tracking-wider text-amber-200 font-semibold">Founder & Patron</p>
                   <p className="text-base sm:text-lg font-bold font-serif">Zulaid Chaudhary</p>
                   <p className="text-[11px] text-zinc-300">~25-30 Free Patient Surgeries • ZCF General & Welfare Hospital (Shorkot)</p>
                 </div>
@@ -168,7 +168,7 @@ export function Hero() {
                       onClick={() => setCurrentSlide(idx)}
                       aria-label={`Slide ${idx + 1}`}
                       className={`h-2.5 rounded-full transition-all ${
-                        idx === currentSlide ? "w-8 bg-[#009ee2]" : "w-2.5 bg-slate-300 hover:bg-slate-400"
+                        idx === currentSlide ? "w-8 bg-[#0B462B]" : "w-2.5 bg-slate-300 hover:bg-slate-400"
                       }`}
                     />
                   ))}
@@ -179,7 +179,7 @@ export function Hero() {
                     onClick={() =>
                       setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
                     }
-                    className="w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:bg-[#009ee2] hover:text-white flex items-center justify-center transition-all"
+                    className="w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:bg-[#0B462B] hover:text-white flex items-center justify-center transition-all"
                     aria-label="Previous slide"
                   >
                     <ChevronLeft className="w-5 h-5" />
@@ -188,7 +188,7 @@ export function Hero() {
                     onClick={() =>
                       setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length)
                     }
-                    className="w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:bg-[#009ee2] hover:text-white flex items-center justify-center transition-all"
+                    className="w-9 h-9 rounded-full bg-white shadow-md border border-slate-200 text-slate-700 hover:bg-[#0B462B] hover:text-white flex items-center justify-center transition-all"
                     aria-label="Next slide"
                   >
                     <ChevronRight className="w-5 h-5" />
@@ -202,7 +202,7 @@ export function Hero() {
               
               {/* Nastaliq Urdu Calligraphy Block */}
               <div className="mb-6 p-4 sm:p-5 rounded-2xl bg-[#f0f8fd] border border-[#d6ecfa]" dir="rtl">
-                <div className="font-urdu text-2xl sm:text-3xl lg:text-4xl font-bold text-[#005972] leading-[1.65]">
+                <div className="font-urdu text-2xl sm:text-3xl lg:text-4xl font-bold text-[#0B3B24] leading-[1.65]">
                   {current.taglineUrdu}
                 </div>
                 <div className="font-urdu text-lg sm:text-2xl lg:text-3xl font-semibold text-[#16a34a] leading-[1.65] mt-6 sm:mt-7">
@@ -222,15 +222,15 @@ export function Hero() {
 
               {/* Verified Trust Badges */}
               <div className="flex flex-wrap items-center gap-4 mt-6 pt-6 border-t border-slate-200/80">
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#005972]">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B3B24]">
                   <CheckCircle2 className="w-4 h-4 text-[#16a34a]" />
                   <span>100% Direct Medical Care</span>
                 </div>
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#005972]">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B3B24]">
                   <CheckCircle2 className="w-4 h-4 text-[#16a34a]" />
                   <span>Audit-Tracked Subsidies</span>
                 </div>
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#005972]">
+                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-[#0B3B24]">
                   <CheckCircle2 className="w-4 h-4 text-[#16a34a]" />
                   <span>Animal Trauma Rescue</span>
                 </div>
@@ -240,14 +240,14 @@ export function Hero() {
               <div className="flex flex-wrap items-center gap-3.5 mt-6">
                 <Link
                   href={current.primaryCtaLink}
-                  className="bg-[#d92525] hover:bg-[#b91c1c] text-white font-bold px-6 sm:px-8 py-3.5 rounded-xl shadow-lg transition-all hover:scale-105 flex items-center gap-2 text-sm"
+                  className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold px-6 sm:px-8 py-3.5 rounded-xl shadow-lg transition-all hover:scale-105 flex items-center gap-2 text-sm"
                 >
                   <Heart className="w-4 h-4 fill-white" />
                   <span>{current.primaryCtaText}</span>
                 </Link>
                 <Link
                   href="/projects"
-                  className="bg-[#005972] hover:bg-[#004356] text-white font-semibold px-6 py-3.5 rounded-xl shadow transition-all text-sm"
+                  className="bg-[#0B3B24] hover:bg-[#072818] text-white font-semibold px-6 py-3.5 rounded-xl shadow transition-all text-sm"
                 >
                   View Live Projects
                 </Link>
@@ -394,7 +394,7 @@ export function Hero() {
                 >
                   <Minus className="w-3.5 h-3.5" />
                 </button>
-                <span className="px-4 font-bold text-sm text-[#005972]">
+                <span className="px-4 font-bold text-sm text-[#0B3B24]">
                   {currency} {effectiveAmount.toLocaleString()}
                 </span>
                 <button
@@ -458,7 +458,7 @@ export function Hero() {
                 href={`/donate?amount=${effectiveAmount}&currency=${currency}&project=${encodeURIComponent(
                   selectedProject
                 )}&type=${givingType}&freq=${frequency}`}
-                className="bg-[#d92525] hover:bg-[#b91c1c] text-white font-extrabold px-8 py-3 rounded-xl text-sm sm:text-base shadow-lg transition-all hover:scale-105 flex items-center gap-2 whitespace-nowrap shrink-0"
+                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-extrabold px-8 py-3 rounded-xl text-sm sm:text-base shadow-lg transition-all hover:scale-105 flex items-center gap-2 whitespace-nowrap shrink-0"
               >
                 <Heart className="w-4 h-4 fill-white" />
                 <span>Donate</span>

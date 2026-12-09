@@ -20,7 +20,7 @@ const STATS = [
     label: "Charity Hospital Under Construction",
     desc: "ZCF - General and Welfare Hospital actively under construction on Dabklan Road, Shorkot.",
     icon: Building2,
-    bgCircle: "bg-sky-100 text-[#009ee2]",
+    bgCircle: "bg-emerald-100 text-[#0B462B]",
   },
   {
     value: "4",
@@ -34,7 +34,7 @@ const STATS = [
     label: "Direct Clinical Transparency",
     desc: "No invented numbers—every milestone is governed by admin-verified records.",
     icon: ShieldCheck,
-    bgCircle: "bg-teal-100 text-[#005972]",
+    bgCircle: "bg-teal-100 text-[#0B3B24]",
   },
   {
     value: "2",
@@ -88,7 +88,7 @@ export function CumulativeImpactGrid() {
 
                 {/* Number & Text */}
                 <div className="flex flex-col">
-                  <div className="font-serif font-extrabold text-2xl sm:text-3xl text-slate-900 group-hover:text-[#009ee2] transition-colors leading-none mb-1.5">
+                  <div className="font-serif font-extrabold text-2xl sm:text-3xl text-slate-900 group-hover:text-[#0B462B] transition-colors leading-none mb-1.5">
                     {s.value}
                   </div>
                   <div className="font-bold text-sm text-slate-800 mb-1 leading-snug">

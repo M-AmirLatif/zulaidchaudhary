@@ -12,23 +12,23 @@ import {
 
 export function Footer() {
   return (
-    <footer className="w-full bg-[#ebf8ff] text-slate-800 border-t border-[#cbe7f7]">
+    <footer className="w-full bg-[#EDF3EE] text-slate-800 border-t-4 border-[#B48327]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         
         {/* Main 4-Column Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#c2e2f5]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-[#C6D8CC]">
           
           {/* Column 1: Brand & Socials (4 Cols) */}
           <div className="lg:col-span-4 flex flex-col gap-4">
             <Link href="/" className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-2xl bg-[#009ee2] text-white flex items-center justify-center font-serif font-extrabold text-xl shadow">
+              <div className="w-11 h-11 rounded-2xl bg-[#0B462B] text-white flex items-center justify-center font-serif font-extrabold text-xl shadow">
                 ZCF
               </div>
               <div className="flex flex-col">
                 <span className="font-serif font-extrabold text-lg text-slate-900">
                   Zulaid Chaudhary Foundation
                 </span>
-                <span className="text-[11px] text-[#005972] font-semibold tracking-wide">
+                <span className="text-[11px] text-[#0B3B24] font-semibold tracking-wide">
                   Humanity • Healthcare • Hope • Justice
                 </span>
               </div>
@@ -39,18 +39,18 @@ export function Footer() {
             </p>
 
             {/* Founder Official Contact & JazzCash Quick Strip */}
-            <div className="p-3.5 rounded-2xl bg-white border border-[#cbe7f7] shadow-sm flex flex-col gap-1.5 text-xs">
-              <span className="font-bold text-slate-900 text-[11px] uppercase tracking-wider text-[#005972]">
+            <div className="p-3.5 rounded-2xl bg-white border border-[#C6D8CC] shadow-sm flex flex-col gap-1.5 text-xs">
+              <span className="font-bold text-slate-900 text-[11px] uppercase tracking-wider text-[#0B3B24]">
                 Founder Official Desk
               </span>
               <div className="flex flex-col gap-1 text-[11px] text-slate-600">
-                <a href="mailto:zulaidchaudharyfoundation@gmail.com" className="hover:text-[#009ee2] font-mono break-all">
+                <a href="mailto:zulaidchaudharyfoundation@gmail.com" className="hover:text-[#0B462B] font-mono break-all">
                   ✉️ zulaidchaudharyfoundation@gmail.com
                 </a>
                 <a href="https://wa.me/923016242067" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-600 font-mono">
                   📞 Founder / WhatsApp: +92 301 6242067
                 </a>
-                <a href="tel:+923021102682" className="hover:text-[#009ee2] font-mono">
+                <a href="tel:+923021102682" className="hover:text-[#0B462B] font-mono">
                   ☎️ Official Helpline: 0302-1102682
                 </a>
                 <span className="text-amber-800 font-semibold font-mono bg-amber-50 px-2 py-0.5 rounded border border-amber-200 self-start">
@@ -60,9 +60,9 @@ export function Footer() {
             </div>
 
             {/* Live Case & Application Tracking Quick CTA */}
-            <div className="mt-2 p-3 rounded-2xl bg-white border border-[#cbe7f7] shadow-sm flex items-center justify-between gap-3">
+            <div className="mt-2 p-3 rounded-2xl bg-white border border-[#C6D8CC] shadow-sm flex items-center justify-between gap-3">
               <div className="flex items-center gap-2.5">
-                <Search className="w-4 h-4 text-[#009ee2] shrink-0" />
+                <Search className="w-4 h-4 text-[#0B462B] shrink-0" />
                 <div className="flex flex-col">
                   <span className="text-xs font-bold text-slate-900">Track Case or Application</span>
                   <span className="text-[10px] text-slate-500">Real-time status across all foundation modules</span>
@@ -70,7 +70,7 @@ export function Footer() {
               </div>
               <Link
                 href="/track"
-                className="px-3.5 py-1.5 rounded-full bg-[#009ee2] text-white font-bold text-xs hover:bg-[#0085be] transition-colors whitespace-nowrap shadow-sm"
+                className="px-3.5 py-1.5 rounded-full bg-[#0B462B] text-white font-bold text-xs hover:bg-[#083621] transition-colors whitespace-nowrap shadow-sm"
               >
                 Track Now
               </Link>
@@ -148,12 +148,12 @@ export function Footer() {
 
           {/* Column 2: Legal & Institutional Policies (3 Cols) */}
           <div className="lg:col-span-3 flex flex-col gap-3">
-            <h4 className="font-serif font-bold text-sm text-[#005972] uppercase tracking-wider">
+            <h4 className="font-serif font-bold text-sm text-[#0B3B24] uppercase tracking-wider">
               Legal & Transparency
             </h4>
             
             <div className="space-y-3 text-xs text-slate-600 font-sans">
-              <div className="bg-white p-3 rounded-2xl border border-[#cbe7f7] shadow-sm flex flex-col gap-1">
+              <div className="bg-white p-3 rounded-2xl border border-[#C6D8CC] shadow-sm flex flex-col gap-1">
                 <span className="font-bold text-slate-900 flex items-center gap-1.5">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#16a34a]" />
                   <span>Legal Status Notice</span>
@@ -164,20 +164,20 @@ export function Footer() {
               </div>
 
               <div className="flex flex-col gap-2 pt-1 font-medium">
-                <Link href="/policies/privacy" className="flex items-center gap-1.5 hover:text-[#009ee2] transition-colors">
-                  <Lock className="w-3.5 h-3.5 text-[#009ee2] shrink-0" />
+                <Link href="/policies/privacy" className="flex items-center gap-1.5 hover:text-[#0B462B] transition-colors">
+                  <Lock className="w-3.5 h-3.5 text-[#0B462B] shrink-0" />
                   <span>Patient Privacy & Data Protection</span>
                 </Link>
-                <Link href="/policies/terms" className="flex items-center gap-1.5 hover:text-[#009ee2] transition-colors">
-                  <FileText className="w-3.5 h-3.5 text-[#009ee2] shrink-0" />
+                <Link href="/policies/terms" className="flex items-center gap-1.5 hover:text-[#0B462B] transition-colors">
+                  <FileText className="w-3.5 h-3.5 text-[#0B462B] shrink-0" />
                   <span>Terms of Service & Legal Jurisdiction</span>
                 </Link>
-                <Link href="/policies/donation-policy" className="flex items-center gap-1.5 hover:text-[#009ee2] transition-colors">
-                  <FileText className="w-3.5 h-3.5 text-[#009ee2] shrink-0" />
+                <Link href="/policies/donation-policy" className="flex items-center gap-1.5 hover:text-[#0B462B] transition-colors">
+                  <FileText className="w-3.5 h-3.5 text-[#0B462B] shrink-0" />
                   <span>Donation, Receipt & Refund Policy</span>
                 </Link>
-                <Link href="/policies/volunteer-code-of-conduct" className="flex items-center gap-1.5 hover:text-[#009ee2] transition-colors">
-                  <HeartHandshake className="w-3.5 h-3.5 text-[#009ee2] shrink-0" />
+                <Link href="/policies/volunteer-code-of-conduct" className="flex items-center gap-1.5 hover:text-[#0B462B] transition-colors">
+                  <HeartHandshake className="w-3.5 h-3.5 text-[#0B462B] shrink-0" />
                   <span>Volunteer Code of Conduct</span>
                 </Link>
               </div>
@@ -186,37 +186,37 @@ export function Footer() {
 
           {/* Column 3: Giving & Core Initiatives (3 Cols) */}
           <div className="lg:col-span-3 flex flex-col gap-3">
-            <h4 className="font-serif font-bold text-sm text-[#005972] uppercase tracking-wider">
+            <h4 className="font-serif font-bold text-sm text-[#0B3B24] uppercase tracking-wider">
               Humanitarian Programs
             </h4>
             <ul className="flex flex-col gap-2.5 text-xs font-semibold text-slate-600">
               <li>
-                <Link href="/our-work/medical-assistance" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/medical-assistance" className="hover:text-[#0B462B] transition-colors">
                   🏥 Free Medical Treatment & Surgery
                 </Link>
               </li>
               <li>
-                <Link href="/our-work/hospital" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/hospital" className="hover:text-[#0B462B] transition-colors">
                   🏗️ Charity Hospital Under Construction
                 </Link>
               </li>
               <li>
-                <Link href="/our-work/animal-welfare" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/animal-welfare" className="hover:text-[#0B462B] transition-colors">
                   🐾 Animal Welfare & Equine Rescue
                 </Link>
               </li>
               <li>
-                <Link href="/our-work/social-welfare" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/social-welfare" className="hover:text-[#0B462B] transition-colors">
                   🌾 Food & Monthly Ration Distribution
                 </Link>
               </li>
               <li>
-                <Link href="/our-work/environment" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/environment" className="hover:text-[#0B462B] transition-colors">
                   🌱 Clean Water Wells & Tree Plantation
                 </Link>
               </li>
               <li>
-                <Link href="/our-work/human-rights" className="hover:text-[#009ee2] transition-colors">
+                <Link href="/our-work/human-rights" className="hover:text-[#0B462B] transition-colors">
                   ⚖️ Human Rights & Palestine Advocacy
                 </Link>
               </li>
@@ -225,27 +225,27 @@ export function Footer() {
 
           {/* Column 4: Quick Navigation (2 Cols) */}
           <div className="lg:col-span-2 flex flex-col gap-3">
-            <h4 className="font-serif font-bold text-sm text-[#005972] uppercase tracking-wider">
+            <h4 className="font-serif font-bold text-sm text-[#0B3B24] uppercase tracking-wider">
               Quick Links
             </h4>
             <ul className="flex flex-col gap-2.5 text-xs font-semibold text-slate-600">
-              <li><Link href="/" className="hover:text-[#009ee2] transition-colors">Home</Link></li>
-              <li><Link href="/about" className="hover:text-[#009ee2] transition-colors">About Us</Link></li>
-              <li><Link href="/about/founder" className="hover:text-[#009ee2] transition-colors">Founder Profile</Link></li>
-              <li><Link href="/articles" className="hover:text-[#009ee2] transition-colors">Founder&apos;s Columns</Link></li>
-              <li><Link href="/transparency" className="hover:text-[#009ee2] transition-colors">Transparency Ledger</Link></li>
-              <li><Link href="/get-involved" className="hover:text-[#009ee2] transition-colors">Volunteer With Us</Link></li>
-              <li><Link href="/track" className="hover:text-[#009ee2] transition-colors">Status Tracker</Link></li>
-              <li><Link href="/contact" className="hover:text-[#009ee2] transition-colors">Contact & Complaints</Link></li>
+              <li><Link href="/" className="hover:text-[#0B462B] transition-colors">Home</Link></li>
+              <li><Link href="/about" className="hover:text-[#0B462B] transition-colors">About Us</Link></li>
+              <li><Link href="/about/founder" className="hover:text-[#0B462B] transition-colors">Founder Profile</Link></li>
+              <li><Link href="/articles" className="hover:text-[#0B462B] transition-colors">Founder&apos;s Columns</Link></li>
+              <li><Link href="/transparency" className="hover:text-[#0B462B] transition-colors">Transparency Ledger</Link></li>
+              <li><Link href="/get-involved" className="hover:text-[#0B462B] transition-colors">Volunteer With Us</Link></li>
+              <li><Link href="/track" className="hover:text-[#0B462B] transition-colors">Status Tracker</Link></li>
+              <li><Link href="/contact" className="hover:text-[#0B462B] transition-colors">Contact & Complaints</Link></li>
             </ul>
           </div>
 
         </div>
 
         {/* Full-Width Multi-City Regional Directory */}
-        <div className="py-10 border-b border-[#c2e2f5]">
+        <div className="py-10 border-b border-[#C6D8CC]">
           <div className="text-center mb-6">
-            <h4 className="font-serif font-bold text-sm text-[#005972] uppercase tracking-wider">
+            <h4 className="font-serif font-bold text-sm text-[#0B3B24] uppercase tracking-wider">
               Main Secretariat & Regional Branches
             </h4>
             <p className="text-[11px] text-slate-500 mt-1">
@@ -265,15 +265,15 @@ export function Footer() {
               <p className="text-[11px] leading-relaxed text-slate-500">
                 Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang
               </p>
-              <div className="mt-auto pt-2 border-t border-slate-100 flex flex-col gap-0.5 text-[11px] font-mono text-[#005972]">
+              <div className="mt-auto pt-2 border-t border-slate-100 flex flex-col gap-0.5 text-[11px] font-mono text-[#0B3B24]">
                 <span>WhatsApp: 0301-6242067</span>
                 <span className="text-[10px] text-emerald-700 font-sans font-semibold">ZCF - General and Welfare Hospital</span>
               </div>
             </div>
 
             {/* Jhang */}
-            <div className="bg-white p-4 rounded-2xl border border-[#cbe7f7] shadow-sm flex flex-col gap-1.5">
-              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#005972] px-2 py-0.5 rounded-full self-start">
+            <div className="bg-white p-4 rounded-2xl border border-[#C6D8CC] shadow-sm flex flex-col gap-1.5">
+              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#0B3B24] px-2 py-0.5 rounded-full self-start">
                 Regional Center
               </span>
               <span className="font-serif font-bold text-slate-900 text-sm mt-1">
@@ -282,14 +282,14 @@ export function Footer() {
               <p className="text-[11px] leading-relaxed text-slate-500">
                 District Headquarters Public Welfare & Healthcare Liaison, Jhang, Punjab
               </p>
-              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#005972]">
+              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#0B3B24]">
                 <span>Contact: 0301-6242067</span>
               </div>
             </div>
 
             {/* Athara Hazari */}
-            <div className="bg-white p-4 rounded-2xl border border-[#cbe7f7] shadow-sm flex flex-col gap-1.5">
-              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#005972] px-2 py-0.5 rounded-full self-start">
+            <div className="bg-white p-4 rounded-2xl border border-[#C6D8CC] shadow-sm flex flex-col gap-1.5">
+              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#0B3B24] px-2 py-0.5 rounded-full self-start">
                 Regional Center
               </span>
               <span className="font-serif font-bold text-slate-900 text-sm mt-1">
@@ -298,14 +298,14 @@ export function Footer() {
               <p className="text-[11px] leading-relaxed text-slate-500">
                 Community Outreach & Family Assistance Liaison, Tehsil Athara Hazari, District Jhang
               </p>
-              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#005972]">
+              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#0B3B24]">
                 <span>Contact: 0301-6242067</span>
               </div>
             </div>
 
             {/* Ahmedpur Sial */}
-            <div className="bg-white p-4 rounded-2xl border border-[#cbe7f7] shadow-sm flex flex-col gap-1.5">
-              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#005972] px-2 py-0.5 rounded-full self-start">
+            <div className="bg-white p-4 rounded-2xl border border-[#C6D8CC] shadow-sm flex flex-col gap-1.5">
+              <span className="text-[9px] uppercase font-bold tracking-widest bg-blue-100 text-[#0B3B24] px-2 py-0.5 rounded-full self-start">
                 Regional Center
               </span>
               <span className="font-serif font-bold text-slate-900 text-sm mt-1">
@@ -314,7 +314,7 @@ export function Footer() {
               <p className="text-[11px] leading-relaxed text-slate-500">
                 Welfare & Emergency Relief Desk, Tehsil Ahmedpur Sial, District Jhang
               </p>
-              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#005972]">
+              <div className="mt-auto pt-2 border-t border-slate-100 text-[11px] font-mono text-[#0B3B24]">
                 <span>Contact: 0301-6242067</span>
               </div>
             </div>
@@ -329,19 +329,19 @@ export function Footer() {
 
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-2">
             <span className="text-[11px] font-medium text-slate-500 w-full sm:w-auto">Payment Gateways (Test Mode):</span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
+            <span className="font-mono text-[10px] bg-white border border-[#C6D8CC] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               VISA
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
+            <span className="font-mono text-[10px] bg-white border border-[#C6D8CC] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Mastercard
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
+            <span className="font-mono text-[10px] bg-white border border-[#C6D8CC] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Meezan Bank
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
+            <span className="font-mono text-[10px] bg-white border border-[#C6D8CC] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               JazzCash
             </span>
-            <span className="font-mono text-[10px] bg-white border border-[#cbe7f7] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
+            <span className="font-mono text-[10px] bg-white border border-[#C6D8CC] px-2 py-0.5 rounded text-slate-700 shadow-sm whitespace-nowrap">
               Easypaisa
             </span>
           </div>

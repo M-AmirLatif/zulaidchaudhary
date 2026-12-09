@@ -64,7 +64,7 @@ export function DualActionTriptych() {
 
             {/* Rotated Vertical Badge */}
             <div className="absolute top-16 -start-8 rotate-90 origin-top-left z-20">
-              <span className="bg-[#d92525] text-white text-[10px] font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-b-md shadow-md">
+              <span className="bg-[#B48327] text-white text-[10px] font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-b-md shadow-md">
                 DONATE NOW
               </span>
             </div>
@@ -82,7 +82,7 @@ export function DualActionTriptych() {
               </p>
               <Link
                 href="/donate?project=Hospital%20Construction%20Fund"
-                className="bg-[#d92525] hover:bg-[#b91c1c] text-white font-bold text-xs sm:text-sm px-8 py-3.5 rounded-full shadow-xl transition-all hover:scale-105 flex items-center gap-2"
+                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs sm:text-sm px-8 py-3.5 rounded-full shadow-xl transition-all hover:scale-105 flex items-center gap-2"
               >
                 <Heart className="w-4 h-4 fill-white" />
                 <span>Support Hospital Brick by Brick</span>
@@ -104,7 +104,7 @@ export function DualActionTriptych() {
 
             {/* Rotated Vertical Badge */}
             <div className="absolute top-16 -start-8 rotate-90 origin-top-left z-20">
-              <span className="bg-[#005972] text-white text-[10px] font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-b-md shadow-md">
+              <span className="bg-[#0B3B24] text-white text-[10px] font-extrabold uppercase tracking-widest px-4 py-1.5 rounded-b-md shadow-md">
                 BECOME VOLUNTEER
               </span>
             </div>
@@ -122,7 +122,7 @@ export function DualActionTriptych() {
               </p>
               <Link
                 href="/get-involved"
-                className="bg-[#005972] hover:bg-[#004356] text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full shadow-lg transition-all hover:scale-105 flex items-center gap-2"
+                className="bg-[#0B3B24] hover:bg-[#072818] text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-full shadow-lg transition-all hover:scale-105 flex items-center gap-2"
               >
                 <Users className="w-4 h-4" />
                 <span>Join Support Community</span>

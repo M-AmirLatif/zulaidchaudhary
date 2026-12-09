@@ -19,17 +19,17 @@ export function SubscribeBanner() {
   };
 
   return (
-    <section className="py-16 sm:py-20 px-4 bg-[#009ee2] text-white">
+    <section className="py-16 sm:py-20 px-4 bg-[#0B462B] text-white">
       <div className="max-w-5xl mx-auto flex flex-col items-center text-center gap-6">
         
         <div className="flex flex-col gap-2">
-          <span className="text-xs uppercase tracking-widest text-sky-100 font-bold">
+          <span className="text-xs uppercase tracking-widest text-emerald-100 font-bold">
             Stay Connected With Ground Realities
           </span>
           <h2 className="font-serif font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
             SUBSCRIBE
           </h2>
-          <p className="text-sm sm:text-base text-sky-100 max-w-xl mx-auto leading-relaxed font-sans">
+          <p className="text-sm sm:text-base text-emerald-100 max-w-xl mx-auto leading-relaxed font-sans">
             Sign up with your email address to receive verified clinical case updates, hospital construction milestones, and quarterly financial reports.
           </p>
         </div>
@@ -68,14 +68,14 @@ export function SubscribeBanner() {
             />
             <button
               type="submit"
-              className="w-full sm:w-auto bg-[#16a34a] hover:bg-[#15803d] text-white font-bold py-3 px-8 rounded-xl text-xs shadow-xl transition-all hover:scale-105 whitespace-nowrap"
+              className="w-full sm:w-auto bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold py-3 px-8 rounded-xl text-xs shadow-xl transition-all hover:scale-105 whitespace-nowrap"
             >
               SUBSCRIBE
             </button>
           </form>
         )}
 
-        <div className="flex items-center gap-2 text-[11px] text-sky-100">
+        <div className="flex items-center gap-2 text-[11px] text-emerald-100">
           <ShieldCheck className="w-3.5 h-3.5 text-amber-300" />
           <span>We respect your privacy. Data is strictly confidential under GDPR-aligned protocols.</span>
         </div>

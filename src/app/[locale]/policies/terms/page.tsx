@@ -22,7 +22,7 @@ export default function TermsOfServicePage() {
 
           {/* Page Header */}
           <div className="flex flex-col gap-3">
-            <div className="inline-flex items-center gap-2 bg-blue-100 text-[#1A56DB] border border-blue-200 px-3.5 py-1.5 rounded-full text-xs font-bold self-start font-sans">
+            <div className="inline-flex items-center gap-2 bg-blue-100 text-[#0F5132] border border-blue-200 px-3.5 py-1.5 rounded-full text-xs font-bold self-start font-sans">
               <Scale className="w-3.5 h-3.5" />
               <span>قانونی فریم ورک اور ضوابط</span>
             </div>
@@ -54,7 +54,7 @@ export default function TermsOfServicePage() {
             
             <section className="flex flex-col gap-3">
               <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">01</span>
+                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">01</span>
                 <span>شرائط کی منظوری اور قانونی استعمال</span>
               </h3>
               <p className="text-charcoal-muted text-sm leading-relaxed">
@@ -64,7 +64,7 @@ export default function TermsOfServicePage() {
 
             <section className="flex flex-col gap-3">
               <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">02</span>
+                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">02</span>
                 <span>امداد کی درخواستوں کی درستگی</span>
               </h3>
               <p className="text-charcoal-muted text-sm leading-relaxed">
@@ -74,7 +74,7 @@ export default function TermsOfServicePage() {
 
             <section className="flex flex-col gap-3">
               <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">03</span>
+                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">03</span>
                 <span>دانشورانہ ملکیت (Intellectual Property)</span>
               </h3>
               <p className="text-charcoal-muted text-sm leading-relaxed">
@@ -84,7 +84,7 @@ export default function TermsOfServicePage() {
 
             <section className="flex flex-col gap-3">
               <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">04</span>
+                <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">04</span>
                 <span>قانونی دائرہ اختیار (Jurisdiction)</span>
               </h3>
               <p className="text-charcoal-muted text-sm leading-relaxed">
@@ -114,7 +114,7 @@ export default function TermsOfServicePage() {
 
         {/* Page Header */}
         <div className="flex flex-col gap-3">
-          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#1A56DB] border border-blue-200 px-3.5 py-1.5 rounded-full text-xs font-bold self-start">
+          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#0F5132] border border-blue-200 px-3.5 py-1.5 rounded-full text-xs font-bold self-start">
             <Scale className="w-3.5 h-3.5" />
             <span>LEGAL FRAMEWORK & USER AGREEMENT</span>
           </div>
@@ -146,7 +146,7 @@ export default function TermsOfServicePage() {
           
           <section className="flex flex-col gap-3">
             <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">01</span>
+              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">01</span>
               <span>Acceptance & Lawful Use</span>
             </h3>
             <p className="text-charcoal-muted text-xs sm:text-sm">
@@ -156,7 +156,7 @@ export default function TermsOfServicePage() {
 
           <section className="flex flex-col gap-3">
             <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">02</span>
+              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">02</span>
               <span>Factual Accuracy of Submissions</span>
             </h3>
             <p className="text-charcoal-muted text-xs sm:text-sm">
@@ -166,7 +166,7 @@ export default function TermsOfServicePage() {
 
           <section className="flex flex-col gap-3">
             <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">03</span>
+              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">03</span>
               <span>Intellectual Property & Brand Integrity</span>
             </h3>
             <p className="text-charcoal-muted text-xs sm:text-sm">
@@ -176,7 +176,7 @@ export default function TermsOfServicePage() {
 
           <section className="flex flex-col gap-3">
             <h3 className="font-serif font-bold text-xl text-primary-950 flex items-center gap-2.5">
-              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#1A56DB] text-xs font-mono font-bold flex items-center justify-center">04</span>
+              <span className="w-7 h-7 rounded-lg bg-blue-50 text-[#0F5132] text-xs font-mono font-bold flex items-center justify-center">04</span>
               <span>Governing Law & Legal Jurisdiction</span>
             </h3>
             <p className="text-charcoal-muted text-xs sm:text-sm">

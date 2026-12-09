@@ -73,7 +73,7 @@ export default function TransparencyPage() {
               <span>Legal Disclosure: Registration In Progress with Regulatory Authorities</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <CheckCircle2 className="w-4 h-4 shrink-0" />
               <span>Verified Milestone: Approximately 25–30 Treated Patients</span>
             </div>

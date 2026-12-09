@@ -98,7 +98,7 @@ export default function HumanRightsPage() {
               <span>Strictly Lawful, Peaceful & Sourced Human Rights Policy</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Universal Declaration of Human Rights (UDHR) Aligned</span>
             </div>
@@ -132,7 +132,7 @@ export default function HumanRightsPage() {
             onClick={() => setActiveTab("pillars")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "pillars"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -143,7 +143,7 @@ export default function HumanRightsPage() {
             onClick={() => setActiveTab("briefings")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "briefings"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -180,7 +180,7 @@ export default function HumanRightsPage() {
 
                     <div className="flex flex-wrap gap-2 pt-2">
                       {p.topics.map((t) => (
-                        <span key={t} className="text-[11px] font-semibold text-[#1A56DB] bg-blue-50 px-2.5 py-1 rounded-lg">
+                        <span key={t} className="text-[11px] font-semibold text-[#0F5132] bg-blue-50 px-2.5 py-1 rounded-lg">
                           #{t}
                         </span>
                       ))}
@@ -191,7 +191,7 @@ export default function HumanRightsPage() {
                     <span className="text-xs font-semibold text-zinc-400">Peaceful Advocacy</span>
                     <Link
                       href="/articles"
-                      className="text-xs font-bold text-[#1A56DB] hover:underline flex items-center gap-1"
+                      className="text-xs font-bold text-[#0F5132] hover:underline flex items-center gap-1"
                     >
                       <span>Read Articles</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -249,7 +249,7 @@ export default function HumanRightsPage() {
                 >
                   <div className="flex flex-col gap-3">
                     <div className="flex items-center justify-between border-b border-zinc-100 pb-3">
-                      <span className="font-mono font-bold text-xs text-[#1A56DB] bg-blue-50 px-2 py-0.5 rounded">
+                      <span className="font-mono font-bold text-xs text-[#0F5132] bg-blue-50 px-2 py-0.5 rounded">
                         {b.ref}
                       </span>
                       <span className="text-[11px] text-zinc-400 font-semibold">{b.date}</span>

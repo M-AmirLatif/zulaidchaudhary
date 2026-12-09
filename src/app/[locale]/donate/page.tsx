@@ -653,7 +653,7 @@ export default function DonatePage() {
                       <p className="text-[11px] text-zinc-500 leading-relaxed pt-1 border-t border-zinc-100">
                         In accordance with official registration and regulatory protocol, our dedicated foundation bank accounts will be published once officially confirmed.
                       </p>
-                      <div className="text-[11px] text-[#005972] font-semibold pt-1">
+                      <div className="text-[11px] text-[#0B3B24] font-semibold pt-1">
                         Verification / Pledges WhatsApp: <span className="font-mono font-bold">0301-6242067</span>
                       </div>
                     </div>

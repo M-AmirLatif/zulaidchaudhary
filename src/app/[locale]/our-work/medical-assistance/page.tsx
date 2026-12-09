@@ -164,7 +164,7 @@ export default function MedicalAssistancePage() {
       <div className="max-w-6xl mx-auto flex flex-col gap-12">
         {/* 1. Header Banner */}
         <div className="flex flex-col gap-4 text-center items-center">
-          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#1A56DB] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
+          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#0F5132] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Stethoscope className="w-4 h-4" />
             <span>DIRECT MEDICAL AID & FREE HEALTHCARE</span>
           </div>
@@ -184,7 +184,7 @@ export default function MedicalAssistancePage() {
               <span>Verified Record: Approximately 25–30 destitute patients facilitated free treatment to date.</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>Clinical Oversight by Dr. Muhammad Khalid Abbas, Dr. Muhammad Zahid Abbas & USA Advisors</span>
             </div>
@@ -286,7 +286,7 @@ export default function MedicalAssistancePage() {
             onClick={() => setActiveTab("apply")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "apply"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -297,7 +297,7 @@ export default function MedicalAssistancePage() {
             onClick={() => setActiveTab("cases")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "cases"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -308,7 +308,7 @@ export default function MedicalAssistancePage() {
             onClick={() => setActiveTab("network")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "network"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -398,7 +398,7 @@ export default function MedicalAssistancePage() {
                     <span className="text-xs text-zinc-500 uppercase tracking-wider block font-semibold">
                       Your Unique Tracking Reference
                     </span>
-                    <span className="font-mono font-bold text-xl text-[#1A56DB] block mt-1">
+                    <span className="font-mono font-bold text-xl text-[#0F5132] block mt-1">
                       {submittedCaseRef}
                     </span>
                   </div>
@@ -425,7 +425,7 @@ export default function MedicalAssistancePage() {
                         privacyAcknowledged: false,
                       });
                     }}
-                    className="bg-[#1A56DB] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#1546b8] transition-colors mt-2"
+                    className="bg-[#0F5132] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#0B3B24] transition-colors mt-2"
                   >
                     Submit Another Patient Application
                   </button>
@@ -451,7 +451,7 @@ export default function MedicalAssistancePage() {
                         value={formData.patientName}
                         onChange={(e) => setFormData({ ...formData, patientName: e.target.value })}
                         placeholder="e.g. Muhammad Ali"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -463,7 +463,7 @@ export default function MedicalAssistancePage() {
                         value={formData.guardianName}
                         onChange={(e) => setFormData({ ...formData, guardianName: e.target.value })}
                         placeholder="Father / Mother / Spouse Name"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -478,12 +478,12 @@ export default function MedicalAssistancePage() {
                           value={formData.age}
                           onChange={(e) => setFormData({ ...formData, age: e.target.value })}
                           placeholder="Age (Yrs)"
-                          className="w-24 bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                          className="w-24 bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                         />
                         <select
                           value={formData.gender}
                           onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
-                          className="flex-1 bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                          className="flex-1 bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                         >
                           <option value="MALE">Male</option>
                           <option value="FEMALE">Female</option>
@@ -500,7 +500,7 @@ export default function MedicalAssistancePage() {
                         value={formData.city}
                         onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                         placeholder="e.g. Shorkot, Jhang, Athara Hazari, Ahmedpur Sial"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
                   </div>
@@ -515,7 +515,7 @@ export default function MedicalAssistancePage() {
                         value={formData.contactNumber}
                         onChange={(e) => setFormData({ ...formData, contactNumber: e.target.value })}
                         placeholder="+92 3XX XXXXXXX"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -524,7 +524,7 @@ export default function MedicalAssistancePage() {
                       <select
                         value={formData.specialty}
                         onChange={(e) => setFormData({ ...formData, specialty: e.target.value })}
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       >
                         {MEDICAL_SPECIALTIES.map((spec) => (
                           <option key={spec} value={spec}>
@@ -542,7 +542,7 @@ export default function MedicalAssistancePage() {
                         value={formData.hospitalName}
                         onChange={(e) => setFormData({ ...formData, hospitalName: e.target.value })}
                         placeholder="e.g. THQ Hospital Shorkot, DHQ Hospital Jhang"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -554,7 +554,7 @@ export default function MedicalAssistancePage() {
                         value={formData.estimatedCost}
                         onChange={(e) => setFormData({ ...formData, estimatedCost: e.target.value })}
                         placeholder="Estimated PKR (e.g. 75000)"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
                   </div>
@@ -568,7 +568,7 @@ export default function MedicalAssistancePage() {
                       value={formData.diagnosisSummary}
                       onChange={(e) => setFormData({ ...formData, diagnosisSummary: e.target.value })}
                       placeholder="Describe the medical diagnosis, doctor recommendations, needed surgery or medicines..."
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -580,7 +580,7 @@ export default function MedicalAssistancePage() {
                         required
                         checked={formData.consentGiven}
                         onChange={(e) => setFormData({ ...formData, consentGiven: e.target.checked })}
-                        className="mt-1 rounded text-[#1A56DB] focus:ring-[#1A56DB]"
+                        className="mt-1 rounded text-[#0F5132] focus:ring-[#0F5132]"
                       />
                       <span className="text-xs text-zinc-600 leading-snug">
                         I confirm this information is authentic, and I authorize Zulaid Chaudhary Foundation medical coordinators to contact hospital physicians to verify treatment bills.
@@ -593,7 +593,7 @@ export default function MedicalAssistancePage() {
                         required
                         checked={formData.privacyAcknowledged}
                         onChange={(e) => setFormData({ ...formData, privacyAcknowledged: e.target.checked })}
-                        className="mt-1 rounded text-[#1A56DB] focus:ring-[#1A56DB]"
+                        className="mt-1 rounded text-[#0F5132] focus:ring-[#0F5132]"
                       />
                       <span className="text-xs text-zinc-600 leading-snug">
                         I acknowledge that patient identity and reports remain confidential, and will not be publicized without explicit written consent.
@@ -604,7 +604,7 @@ export default function MedicalAssistancePage() {
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                    className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4" />
                     <span>{isSubmitting ? "Submitting Clinical Application..." : "Submit Patient Application"}</span>
@@ -627,7 +627,7 @@ export default function MedicalAssistancePage() {
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   placeholder="Search case #, surgery, or hospital..."
-                  className="w-full bg-zinc-50 border border-zinc-200 rounded-full ps-10 pe-4 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                  className="w-full bg-zinc-50 border border-zinc-200 rounded-full ps-10 pe-4 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                 />
               </div>
 
@@ -657,7 +657,7 @@ export default function MedicalAssistancePage() {
                 >
                   <div className="flex flex-col gap-3">
                     <div className="flex items-center justify-between border-b border-zinc-100 pb-3">
-                      <span className="font-mono font-bold text-xs text-[#1A56DB] bg-blue-50 px-2.5 py-1 rounded-lg">
+                      <span className="font-mono font-bold text-xs text-[#0F5132] bg-blue-50 px-2.5 py-1 rounded-lg">
                         {c.caseId}
                       </span>
                       <span
@@ -733,7 +733,7 @@ export default function MedicalAssistancePage() {
             {/* Doctors Network Card */}
             <div className="bg-white rounded-3xl border border-zinc-200 p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-center gap-8">
               <div className="flex-1 flex flex-col gap-4 text-charcoal-muted text-sm sm:text-base leading-relaxed">
-                <span className="text-xs uppercase tracking-widest text-[#1A56DB] font-bold">
+                <span className="text-xs uppercase tracking-widest text-[#0F5132] font-bold">
                   Family & Clinical Network
                 </span>
                 <h3 className="font-serif font-bold text-2xl sm:text-3xl text-primary-900">
@@ -779,7 +779,7 @@ export default function MedicalAssistancePage() {
                 </p>
                 <Link
                   href="/our-work/hospital"
-                  className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-2.5 rounded-full text-xs shadow transition-colors flex items-center justify-center gap-1.5"
+                  className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-2.5 rounded-full text-xs shadow transition-colors flex items-center justify-center gap-1.5"
                 >
                   <span>Explore Hospital Blueprint</span>
                   <ArrowRight className="w-3.5 h-3.5" />

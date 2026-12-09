@@ -67,7 +67,7 @@ export function OtherWaysToDonate() {
             </div>
             <Link
               href="/donate"
-              className="text-xs font-bold text-[#009ee2] hover:text-[#007cb0] flex items-center gap-1 transition-colors"
+              className="text-xs font-bold text-[#0B462B] hover:text-[#083621] flex items-center gap-1 transition-colors"
             >
               <span>Donate Online Now</span>
               <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
@@ -127,22 +127,22 @@ export function OtherWaysToDonate() {
           {/* Card 4: Official Email & Bank Wire (Sky Blue) */}
           <div className="bg-white rounded-3xl border border-slate-200 p-7 flex flex-col justify-between gap-5 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all group">
             <div className="flex flex-col gap-4">
-              <div className="w-16 h-16 rounded-full bg-sky-100 text-[#009ee2] flex items-center justify-center text-xl shadow-inner group-hover:scale-110 transition-transform">
+              <div className="w-16 h-16 rounded-full bg-emerald-100 text-[#0B462B] flex items-center justify-center text-xl shadow-inner group-hover:scale-110 transition-transform">
                 <Mail className="w-8 h-8" />
               </div>
-              <h3 className="font-serif font-bold text-lg text-slate-900 group-hover:text-[#009ee2] transition-colors">
+              <h3 className="font-serif font-bold text-lg text-slate-900 group-hover:text-[#0B462B] transition-colors">
                 Official Founder Email
               </h3>
               <p className="text-xs text-slate-600 leading-relaxed">
                 Direct inquiries, clinical referrals, transparency requests, and institutional collaboration proposals.
               </p>
-              <div className="text-[11px] bg-sky-50 border border-sky-200 p-2 rounded-xl text-sky-800">
+              <div className="text-[11px] bg-emerald-50 border border-emerald-200 p-2 rounded-xl text-emerald-900">
                 <span className="font-mono break-all font-semibold">zulaidchaudharyfoundation@gmail.com</span>
               </div>
             </div>
             <a
               href="mailto:zulaidchaudharyfoundation@gmail.com"
-              className="text-xs font-bold text-[#009ee2] hover:text-[#007cb0] flex items-center gap-1 transition-colors"
+              className="text-xs font-bold text-[#0B462B] hover:text-[#083621] flex items-center gap-1 transition-colors"
             >
               <span>Email Founder Directly</span>
               <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />

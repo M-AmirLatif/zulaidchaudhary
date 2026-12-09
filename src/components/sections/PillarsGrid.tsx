@@ -110,7 +110,7 @@ export function PillarsGrid() {
                 </div>
                 <div className="absolute bottom-3 left-3 flex items-center gap-2">
                   <div className="w-8 h-8 rounded-lg bg-white/95 text-primary-900 flex items-center justify-center shadow">
-                    <IconComponent className="w-4 h-4 text-[#005972]" />
+                    <IconComponent className="w-4 h-4 text-[#0B3B24]" />
                   </div>
                   <span className="text-white text-xs font-bold drop-shadow">
                     {pillar.badge}
@@ -120,7 +120,7 @@ export function PillarsGrid() {
 
               <div className="p-6 flex flex-col flex-1 justify-between gap-4">
                 <div className="flex flex-col gap-2">
-                  <h3 className="font-serif font-bold text-lg sm:text-xl text-primary-900 group-hover:text-[#005972] transition-colors">
+                  <h3 className="font-serif font-bold text-lg sm:text-xl text-primary-900 group-hover:text-[#0B3B24] transition-colors">
                     {pillar.title}
                   </h3>
 
@@ -132,7 +132,7 @@ export function PillarsGrid() {
                 <div className="pt-4 border-t border-zinc-100">
                   <Link
                     href={pillar.href}
-                    className="text-xs sm:text-sm font-semibold text-[#005972] hover:text-accent-gold-dark flex items-center justify-between transition-colors"
+                    className="text-xs sm:text-sm font-semibold text-[#0B3B24] hover:text-accent-gold-dark flex items-center justify-between transition-colors"
                   >
                     <span>{tCommon("learnMore")}</span>
                     <ArrowRight className="w-4 h-4 rtl:rotate-180 group-hover:translate-x-1 rtl:group-hover:-translate-x-1 transition-transform" />

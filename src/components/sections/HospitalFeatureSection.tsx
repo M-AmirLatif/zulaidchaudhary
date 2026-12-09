@@ -51,7 +51,7 @@ export function HospitalFeatureSection() {
               {/* Key Info Cards */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1 text-xs">
                 <div className="bg-surface-cream rounded-2xl p-4 border border-slate-200/80 flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-[#005972] shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#0B3B24] shrink-0 mt-0.5" />
                   <div>
                     <span className="text-[10px] uppercase font-bold text-slate-500 block tracking-wider">
                       Permanent Hospital Address
@@ -84,7 +84,7 @@ export function HospitalFeatureSection() {
               <div className="flex flex-wrap items-center gap-3">
                 <Link
                   href="/donate?project=Hospital%20Construction%20Fund"
-                  className="bg-[#d92525] hover:bg-[#b91c1c] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-md transition-all hover:scale-105 inline-flex items-center gap-2"
+                  className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-md transition-all hover:scale-105 inline-flex items-center gap-2"
                 >
                   <Heart className="w-4 h-4 fill-white" />
                   <span>Support Hospital Construction</span>
@@ -92,7 +92,7 @@ export function HospitalFeatureSection() {
 
                 <Link
                   href="/our-work/hospital"
-                  className="bg-[#005972] hover:bg-[#004356] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5"
+                  className="bg-[#0B3B24] hover:bg-[#072818] text-white font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5"
                 >
                   <span>Hospital Details</span>
                   <ArrowRight className="w-4 h-4 rtl:rotate-180" />

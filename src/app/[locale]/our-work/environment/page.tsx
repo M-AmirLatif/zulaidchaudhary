@@ -115,7 +115,7 @@ export default function EnvironmentPage() {
               <span>Native Tree Saplings with Ongoing Survival Care</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <ShieldCheck className="w-4 h-4 shrink-0" />
               <span>WHO Potable Water Safety Standards Tested</span>
             </div>
@@ -167,7 +167,7 @@ export default function EnvironmentPage() {
             onClick={() => setActiveTab("programs")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "programs"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -178,7 +178,7 @@ export default function EnvironmentPage() {
             onClick={() => setActiveTab("water_request")}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "water_request"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -223,7 +223,7 @@ export default function EnvironmentPage() {
                     <span className="text-xs font-semibold text-zinc-400">Green Stewardship</span>
                     <Link
                       href="/donate"
-                      className="text-xs font-bold text-[#1A56DB] hover:underline flex items-center gap-1"
+                      className="text-xs font-bold text-[#0F5132] hover:underline flex items-center gap-1"
                     >
                       <span>Sponsor a Tree / Well</span>
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -307,14 +307,14 @@ export default function EnvironmentPage() {
                     <span className="text-xs text-zinc-500 uppercase tracking-wider block font-semibold">
                       Your Request Reference
                     </span>
-                    <span className="font-mono font-bold text-xl text-[#1A56DB] block mt-1">
+                    <span className="font-mono font-bold text-xl text-[#0F5132] block mt-1">
                       {submittedRef}
                     </span>
                   </div>
 
                   <button
                     onClick={() => setSubmittedRef(null)}
-                    className="bg-[#1A56DB] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#1546b8] transition-colors mt-2"
+                    className="bg-[#0F5132] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#0B3B24] transition-colors mt-2"
                   >
                     Submit Another Request
                   </button>
@@ -339,7 +339,7 @@ export default function EnvironmentPage() {
                         value={formData.villageOrArea}
                         onChange={(e) => setFormData({ ...formData, villageOrArea: e.target.value })}
                         placeholder="e.g. Chak 42-RB"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -351,7 +351,7 @@ export default function EnvironmentPage() {
                         value={formData.district}
                         onChange={(e) => setFormData({ ...formData, district: e.target.value })}
                         placeholder="e.g. Kasur, Punjab"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -363,7 +363,7 @@ export default function EnvironmentPage() {
                         value={formData.populationServed}
                         onChange={(e) => setFormData({ ...formData, populationServed: e.target.value })}
                         placeholder="e.g. 500"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -375,7 +375,7 @@ export default function EnvironmentPage() {
                         value={formData.currentWaterSource}
                         onChange={(e) => setFormData({ ...formData, currentWaterSource: e.target.value })}
                         placeholder="e.g. Brackish canal water"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -387,7 +387,7 @@ export default function EnvironmentPage() {
                         value={formData.contactPerson}
                         onChange={(e) => setFormData({ ...formData, contactPerson: e.target.value })}
                         placeholder="Focal Person Name"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
 
@@ -399,7 +399,7 @@ export default function EnvironmentPage() {
                         value={formData.contactPhone}
                         onChange={(e) => setFormData({ ...formData, contactPhone: e.target.value })}
                         placeholder="+92 3XX XXXXXXX"
-                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                        className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                       />
                     </div>
                   </div>
@@ -412,14 +412,14 @@ export default function EnvironmentPage() {
                       value={formData.additionalDetails}
                       onChange={(e) => setFormData({ ...formData, additionalDetails: e.target.value })}
                       placeholder="Explain if villagers are falling ill due to contaminated water or walking miles to fetch water..."
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
                   <button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                    className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                   >
                     <Send className="w-4 h-4" />
                     <span>{isSubmitting ? "Submitting Well Request..." : "Submit Water Well Request"}</span>

@@ -29,8 +29,8 @@ export function Header() {
 
   return (
     <header className="w-full sticky top-0 z-50 shadow-sm overflow-x-clip bg-white">
-      {/* 1. Official Top Utility Bar - MTJ Bright Sky Blue Palette (#009ee2) */}
-      <div className="bg-[#009ee2] text-white text-xs py-1.5 px-3 sm:px-6 lg:px-8">
+      {/* 1. Official Top Utility Bar - MTJ Bright Sky Blue Palette (#0B462B) */}
+      <div className="bg-[#0B462B] text-white text-xs py-1.5 px-3 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex items-center justify-between gap-2 sm:gap-4">
           
           {/* Left: Email & Phone */}
@@ -90,9 +90,9 @@ export function Header() {
             {/* Donate Globally Pill */}
             <Link
               href="/donate"
-              className="inline-flex items-center gap-1 sm:gap-1.5 bg-white text-[#009ee2] hover:bg-white/90 px-2.5 sm:px-3 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold shadow-sm transition-all whitespace-nowrap shrink-0"
+              className="inline-flex items-center gap-1 sm:gap-1.5 bg-white text-[#0B462B] hover:bg-white/90 px-2.5 sm:px-3 py-0.5 rounded-full text-[10px] sm:text-[11px] font-bold shadow-sm transition-all whitespace-nowrap shrink-0"
             >
-              <Globe className="w-3 h-3 text-[#009ee2] shrink-0" />
+              <Globe className="w-3 h-3 text-[#0B462B] shrink-0" />
               <span className="hidden xs:inline sm:inline">Donate Globally</span>
               <span className="xs:hidden sm:hidden">Donate</span>
             </Link>
@@ -106,7 +106,7 @@ export function Header() {
           
           {/* Logo & Brand Wordmark */}
           <Link href="/" className="flex items-center gap-2 sm:gap-2.5 group min-w-0 flex-1 lg:flex-initial">
-            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#009ee2] to-[#005972] text-white flex items-center justify-center font-bold text-sm sm:text-lg shadow shrink-0">
+            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-br from-[#0B462B] to-[#0B3B24] text-white flex items-center justify-center font-bold text-sm sm:text-lg shadow shrink-0">
               ZCF
             </div>
             <div className="flex flex-col min-w-0">
@@ -120,8 +120,8 @@ export function Header() {
           <div className="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-6 text-xs xl:text-[13px] font-semibold text-slate-700 shrink min-w-0">
             <Link
               href="/"
-              className={`hover:text-[#009ee2] transition-colors whitespace-nowrap ${
-                pathname === "/" ? "text-[#009ee2]" : ""
+              className={`hover:text-[#0B462B] transition-colors whitespace-nowrap ${
+                pathname === "/" ? "text-[#0B462B]" : ""
               }`}
             >
               Home
@@ -129,8 +129,8 @@ export function Header() {
 
             <Link
               href="/about"
-              className={`hover:text-[#009ee2] transition-colors whitespace-nowrap ${
-                pathname.includes("/about") ? "text-[#009ee2]" : ""
+              className={`hover:text-[#0B462B] transition-colors whitespace-nowrap ${
+                pathname.includes("/about") ? "text-[#0B462B]" : ""
               }`}
             >
               About
@@ -140,10 +140,10 @@ export function Header() {
             <div className="relative group shrink-0">
               <Link
                 href="/our-work"
-                className="hover:text-[#009ee2] transition-colors inline-flex items-center gap-1 py-1 whitespace-nowrap"
+                className="hover:text-[#0B462B] transition-colors inline-flex items-center gap-1 py-1 whitespace-nowrap"
               >
                 <span>Programs</span>
-                <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#009ee2] transition-transform group-hover:rotate-180" />
+                <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#0B462B] transition-transform group-hover:rotate-180" />
               </Link>
               <div className="absolute top-full start-0 hidden group-hover:block pt-1.5 z-50">
                 <div className="bg-white border border-gray-100 shadow-xl rounded-xl py-2 min-w-[240px] flex flex-col divide-y divide-gray-50">
@@ -151,7 +151,7 @@ export function Header() {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="px-4 py-2 hover:bg-blue-50 hover:text-[#009ee2] text-xs transition-colors flex items-center gap-2.5 font-medium"
+                      className="px-4 py-2 hover:bg-emerald-50 hover:text-[#0B462B] text-xs transition-colors flex items-center gap-2.5 font-medium"
                     >
                       <span className="text-sm">{item.icon}</span>
                       <span>{item.label}</span>
@@ -163,28 +163,28 @@ export function Header() {
 
             <Link
               href="/projects"
-              className="hover:text-[#009ee2] transition-colors whitespace-nowrap"
+              className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
             >
               Projects
             </Link>
 
             <Link
               href="/get-involved"
-              className="hover:text-[#009ee2] transition-colors whitespace-nowrap"
+              className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
             >
               Volunteer
             </Link>
 
             <Link
               href="/transparency"
-              className="hover:text-[#009ee2] transition-colors whitespace-nowrap hidden 2xl:inline-block"
+              className="hover:text-[#0B462B] transition-colors whitespace-nowrap hidden 2xl:inline-block"
             >
               Transparency
             </Link>
 
             <Link
               href="/contact"
-              className="hover:text-[#009ee2] transition-colors whitespace-nowrap"
+              className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
             >
               Contact
             </Link>
@@ -194,7 +194,7 @@ export function Header() {
           <div className="hidden sm:flex items-center gap-2 shrink-0 ms-2">
             <Link
               href="/get-involved"
-              className="bg-[#005972] hover:bg-[#00475b] text-white px-3 xl:px-4 py-2 sm:py-2.5 rounded-lg text-xs xl:text-[13px] font-semibold flex items-center gap-1.5 transition-all shadow-sm whitespace-nowrap shrink-0"
+              className="bg-[#0B3B24] hover:bg-[#072818] text-white px-3 xl:px-4 py-2 sm:py-2.5 rounded-lg text-xs xl:text-[13px] font-semibold flex items-center gap-1.5 transition-all shadow-sm whitespace-nowrap shrink-0"
             >
               <Users className="w-3.5 h-3.5 xl:w-4 xl:h-4 shrink-0" />
               <span className="hidden xl:inline">Join Our Support Community</span>
@@ -203,7 +203,7 @@ export function Header() {
 
             <Link
               href="/donate"
-              className="bg-[#d92525] hover:bg-[#c81e1e] text-white px-3.5 xl:px-4 py-2 sm:py-2.5 rounded-lg text-xs xl:text-[13px] font-bold flex items-center gap-1.5 transition-all shadow-sm whitespace-nowrap shrink-0"
+              className="bg-[#B48327] hover:bg-[#9A6E1C] text-white px-3.5 xl:px-4 py-2 sm:py-2.5 rounded-lg text-xs xl:text-[13px] font-bold flex items-center gap-1.5 transition-all shadow-sm whitespace-nowrap shrink-0"
             >
               <Heart className="w-3.5 h-3.5 xl:w-4 xl:h-4 fill-white shrink-0" />
               <span>Donate Now</span>
@@ -214,7 +214,7 @@ export function Header() {
           <div className="flex lg:hidden items-center gap-1.5 sm:gap-2 shrink-0">
             <Link
               href="/donate"
-              className="sm:hidden bg-[#d92525] hover:bg-[#c81e1e] text-white px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1 whitespace-nowrap shrink-0"
+              className="sm:hidden bg-[#B48327] hover:bg-[#9A6E1C] text-white px-2.5 py-1.5 rounded-lg text-[11px] font-bold flex items-center gap-1 whitespace-nowrap shrink-0"
             >
               <Heart className="w-3 h-3 fill-white shrink-0" />
               <span>Donate</span>
@@ -238,7 +238,7 @@ export function Header() {
             <Link
               href="/donate"
               onClick={() => setMobileMenuOpen(false)}
-              className="bg-[#d92525] hover:bg-[#c81e1e] text-white font-bold px-4 py-2.5 rounded-xl text-center shadow-sm flex items-center justify-center gap-2 mb-2 text-sm"
+              className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold px-4 py-2.5 rounded-xl text-center shadow-sm flex items-center justify-center gap-2 mb-2 text-sm"
             >
               <Heart className="w-4 h-4 fill-white" />
               <span>Donate Now</span>
@@ -247,7 +247,7 @@ export function Header() {
             <Link
               href="/get-involved"
               onClick={() => setMobileMenuOpen(false)}
-              className="bg-[#005972] text-white font-semibold px-4 py-2.5 rounded-xl text-center shadow-sm flex items-center justify-center gap-2 mb-2 text-sm"
+              className="bg-[#0B3B24] text-white font-semibold px-4 py-2.5 rounded-xl text-center shadow-sm flex items-center justify-center gap-2 mb-2 text-sm"
             >
               <Users className="w-4 h-4" />
               <span>Join Support Community</span>
@@ -279,7 +279,7 @@ export function Header() {
                 <ChevronDown className={`w-4 h-4 text-slate-400 transition-transform ${mobileWorkOpen ? "rotate-180" : ""}`} />
               </button>
               {mobileWorkOpen && (
-                <div className="ps-4 flex flex-col border-s-2 border-[#009ee2] ms-3 my-1 gap-1">
+                <div className="ps-4 flex flex-col border-s-2 border-[#0B462B] ms-3 my-1 gap-1">
                   {workItems.map((item) => (
                     <Link
                       key={item.href}

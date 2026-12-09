@@ -59,7 +59,7 @@ export default function TrackStatusPage() {
         
         {/* Page Header */}
         <div className="flex flex-col gap-4 text-center items-center">
-          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#1A56DB] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
+          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#0F5132] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Activity className="w-4 h-4" />
             <span>TRANSPARENT VERIFICATION PORTAL</span>
           </div>
@@ -186,7 +186,7 @@ export default function TrackStatusPage() {
                         milestone.status === "COMPLETED"
                           ? "bg-emerald-50/70 border-emerald-200 text-[#166534]"
                           : milestone.status === "ACTIVE"
-                          ? "bg-blue-50/70 border-blue-200 text-[#1A56DB]"
+                          ? "bg-blue-50/70 border-blue-200 text-[#0F5132]"
                           : "bg-zinc-50 border-zinc-200 text-zinc-400"
                       }`}
                     >
@@ -194,7 +194,7 @@ export default function TrackStatusPage() {
                         {milestone.status === "COMPLETED" ? (
                           <CheckCircle2 className="w-5 h-5 text-[#16A34A] shrink-0" />
                         ) : milestone.status === "ACTIVE" ? (
-                          <Clock className="w-5 h-5 text-[#1A56DB] animate-spin shrink-0" />
+                          <Clock className="w-5 h-5 text-[#0F5132] animate-spin shrink-0" />
                         ) : (
                           <div className="w-5 h-5 rounded-full border-2 border-zinc-300 shrink-0" />
                         )}

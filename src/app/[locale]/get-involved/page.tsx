@@ -169,7 +169,7 @@ export default function GetInvolvedPage() {
       <div className="max-w-6xl mx-auto flex flex-col gap-12">
         {/* 1. Header Banner */}
         <div className="flex flex-col gap-4 text-center items-center">
-          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#1A56DB] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
+          <div className="inline-flex items-center gap-2 bg-blue-100 text-[#0F5132] border border-blue-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
             <Users className="w-4 h-4" />
             <span>COMMUNITY MOBILIZATION & CHAPTERS</span>
           </div>
@@ -188,7 +188,7 @@ export default function GetInvolvedPage() {
               <span>Ethical Rule: All Volunteers & Members Approved Personally by Founder / Admin</span>
             </div>
 
-            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#1A56DB] shadow-sm">
+            <div className="bg-blue-50 border border-blue-200 px-4 py-2 rounded-2xl flex items-center gap-2 text-xs font-semibold text-[#0F5132] shadow-sm">
               <Globe className="w-4 h-4 shrink-0" />
               <span>Multi-Country Chapters: Pakistan, USA, UK, UAE & Global Diaspora</span>
             </div>
@@ -204,7 +204,7 @@ export default function GetInvolvedPage() {
             }}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "volunteer"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -218,7 +218,7 @@ export default function GetInvolvedPage() {
             }}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "membership"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -232,7 +232,7 @@ export default function GetInvolvedPage() {
             }}
             className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
               activeTab === "partner"
-                ? "bg-[#1A56DB] text-white shadow-md"
+                ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
             }`}
           >
@@ -263,14 +263,14 @@ export default function GetInvolvedPage() {
               <span className="text-xs text-zinc-500 uppercase tracking-wider block font-semibold">
                 Your Reference Identifier
               </span>
-              <span className="font-mono font-bold text-xl text-[#1A56DB] block mt-1">
+              <span className="font-mono font-bold text-xl text-[#0F5132] block mt-1">
                 {submittedRef}
               </span>
             </div>
 
             <button
               onClick={() => setSubmittedRef(null)}
-              className="bg-[#1A56DB] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#1546b8] transition-colors mt-2"
+              className="bg-[#0F5132] text-white font-bold px-6 py-2.5 rounded-full text-xs shadow hover:bg-[#0B3B24] transition-colors mt-2"
             >
               Submit Another Form
             </button>
@@ -327,7 +327,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.name}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, name: e.target.value })}
                       placeholder="Your Name"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -339,7 +339,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.email}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, email: e.target.value })}
                       placeholder="your.email@example.com"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -351,7 +351,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.phone}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, phone: e.target.value })}
                       placeholder="+92 3XX XXXXXXX"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -363,7 +363,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.city}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, city: e.target.value })}
                       placeholder="e.g. Shorkot, Jhang, Athara Hazari, or London, UK"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -375,7 +375,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.education}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, education: e.target.value })}
                       placeholder="e.g. MBBS, BS Computer Science, High School"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -387,7 +387,7 @@ export default function GetInvolvedPage() {
                       value={volunteerForm.profession}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, profession: e.target.value })}
                       placeholder="e.g. Doctor, Student, Graphic Designer"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
                 </div>
@@ -398,7 +398,7 @@ export default function GetInvolvedPage() {
                     <select
                       value={volunteerForm.interests}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, interests: e.target.value })}
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     >
                       <option value="Free Healthcare & Patient Coordination">Free Healthcare & Patient Coordination</option>
                       <option value="Hospital Construction & Logistics">Hospital Construction & Logistics</option>
@@ -414,7 +414,7 @@ export default function GetInvolvedPage() {
                     <select
                       value={volunteerForm.availability}
                       onChange={(e) => setVolunteerForm({ ...volunteerForm, availability: e.target.value })}
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     >
                       <option value="Weekends (4-6 Hours)">Weekends (4-6 Hours)</option>
                       <option value="Weekdays Evenings (2-3 Hours)">Weekdays Evenings (2-3 Hours)</option>
@@ -431,7 +431,7 @@ export default function GetInvolvedPage() {
                     value={volunteerForm.skills}
                     onChange={(e) => setVolunteerForm({ ...volunteerForm, skills: e.target.value })}
                     placeholder="e.g. First Aid, Event Management, Photography, Social Media"
-                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                   />
                 </div>
 
@@ -443,14 +443,14 @@ export default function GetInvolvedPage() {
                     value={volunteerForm.motivation}
                     onChange={(e) => setVolunteerForm({ ...volunteerForm, motivation: e.target.value })}
                     placeholder="Briefly state your passion for serving humanity..."
-                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                  className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                 >
                   <Send className="w-4 h-4" />
                   <span>{isSubmitting ? "Submitting Application..." : "Submit Volunteer Application"}</span>
@@ -510,7 +510,7 @@ export default function GetInvolvedPage() {
                       value={membershipForm.name}
                       onChange={(e) => setMembershipForm({ ...membershipForm, name: e.target.value })}
                       placeholder="Your Name"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -522,7 +522,7 @@ export default function GetInvolvedPage() {
                       value={membershipForm.email}
                       onChange={(e) => setMembershipForm({ ...membershipForm, email: e.target.value })}
                       placeholder="your.email@example.com"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -534,7 +534,7 @@ export default function GetInvolvedPage() {
                       value={membershipForm.phone}
                       onChange={(e) => setMembershipForm({ ...membershipForm, phone: e.target.value })}
                       placeholder="+1 / +44 / +92 ..."
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -546,7 +546,7 @@ export default function GetInvolvedPage() {
                       value={membershipForm.country}
                       onChange={(e) => setMembershipForm({ ...membershipForm, country: e.target.value })}
                       placeholder="e.g. United States, UK, Pakistan"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
                 </div>
@@ -557,7 +557,7 @@ export default function GetInvolvedPage() {
                     <select
                       value={membershipForm.chapterType}
                       onChange={(e) => setMembershipForm({ ...membershipForm, chapterType: e.target.value })}
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     >
                       <option value="Pakistan Domestic Chapter">Pakistan Domestic Chapter</option>
                       <option value="North America (USA / Canada) Chapter">North America (USA / Canada) Chapter</option>
@@ -572,7 +572,7 @@ export default function GetInvolvedPage() {
                     <select
                       value={membershipForm.proposedRole}
                       onChange={(e) => setMembershipForm({ ...membershipForm, proposedRole: e.target.value })}
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     >
                       <option value="Local Chapter Member">Local Chapter Member</option>
                       <option value="City Coordinator">City Coordinator</option>
@@ -591,14 +591,14 @@ export default function GetInvolvedPage() {
                     value={membershipForm.statement}
                     onChange={(e) => setMembershipForm({ ...membershipForm, statement: e.target.value })}
                     placeholder="Describe your current profession and how you plan to represent the foundation in your region..."
-                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                  className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                 >
                   <Award className="w-4 h-4" />
                   <span>{isSubmitting ? "Submitting Application..." : "Submit Chapter Membership Application"}</span>
@@ -649,7 +649,7 @@ export default function GetInvolvedPage() {
                       value={partnerForm.orgName}
                       onChange={(e) => setPartnerForm({ ...partnerForm, orgName: e.target.value })}
                       placeholder="Company or Hospital"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -661,7 +661,7 @@ export default function GetInvolvedPage() {
                       value={partnerForm.contactPerson}
                       onChange={(e) => setPartnerForm({ ...partnerForm, contactPerson: e.target.value })}
                       placeholder="Name & Designation"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -673,7 +673,7 @@ export default function GetInvolvedPage() {
                       value={partnerForm.email}
                       onChange={(e) => setPartnerForm({ ...partnerForm, email: e.target.value })}
                       placeholder="contact@organization.com"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
 
@@ -685,7 +685,7 @@ export default function GetInvolvedPage() {
                       value={partnerForm.phone}
                       onChange={(e) => setPartnerForm({ ...partnerForm, phone: e.target.value })}
                       placeholder="+92 XXX XXXXXXX"
-                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                      className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                     />
                   </div>
                 </div>
@@ -698,14 +698,14 @@ export default function GetInvolvedPage() {
                     value={partnerForm.proposal}
                     onChange={(e) => setPartnerForm({ ...partnerForm, proposal: e.target.value })}
                     placeholder="Outline how your institution would like to partner with our hospital or humanitarian programs..."
-                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#1A56DB]"
+                    className="bg-zinc-50 border border-zinc-300 rounded-xl px-3.5 py-2 text-xs text-charcoal focus:outline-none focus:border-[#0F5132]"
                   />
                 </div>
 
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full bg-[#1A56DB] hover:bg-[#1546b8] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
+                  className="w-full bg-[#0F5132] hover:bg-[#0B3B24] text-white font-bold py-3.5 rounded-full text-xs sm:text-sm shadow-md transition-all hover:scale-[1.01] flex items-center justify-center gap-2"
                 >
                   <Handshake className="w-4 h-4" />
                   <span>{isSubmitting ? "Submitting Inquiry..." : "Submit Partnership Proposal"}</span>

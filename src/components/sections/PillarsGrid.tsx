@@ -46,7 +46,7 @@ export function PillarsGrid() {
       href: "/our-work/medical-assistance?tab=cases",
       icon: Stethoscope,
       badge: "02 (iii) • Surgeries",
-      image: "/images/2ndimg.jpg",
+      image: "/images/programs/surgeries_care.jpg",
     },
     {
       title: "3. Food & Ration",

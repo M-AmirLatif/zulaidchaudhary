@@ -41,7 +41,7 @@ export function RealPeopleStories() {
   const [activeStory, setActiveStory] = useState<any | null>(null);
 
   return (
-    <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-100">
+    <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#EAE2D3]/65 border-b border-[#DFD7C8]">
       <div className="max-w-7xl mx-auto flex flex-col items-center">
         
         <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B48327] mb-2">

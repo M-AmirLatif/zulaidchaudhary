@@ -23,8 +23,8 @@ const config: Config = {
           "gold-dark": "#94681E",
         },
         surface: {
-          cream: "#FDFBF7",
-          muted: "#F4F0E8",
+          cream: "#F4EFE6",
+          muted: "#EAE2D3",
           card: "#FFFFFF",
         },
         charcoal: {

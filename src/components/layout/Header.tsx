@@ -177,7 +177,7 @@ export function Header() {
 
             <Link
               href="/transparency"
-              className="hover:text-[#0B462B] transition-colors whitespace-nowrap hidden 2xl:inline-block"
+              className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
             >
               Transparency
             </Link>
@@ -266,7 +266,7 @@ export function Header() {
               onClick={() => setMobileMenuOpen(false)}
               className="px-3.5 py-2 rounded-lg hover:bg-slate-100 flex items-center justify-between text-slate-800 font-semibold"
             >
-              <span>About Us</span>
+              <span>About</span>
             </Link>
 
             {/* Programs Collapsible Accordion */}
@@ -301,6 +301,14 @@ export function Header() {
               className="px-3.5 py-2 rounded-lg hover:bg-slate-100 text-slate-800 font-semibold"
             >
               Projects
+            </Link>
+
+            <Link
+              href="/get-involved"
+              onClick={() => setMobileMenuOpen(false)}
+              className="px-3.5 py-2 rounded-lg hover:bg-slate-100 text-slate-800 font-semibold"
+            >
+              Volunteer
             </Link>
 
             <Link

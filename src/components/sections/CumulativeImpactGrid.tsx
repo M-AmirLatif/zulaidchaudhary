@@ -2,12 +2,9 @@ import {
   Stethoscope,
   Building2,
   PawPrint,
-  Trees,
-  ShoppingBag,
   ShieldCheck,
   Languages,
   FileCheck,
-  Clock,
 } from "lucide-react";
 
 const STATS = [
@@ -20,36 +17,22 @@ const STATS = [
   },
   {
     value: "1",
-    label: "Charity Hospital Facility",
-    desc: "Active structural groundwork underway in Shorkot for free institutional care.",
+    label: "Charity Hospital Under Construction",
+    desc: "ZCF - General and Welfare Hospital actively under construction on Dabklan Road, Shorkot.",
     icon: Building2,
     bgCircle: "bg-sky-100 text-[#009ee2]",
   },
   {
     value: "4",
-    label: "Animal Rescue Wings",
-    desc: "Equine draught clinic, stray trauma rescue, bird rehab, and anti-cruelty.",
+    label: "District Jhang Service Centers",
+    desc: "Head Office in Shorkot alongside regional branches in Jhang, Athara Hazari & Ahmedpur Sial.",
     icon: PawPrint,
-    bgCircle: "bg-red-100 text-red-600",
-  },
-  {
-    value: "1,200 +",
-    label: "Native Trees Planted",
-    desc: "Urban forestry and clean groundwater environmental drives.",
-    icon: Trees,
     bgCircle: "bg-emerald-100 text-[#16a34a]",
   },
   {
-    value: "100 +",
-    label: "Family Ration Kits",
-    desc: "Monthly dignified food packages distributed to widowed mothers.",
-    icon: ShoppingBag,
-    bgCircle: "bg-amber-100 text-amber-600",
-  },
-  {
     value: "100 %",
-    label: "Direct Pharmacy Aid",
-    desc: "Strictly zero administrative deduction on clinical patient donations.",
+    label: "Direct Clinical Transparency",
+    desc: "No invented numbers—every milestone is governed by admin-verified records.",
     icon: ShieldCheck,
     bgCircle: "bg-teal-100 text-[#005972]",
   },
@@ -63,16 +46,9 @@ const STATS = [
   {
     value: "100 %",
     label: "Immutable Audit Log",
-    desc: "Every administrative donation mutation recorded with full JSON state diffs.",
+    desc: "Every administrative action and financial update recorded with full state history.",
     icon: FileCheck,
     bgCircle: "bg-purple-100 text-purple-600",
-  },
-  {
-    value: "24/7",
-    label: "Emergency Inquiries",
-    desc: "Priority healthcare casework and emergency animal rescue triage.",
-    icon: Clock,
-    bgCircle: "bg-rose-100 text-rose-600",
   },
 ];
 

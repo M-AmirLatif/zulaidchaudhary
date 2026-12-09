@@ -45,8 +45,8 @@ const INITIATIVES = [
   },
   {
     id: "hospital",
-    title: "Charity Hospital Network",
-    desc: "Actively constructing ZCF General & Welfare Hospital in Shorkot to provide round-the-clock emergency care and zero-fee healing.",
+    title: "ZCF - General and Welfare Hospital",
+    desc: "Actively constructing ZCF - General and Welfare Hospital opposite Govt Primary School, Dabklan Road, Tehsil Shorkot for zero-fee care.",
     icon: "🏗️",
     image: "/images/programs/hospital_construction.jpg",
     href: "/our-work/hospital",

@@ -171,10 +171,10 @@ export default function AnimalWelfarePage() {
 
           <div className="relative h-64 sm:h-72 rounded-3xl overflow-hidden shadow-md border border-slate-200">
             <Image
-              src="/images/4th.jpg"
+              src="/images/programs/animal_welfare.jpg"
               alt="Active Field Animal Rescue & Care"
               fill
-              className="object-cover object-[center_top]"
+              className="object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
             <div className="absolute bottom-5 left-5 right-5 text-white">

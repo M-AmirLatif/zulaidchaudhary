@@ -102,11 +102,11 @@ export default function EnvironmentPage() {
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">
-            Protecting Our Planet, Restoring Clean Water
+            Climate Action &amp; Environmental Conservation
           </h1>
 
           <p className="text-base sm:text-lg text-charcoal-muted max-w-2xl leading-relaxed">
-            Practical ecological interventions: massive native tree planting, clean water access for remote villages, and responsible stewardship for future generations.
+            Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 mt-2">

@@ -45,20 +45,20 @@ const CAUSES = [
   },
   {
     id: "food_ration",
-    title: "3. Food & Ration",
-    desc: "Provide essential monthly family ration packs to widowed mothers and underprivileged households.",
+    title: "3. Food Security & Humanitarian Relief",
+    desc: "Food and ration distribution, monthly family ration packages, and humanitarian support for poor families, widowed mothers, and vulnerable communities.",
     icon: "🌾",
   },
   {
     id: "animal_welfare",
-    title: "4. Animal Care",
-    desc: "Support equine veterinary care, stray trauma rescue, and injured bird rehabilitation.",
+    title: "4. Animal Welfare & Protection",
+    desc: "Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.",
     icon: "🐾",
   },
   {
     id: "environment",
-    title: "5. Environment",
-    desc: "Clean drinking water wells, solar filtration, and native tree plantation drives.",
+    title: "5. Climate Action & Environmental Conservation",
+    desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
     icon: "🌱",
   },
 ];

@@ -142,10 +142,10 @@ export default function AnimalWelfarePage() {
             <span>Voice for the Voiceless</span>
           </div>
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight">
-            Animal Welfare & Emergency Rescue
+            Animal Welfare &amp; Protection
           </h1>
           <p className="text-base sm:text-lg text-charcoal-muted leading-relaxed">
-            From overburdened cart equines and injured street strays to trapped urban wildlife, our humanitarian commitment extends to all living creatures that share our cities and soil.
+            Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.
           </p>
         </div>
 

@@ -219,17 +219,17 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/our-work/social-welfare" className="hover:text-[#143D2B] transition-colors">
-                  3. Food &amp; Ration
+                  3. Food Security &amp; Humanitarian Relief
                 </Link>
               </li>
               <li>
                 <Link href="/our-work/animal-welfare" className="hover:text-[#143D2B] transition-colors">
-                  4. Animal Care
+                  4. Animal Welfare &amp; Protection
                 </Link>
               </li>
               <li>
                 <Link href="/our-work/environment" className="hover:text-[#143D2B] transition-colors">
-                  5. Environment
+                  5. Climate Action &amp; Environmental Conservation
                 </Link>
               </li>
             </ul>

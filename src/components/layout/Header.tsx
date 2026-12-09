@@ -24,9 +24,9 @@ export function Header() {
     { href: "/our-work/hospital", label: "(i) Hospital (ZCF Shorkot)", icon: "🏗️", isSub: true },
     { href: "/our-work/medical-assistance", label: "(ii) Free Medical Treatment", icon: "💊", isSub: true },
     { href: "/our-work/medical-assistance?tab=cases", label: "(iii) Healthcare & Free Surgeries", icon: "🩺", isSub: true },
-    { href: "/our-work/social-welfare", label: "3. Food & Ration", icon: "🌾", isSub: false },
-    { href: "/our-work/animal-welfare", label: "4. Animal Care", icon: "🐾", isSub: false },
-    { href: "/our-work/environment", label: "5. Environment", icon: "🌱", isSub: false },
+    { href: "/our-work/social-welfare", label: "3. Food Security & Humanitarian Relief", icon: "🌾", isSub: false },
+    { href: "/our-work/animal-welfare", label: "4. Animal Welfare & Protection", icon: "🐾", isSub: false },
+    { href: "/our-work/environment", label: "5. Climate Action & Environmental Conservation", icon: "🌱", isSub: false },
   ];
 
   return (

@@ -32,24 +32,27 @@ const HEALTH_SUBCATEGORIES = [
 const REMAINING_CATEGORIES = [
   {
     number: "03",
-    title: "Food & Ration",
-    desc: "Dignified monthly family ration packs (flour, lentils, cooking oil) for widowed mothers and vulnerable households.",
+    title: "Food Security & Humanitarian Relief",
+    desc: "Food and ration distribution, monthly family ration packages, and humanitarian support for poor families, widowed mothers, and vulnerable communities.",
     image: "/images/programs/food_relief.jpg",
     href: "/our-work/social-welfare",
+    cta: "Explore Food Security",
   },
   {
     number: "04",
-    title: "Animal Care",
-    desc: "Mobile veterinary care for working donkeys & draught horses, stray trauma rescue, and injured bird rehabilitation.",
+    title: "Animal Welfare & Protection",
+    desc: "Animal healthcare, veterinary services, rescue and rehabilitation of injured animals, protection against animal cruelty, and animal rights advocacy.",
     image: "/images/programs/animal_welfare.jpg",
     href: "/our-work/animal-welfare",
+    cta: "Explore Animal Welfare",
   },
   {
     number: "05",
-    title: "Environment",
-    desc: "Clean drinking water filtration, solar wells, and native tree plantation drives to safeguard rural and urban ecosystems.",
+    title: "Climate Action & Environmental Conservation",
+    desc: "Climate change awareness, tree plantation campaigns, clean environment initiatives, clean drinking water projects, water conservation, and environmental advocacy.",
     image: "/images/programs/water_environment.jpg",
     href: "/our-work/environment",
+    cta: "Explore Climate Action",
   },
 ];
 
@@ -247,7 +250,7 @@ export function CoreInitiativesCarousel() {
                     href={cat.href}
                     className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
                   >
-                    <span>Explore {cat.title}</span>
+                    <span>{cat.cta}</span>
                     <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
                   </Link>
                 </div>

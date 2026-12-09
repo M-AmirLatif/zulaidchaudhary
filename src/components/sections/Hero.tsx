@@ -63,17 +63,17 @@ const PROJECT_OPTIONS: Record<string, string[]> = {
     "Legal Aid & Fundamental Rights",
     "Peaceful International Advocacy",
   ],
-  "3. Food & Ration": [
-    "Monthly Family Ration Distribution",
-    "Emergency Food & Ration Packs",
+  "3. Food Security & Humanitarian Relief": [
+    "Monthly Family Ration Packages",
+    "Humanitarian Support for Vulnerable Families",
   ],
-  "4. Animal Care": [
-    "Equine & Working Donkey Clinics",
-    "Stray Animal Trauma Rescue & Bird Care",
+  "4. Animal Welfare & Protection": [
+    "Animal Healthcare & Veterinary Services",
+    "Rescue, Rehabilitation & Anti-Cruelty Advocacy",
   ],
-  "5. Environment": [
-    "Clean Water Filtration & Wells",
-    "Native Tree Plantation Drives",
+  "5. Climate Action & Environmental Conservation": [
+    "Clean Drinking Water & Water Conservation",
+    "Tree Plantation & Climate Change Awareness",
   ],
 };
 

@@ -105,11 +105,11 @@ export default function SocialWelfarePage() {
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">
-            Restoring Dignity Through Practical Community Relief
+            Food Security &amp; Humanitarian Relief
           </h1>
 
           <p className="text-base sm:text-lg text-charcoal-muted max-w-2xl leading-relaxed">
-            Delivering food rations, vital chronic medications, and emergency family assistance directly to verified underprivileged households with zero administrative waste.
+            Food and ration distribution, monthly family ration packages, and humanitarian support for poor families, widowed mothers, and vulnerable communities.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 mt-2">

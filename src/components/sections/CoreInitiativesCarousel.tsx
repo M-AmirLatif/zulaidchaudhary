@@ -48,7 +48,7 @@ const INITIATIVES = [
     title: "ZCF - General and Welfare Hospital",
     desc: "Actively constructing ZCF - General and Welfare Hospital opposite Govt Primary School, Dabklan Road, Tehsil Shorkot for zero-fee care.",
     icon: "🏗️",
-    image: "/images/hospitalimg.jpg",
+    image: "/images/newimgofhospital.jpg",
     href: "/our-work/hospital",
     accent: "bg-emerald-50 text-[#0B462B] border-emerald-200",
     btnColor: "bg-[#0B462B] hover:bg-[#083621]",
@@ -67,7 +67,7 @@ const INITIATIVES = [
 
 export function CoreInitiativesCarousel() {
   return (
-    <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#F4EFE6] border-b border-[#DFD7C8]">
+    <section className="py-16 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#F6F8F6] border-b border-[#DDE6DF]">
       <div className="max-w-7xl mx-auto flex flex-col items-center text-center">
         
         <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B48327] mb-2">

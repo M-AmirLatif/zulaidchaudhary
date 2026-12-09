@@ -55,7 +55,7 @@ export function PillarsGrid() {
       href: "/our-work/hospital",
       icon: Building2,
       badge: "Infrastructure",
-      image: "/images/hospitalimg.jpg",
+      image: "/images/newimgofhospital.jpg",
     },
     {
       title: t("socialWelfareTitle"),

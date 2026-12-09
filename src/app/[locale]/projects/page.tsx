@@ -59,7 +59,7 @@ export default function ProjectsPage() {
       status: "ONGOING",
       statusLabel: t("statusOngoing"),
       category: "Charity Hospital",
-      image: "/images/hospitalimg.jpg",
+      image: "/images/newimgofhospital.jpg",
       href: "/our-work/hospital",
     },
     {

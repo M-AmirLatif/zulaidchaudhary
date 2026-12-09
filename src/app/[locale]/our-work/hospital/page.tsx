@@ -158,7 +158,7 @@ export default function HospitalPage() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 w-full items-stretch">
           <div className="md:col-span-7 relative h-[380px] sm:h-[440px] rounded-3xl overflow-hidden shadow-md border border-slate-200">
             <Image
-              src="/images/hospitalimg.jpg"
+              src="/images/newimgofhospital.jpg"
               alt="ZCF - General and Welfare Hospital Architectural Elevation, Dabklan Road, Shorkot"
               fill
               className="object-cover object-center"

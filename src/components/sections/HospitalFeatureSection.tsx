@@ -10,7 +10,7 @@ export function HospitalFeatureSection() {
           {/* Left: Architectural Elevation Image */}
           <div className="lg:col-span-5 relative h-[380px] sm:h-[440px] lg:h-auto lg:min-h-[450px]">
             <Image
-              src="/images/hospitalimg.jpg"
+              src="/images/newimgofhospital.jpg"
               alt="ZCF - General and Welfare Hospital, Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot"
               fill
               className="object-cover object-center"

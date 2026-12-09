@@ -31,7 +31,7 @@ export function OtherWaysToDonate() {
   };
 
   return (
-    <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#F4EFE6] border-b border-[#DFD7C8]">
+    <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-[#F6F8F6] border-b border-[#DDE6DF]">
       <div className="max-w-7xl mx-auto flex flex-col items-center">
         
         <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B48327] mb-2">

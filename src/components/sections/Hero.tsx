@@ -126,51 +126,51 @@ export function Hero() {
   const current = HERO_SLIDES[currentSlide];
 
   return (
-    <section className="relative w-full bg-gradient-to-br from-[#062415] via-[#0B3B24] to-[#114D30] text-white pt-8 pb-16 lg:pb-20 overflow-hidden">
-      {/* 1. Original ZCF Deep Emerald Editorial Hero */}
+    <section className="relative w-full bg-gradient-to-br from-[#E9F1EC] via-[#F2F6F3] to-[#F6F8F6] text-slate-900 pt-8 pb-16 lg:pb-20 overflow-hidden border-b border-[#D5E2D9]">
+      {/* 1. Original ZCF Soft-Sage Editorial Hero */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
           {/* Left Column: Editorial Headline, Mission & CTAs */}
           <div className="lg:col-span-7 flex flex-col justify-center text-start order-2 lg:order-1">
             {/* Eyebrow */}
-            <div className="inline-flex items-center gap-2 self-start bg-white/10 border border-[#C89B3C]/40 text-[#F3D078] px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-5">
-              <Sparkles className="w-3.5 h-3.5 text-[#F3D078]" />
+            <div className="inline-flex items-center gap-2 self-start bg-white/90 border border-[#C8D8CE] text-[#143D2B] px-3.5 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest mb-5 shadow-sm">
+              <Sparkles className="w-3.5 h-3.5 text-[#B48327]" />
               <span>{current.badge}</span>
             </div>
 
             {/* Bold English Headline */}
-            <h1 className="font-serif font-extrabold text-3xl sm:text-4xl lg:text-5xl text-white leading-[1.15] tracking-tight">
+            <h1 className="font-serif font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#143D2B] leading-[1.15] tracking-tight">
               {current.titleEn}
             </h1>
 
             {/* Dignified Subtitle */}
-            <p className="mt-4 text-sm sm:text-base text-emerald-100/90 leading-relaxed font-sans max-w-2xl">
+            <p className="mt-4 text-sm sm:text-base text-slate-600 leading-relaxed font-sans max-w-2xl">
               {current.subtitleEn}
             </p>
 
             {/* Nastaliq Urdu Calligraphy Accent */}
-            <div className="mt-5 p-4 rounded-2xl bg-white/10 border border-white/15 backdrop-blur-sm" dir="rtl">
-              <div className="font-urdu text-xl sm:text-2xl font-bold text-[#F3D078] leading-[1.75]">
+            <div className="mt-5 p-4 rounded-2xl bg-white/85 border border-[#D2E0D6] shadow-sm" dir="rtl">
+              <div className="font-urdu text-xl sm:text-2xl font-bold text-[#143D2B] leading-[1.75]">
                 {current.taglineUrdu}
               </div>
-              <div className="font-urdu text-base sm:text-xl font-medium text-emerald-100 leading-[1.75] mt-2">
+              <div className="font-urdu text-base sm:text-xl font-medium text-[#1D5C3E] leading-[1.75] mt-2">
                 {current.subtitleUrdu}
               </div>
             </div>
 
             {/* Verified Trust Badges */}
-            <div className="flex flex-wrap items-center gap-4 mt-6 pt-5 border-t border-white/15">
-              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-100">
-                <CheckCircle2 className="w-4 h-4 text-[#F3D078]" />
+            <div className="flex flex-wrap items-center gap-4 mt-6 pt-5 border-t border-[#D2E0D6]">
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-[#1D5C3E]" />
                 <span>100% Direct Medical Care</span>
               </div>
-              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-100">
-                <CheckCircle2 className="w-4 h-4 text-[#F3D078]" />
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-[#1D5C3E]" />
                 <span>Audit-Tracked Subsidies</span>
               </div>
-              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-100">
-                <CheckCircle2 className="w-4 h-4 text-[#F3D078]" />
+              <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700">
+                <CheckCircle2 className="w-4 h-4 text-[#1D5C3E]" />
                 <span>Animal Trauma Rescue</span>
               </div>
             </div>
@@ -179,14 +179,14 @@ export function Hero() {
             <div className="flex flex-wrap items-center gap-3.5 mt-6">
               <Link
                 href={current.primaryCtaLink}
-                className="bg-[#C89B3C] hover:bg-[#B48327] text-[#062415] font-extrabold px-6 sm:px-8 py-3.5 rounded-xl shadow-lg transition-all hover:scale-105 flex items-center gap-2 text-sm"
+                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-extrabold px-6 sm:px-8 py-3.5 rounded-xl shadow-md transition-all hover:scale-105 flex items-center gap-2 text-sm"
               >
-                <Heart className="w-4 h-4 fill-[#062415]" />
+                <Heart className="w-4 h-4 fill-white" />
                 <span>{current.primaryCtaText}</span>
               </Link>
               <Link
                 href="/projects"
-                className="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold px-6 py-3.5 rounded-xl shadow transition-all text-sm"
+                className="bg-white hover:bg-[#EDF2EE] border border-[#C2D4C8] text-[#143D2B] font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all text-sm"
               >
                 View Live Projects
               </Link>
@@ -195,7 +195,7 @@ export function Hero() {
 
           {/* Right Column: Framed Founder Portrait & Slider Controls */}
           <div className="lg:col-span-5 relative order-1 lg:order-2">
-            <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[460px] rounded-2xl overflow-hidden shadow-2xl border-2 border-[#C89B3C]/60">
+            <div className="relative w-full h-[320px] sm:h-[400px] lg:h-[460px] rounded-2xl overflow-hidden shadow-xl border-4 border-white">
               <Image
                 src={current.image}
                 alt={current.titleEn}
@@ -204,13 +204,13 @@ export function Hero() {
                 className="object-cover transition-transform duration-1000 ease-out hover:scale-105"
                 style={{ objectPosition: (current as any).objectPosition || "center 20%" }}
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#062415]/90 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent" />
 
               {/* Bottom Photo Caption */}
               <div className="absolute bottom-4 start-4 end-4 text-white">
                 <p className="text-[11px] uppercase tracking-widest text-[#F3D078] font-bold">Founder &amp; Patron</p>
                 <p className="text-base sm:text-lg font-bold font-serif">Zulaid Chaudhary</p>
-                <p className="text-[11px] text-emerald-100/90">~25–30 Free Patient Surgeries • ZCF - General &amp; Welfare Hospital</p>
+                <p className="text-[11px] text-zinc-200">~25–30 Free Patient Surgeries • ZCF - General &amp; Welfare Hospital</p>
               </div>
             </div>
 
@@ -223,7 +223,7 @@ export function Hero() {
                     onClick={() => setCurrentSlide(idx)}
                     aria-label={`Slide ${idx + 1}`}
                     className={`h-2 rounded-full transition-all ${
-                      idx === currentSlide ? "w-8 bg-[#C89B3C]" : "w-2.5 bg-white/30 hover:bg-white/50"
+                      idx === currentSlide ? "w-8 bg-[#1D5C3E]" : "w-2.5 bg-slate-300 hover:bg-slate-400"
                     }`}
                   />
                 ))}
@@ -234,7 +234,7 @@ export function Hero() {
                   onClick={() =>
                     setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length)
                   }
-                  className="w-9 h-9 rounded-full bg-white/10 border border-white/20 text-white hover:bg-[#C89B3C] hover:text-[#062415] flex items-center justify-center transition-all"
+                  className="w-9 h-9 rounded-full bg-white border border-[#C8D8CE] text-[#143D2B] hover:bg-[#1D5C3E] hover:text-white flex items-center justify-center transition-all shadow-sm"
                   aria-label="Previous slide"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -243,7 +243,7 @@ export function Hero() {
                   onClick={() =>
                     setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length)
                   }
-                  className="w-9 h-9 rounded-full bg-white/10 border border-white/20 text-white hover:bg-[#C89B3C] hover:text-[#062415] flex items-center justify-center transition-all"
+                  className="w-9 h-9 rounded-full bg-white border border-[#C8D8CE] text-[#143D2B] hover:bg-[#1D5C3E] hover:text-white flex items-center justify-center transition-all shadow-sm"
                   aria-label="Next slide"
                 >
                   <ChevronRight className="w-5 h-5" />
@@ -255,9 +255,9 @@ export function Hero() {
         </div>
       </div>
 
-      {/* 2. Elevated Warm Ivory Quick Contribution Card (Gold Top Accent) */}
+      {/* 2. Elevated White Quick Contribution Card (Gold Top Accent) */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 relative z-30">
-        <div className="bg-[#FAF8F3] text-slate-900 rounded-2xl border border-white/20 border-t-4 border-t-[#C89B3C] p-6 sm:p-8 shadow-2xl">
+        <div className="bg-white text-slate-900 rounded-2xl border border-[#D2E0D6] border-t-4 border-t-[#B48327] p-6 sm:p-8 shadow-lg">
           
           {/* Top Row: Heading + 4 Dropdowns */}
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 pb-4 border-b border-slate-200">

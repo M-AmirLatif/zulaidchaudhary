@@ -76,7 +76,7 @@ export function CoreInitiativesCarousel() {
             {/* 01: Human Rights Advocacy (4 Cols) */}
             <div className="lg:col-span-4 bg-white rounded-3xl border border-[#CADBD0] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg transition-all group">
               <div>
-                <div className="relative h-52 w-full overflow-hidden">
+                <div className="relative h-60 lg:h-64 w-full overflow-hidden">
                   <Image
                     src="/images/programs/human_rights.jpg"
                     alt="Human Rights Advocacy"
@@ -88,7 +88,7 @@ export function CoreInitiativesCarousel() {
                   </div>
                 </div>
 
-                <div className="p-6 flex flex-col gap-2.5">
+                <div className="p-6 flex flex-col gap-3">
                   <span className="text-[11px] uppercase tracking-widest font-bold text-[#B48327]">
                     Justice &amp; Legal Due Process
                   </span>
@@ -98,6 +98,20 @@ export function CoreInitiativesCarousel() {
                   <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                     Defending fundamental rights, legal due process, and peaceful humanitarian advocacy within Pakistan and internationally.
                   </p>
+                  <ul className="pt-2 border-t border-[#E5EDE7] flex flex-col gap-1.5 text-xs text-slate-600 font-medium">
+                    <li className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#B48327] shrink-0" />
+                      <span>Pro-bono legal protection &amp; due process</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#B48327] shrink-0" />
+                      <span>Combating bonded labor &amp; civil injustice</span>
+                    </li>
+                    <li className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#B48327] shrink-0" />
+                      <span>Peaceful international &amp; Palestine solidarity</span>
+                    </li>
+                  </ul>
                 </div>
               </div>
 
@@ -129,13 +143,22 @@ export function CoreInitiativesCarousel() {
                   </div>
                 </div>
 
-                <Link
-                  href="/our-work/hospital"
-                  className="inline-flex items-center gap-1.5 bg-[#EDF2EE] hover:bg-[#DDE7E0] text-[#143D2B] border border-[#CADBD0] font-bold text-xs px-3.5 py-2 rounded-full transition-colors self-start sm:self-auto"
-                >
-                  <Building2 className="w-3.5 h-3.5 text-[#B48327]" />
-                  <span>(i) Hospital Featured Above</span>
-                </Link>
+                <div className="flex flex-wrap items-center gap-2.5 self-start sm:self-auto">
+                  <Link
+                    href="/our-work/hospital"
+                    className="inline-flex items-center gap-1.5 bg-[#EDF2EE] hover:bg-[#DDE7E0] text-[#143D2B] border border-[#CADBD0] font-bold text-xs px-3.5 py-2 rounded-full transition-colors"
+                  >
+                    <Building2 className="w-3.5 h-3.5 text-[#B48327]" />
+                    <span>(i) Hospital Above</span>
+                  </Link>
+                  <Link
+                    href="/donate?project=2.%20Health"
+                    className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs px-4 py-2 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5"
+                  >
+                    <Heart className="w-3.5 h-3.5 fill-white" />
+                    <span>Support Health</span>
+                  </Link>
+                </div>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -185,16 +208,6 @@ export function CoreInitiativesCarousel() {
                     </div>
                   );
                 })}
-              </div>
-
-              <div className="pt-2 flex justify-end">
-                <Link
-                  href="/donate?project=2.%20Health"
-                  className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5"
-                >
-                  <Heart className="w-3.5 h-3.5 fill-white" />
-                  <span>Support Health Programs</span>
-                </Link>
               </div>
             </div>
           </div>

@@ -20,46 +20,46 @@ import {
 
 const CAUSES = [
   {
-    id: "medical",
-    title: "Free Medical Treatment & Surgeries",
-    desc: "Facilitate critical surgical procedures and diagnostics for financially destitute patients.",
-    icon: "🏥",
+    id: "human_rights",
+    title: "1. Human Rights Advocacy",
+    desc: "Defending fundamental rights, legal aid, and peaceful international humanitarian advocacy.",
+    icon: "⚖️",
   },
   {
     id: "hospital",
-    title: "Hospital Construction Fund",
-    desc: "Contribute to structural groundwork and clinical zones for our hospital under construction.",
+    title: "2. Health — (i) Hospital (ZCF Shorkot)",
+    desc: "Building ZCF - General and Welfare Hospital opposite Govt Primary School, Dabklan Road, Tehsil Shorkot.",
     icon: "🏗️",
   },
   {
+    id: "free_medical",
+    title: "2. Health — (ii) Free Medical Treatment",
+    desc: "Sponsor free physician consultations, diagnostics, and essential medicines for deserving families.",
+    icon: "💊",
+  },
+  {
+    id: "medical",
+    title: "2. Health — (iii) Healthcare & Free Surgeries",
+    desc: "Facilitate critical surgical procedures for financially destitute patients (~25–30 treated to date).",
+    icon: "🏥",
+  },
+  {
     id: "food_ration",
-    title: "Food & Monthly Ration Distribution",
-    desc: "Provide essential nutritional packages to widowed mothers and underprivileged families.",
+    title: "3. Food & Ration",
+    desc: "Provide essential monthly family ration packs to widowed mothers and underprivileged households.",
     icon: "🌾",
   },
   {
     id: "animal_welfare",
-    title: "Animal Welfare & Emergency Rescue",
-    desc: "Support equine medical care, trauma rescue for stray animals, and anti-cruelty mobile clinics.",
+    title: "4. Animal Care",
+    desc: "Support equine veterinary care, stray trauma rescue, and injured bird rehabilitation.",
     icon: "🐾",
   },
   {
     id: "environment",
-    title: "Environment & Tree Plantation",
-    desc: "Urban forestry, native tree planting, clean water conservation, and plastic reduction drives.",
+    title: "5. Environment",
+    desc: "Clean drinking water wells, solar filtration, and native tree plantation drives.",
     icon: "🌱",
-  },
-  {
-    id: "palestine_relief",
-    title: "Palestine & Humanitarian Crises",
-    desc: "Emergency medical supplies and dignified relief for displaced civilian families.",
-    icon: "🕊️",
-  },
-  {
-    id: "general",
-    title: "General Humanity Fund",
-    desc: "Deploy funds flexibly where human distress is most urgent across all foundation pillars.",
-    icon: "✨",
   },
 ];
 

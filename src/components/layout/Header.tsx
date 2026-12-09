@@ -19,12 +19,14 @@ export function Header() {
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
 
   const workItems = [
-    { href: "/our-work/human-rights", label: "Human Rights Advocacy", icon: "⚖️" },
-    { href: "/our-work/environment", label: "Clean Water & Environment", icon: "🌱" },
-    { href: "/our-work/animal-welfare", label: "Animal Welfare", icon: "🐾" },
-    { href: "/our-work/medical-assistance", label: "Medical Assistance", icon: "🏥" },
-    { href: "/our-work/hospital", label: "Charity Hospital", icon: "🏗️" },
-    { href: "/our-work/social-welfare", label: "Food & Rations", icon: "🌾" },
+    { href: "/our-work/human-rights", label: "1. Human Rights Advocacy", icon: "⚖️", isSub: false },
+    { href: "/our-work/medical-assistance", label: "2. Health (Overview)", icon: "🏥", isSub: false },
+    { href: "/our-work/hospital", label: "(i) Hospital (ZCF Shorkot)", icon: "🏗️", isSub: true },
+    { href: "/our-work/medical-assistance", label: "(ii) Free Medical Treatment", icon: "💊", isSub: true },
+    { href: "/our-work/medical-assistance?tab=cases", label: "(iii) Healthcare & Free Surgeries", icon: "🩺", isSub: true },
+    { href: "/our-work/social-welfare", label: "3. Food & Ration", icon: "🌾", isSub: false },
+    { href: "/our-work/animal-welfare", label: "4. Animal Care", icon: "🐾", isSub: false },
+    { href: "/our-work/environment", label: "5. Environment", icon: "🌱", isSub: false },
   ];
 
   return (
@@ -117,7 +119,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <div className="hidden lg:flex items-center gap-3 xl:gap-5 2xl:gap-6 text-xs xl:text-[13px] font-semibold text-slate-700 shrink min-w-0">
+          <div className="hidden lg:flex items-center gap-3 xl:gap-4 text-xs xl:text-[13px] font-semibold text-slate-700 shrink min-w-0">
             <Link
               href="/"
               className={`hover:text-[#0B462B] transition-colors whitespace-nowrap ${
@@ -146,12 +148,14 @@ export function Header() {
                 <ChevronDown className="w-3.5 h-3.5 text-slate-400 group-hover:text-[#0B462B] transition-transform group-hover:rotate-180" />
               </Link>
               <div className="absolute top-full start-0 hidden group-hover:block pt-1.5 z-50">
-                <div className="bg-white border border-gray-100 shadow-xl rounded-xl py-2 min-w-[240px] flex flex-col divide-y divide-gray-50">
+                <div className="bg-white border border-gray-100 shadow-xl rounded-xl py-2 min-w-[270px] flex flex-col divide-y divide-gray-50">
                   {workItems.map((item) => (
                     <Link
-                      key={item.href}
+                      key={item.label}
                       href={item.href}
-                      className="px-4 py-2 hover:bg-emerald-50 hover:text-[#0B462B] text-xs transition-colors flex items-center gap-2.5 font-medium"
+                      className={`py-2 hover:bg-emerald-50 hover:text-[#0B462B] text-xs transition-colors flex items-center gap-2.5 ${
+                        item.isSub ? "ps-8 pe-4 text-slate-600 font-medium bg-slate-50/60" : "px-4 font-semibold text-slate-800"
+                      }`}
                     >
                       <span className="text-sm">{item.icon}</span>
                       <span>{item.label}</span>
@@ -282,10 +286,12 @@ export function Header() {
                 <div className="ps-4 flex flex-col border-s-2 border-[#0B462B] ms-3 my-1 gap-1">
                   {workItems.map((item) => (
                     <Link
-                      key={item.href}
+                      key={item.label}
                       href={item.href}
                       onClick={() => setMobileMenuOpen(false)}
-                      className="px-3 py-1.5 text-xs rounded hover:bg-slate-100 text-slate-700 flex items-center gap-2 font-medium"
+                      className={`py-1.5 text-xs rounded hover:bg-slate-100 text-slate-700 flex items-center gap-2 ${
+                        item.isSub ? "ps-6 pe-3 font-medium text-slate-600" : "px-3 font-semibold text-slate-800"
+                      }`}
                     >
                       <span className="text-base">{item.icon}</span>
                       <span>{item.label}</span>

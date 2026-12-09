@@ -54,32 +54,26 @@ const HERO_SLIDES = [
 ];
 
 const PROJECT_OPTIONS: Record<string, string[]> = {
-  "Health & Free Surgeries": [
-    "Free Patient Surgery & OPD Care",
-    "Critical Pediatric Cardiac Subsidies",
-    "Prescription Medicine & Pharmacy Pool",
+  "2. Health": [
+    "(i) Hospital — ZCF General & Welfare Hospital",
+    "(ii) Free Medical Treatment",
+    "(iii) Healthcare & Free Surgeries",
   ],
-  "Hospital Construction Fund": [
-    "ZCF - General and Welfare Hospital Groundwork (Shorkot)",
-    "Future Emergency & Clinical Zones",
-    "Charity Dialysis & Diagnostic Ward",
+  "1. Human Rights Advocacy": [
+    "Legal Aid & Fundamental Rights",
+    "Peaceful International Advocacy",
   ],
-  "Animal Welfare & Emergency Rescue": [
-    "Equine & Working Donkey Mobile Clinics",
-    "Stray Dog Trauma Rescue & Shelter",
-    "Wildlife & Injured Bird Care",
+  "3. Food & Ration": [
+    "Monthly Family Ration Distribution",
+    "Emergency Food & Ration Packs",
   ],
-  "Food & Monthly Ration Relief": [
-    "Monthly Family Ration Bag (Deserving Widows)",
-    "Emergency Food & Ration Relief Packs",
+  "4. Animal Care": [
+    "Equine & Working Donkey Clinics",
+    "Stray Animal Trauma Rescue & Bird Care",
   ],
-  "Clean Water & Environment": [
-    "Deep Bore Community Water Well",
+  "5. Environment": [
+    "Clean Water Filtration & Wells",
     "Native Tree Plantation Drives",
-  ],
-  "Palestine & Emergency Crises": [
-    "Civilian Emergency Medical Aid",
-    "Emergency Food & Clean Water Consignment",
   ],
 };
 
@@ -98,9 +92,9 @@ export function Hero() {
   // Quick Donation Matrix state (Exact MTJ 8 Parameters)
   const [frequency, setFrequency] = useState<"ONCE" | "MONTHLY">("ONCE");
   const [givingType, setGivingType] = useState<"General" | "Sadqa" | "Zakat">("General");
-  const [selectedProject, setSelectedProject] = useState("Health & Free Surgeries");
+  const [selectedProject, setSelectedProject] = useState("2. Health");
   const [selectedSubProject, setSelectedSubProject] = useState(
-    PROJECT_OPTIONS["Health & Free Surgeries"][0]
+    PROJECT_OPTIONS["2. Health"][0]
   );
   const [currency, setCurrency] = useState<"PKR" | "USD" | "GBP" | "EUR" | "AED" | "CAD">("PKR");
   const [amount, setAmount] = useState<number>(10000);

@@ -187,37 +187,49 @@ export function Footer() {
           {/* Column 3: Giving & Core Initiatives (3 Cols) */}
           <div className="lg:col-span-3 flex flex-col gap-3">
             <h4 className="font-serif font-bold text-sm text-[#143D2B] uppercase tracking-wider">
-              Humanitarian Programs
+              Our Core Categories
             </h4>
-            <ul className="flex flex-col gap-2.5 text-xs font-semibold text-slate-600">
+            <ul className="flex flex-col gap-2 text-xs font-semibold text-slate-600">
               <li>
-                <Link href="/our-work/medical-assistance" className="hover:text-[#143D2B] transition-colors">
-                  🏥 Free Medical Treatment &amp; Surgery
+                <Link href="/our-work/human-rights" className="hover:text-[#143D2B] transition-colors">
+                  1. Human Rights Advocacy
                 </Link>
               </li>
+              <li className="flex flex-col gap-1.5">
+                <Link href="/our-work/medical-assistance" className="hover:text-[#143D2B] transition-colors">
+                  2. Health
+                </Link>
+                <ul className="ps-4 flex flex-col gap-1 text-[11px] font-medium text-slate-500 border-s border-[#CADBD0]">
+                  <li>
+                    <Link href="/our-work/hospital" className="hover:text-[#143D2B] transition-colors">
+                      (i) Hospital (ZCF Shorkot)
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/our-work/medical-assistance" className="hover:text-[#143D2B] transition-colors">
+                      (ii) Free Medical Treatment
+                    </Link>
+                  </li>
+                  <li>
+                    <Link href="/our-work/medical-assistance?tab=cases" className="hover:text-[#143D2B] transition-colors">
+                      (iii) Healthcare &amp; Free Surgeries
+                    </Link>
+                  </li>
+                </ul>
+              </li>
               <li>
-                <Link href="/our-work/hospital" className="hover:text-[#143D2B] transition-colors">
-                  🏗️ Charity Hospital Under Construction
+                <Link href="/our-work/social-welfare" className="hover:text-[#143D2B] transition-colors">
+                  3. Food &amp; Ration
                 </Link>
               </li>
               <li>
                 <Link href="/our-work/animal-welfare" className="hover:text-[#143D2B] transition-colors">
-                  🐾 Animal Welfare &amp; Equine Rescue
-                </Link>
-              </li>
-              <li>
-                <Link href="/our-work/social-welfare" className="hover:text-[#143D2B] transition-colors">
-                  🌾 Food &amp; Monthly Ration Distribution
+                  4. Animal Care
                 </Link>
               </li>
               <li>
                 <Link href="/our-work/environment" className="hover:text-[#143D2B] transition-colors">
-                  🌱 Clean Water Wells &amp; Tree Plantation
-                </Link>
-              </li>
-              <li>
-                <Link href="/our-work/human-rights" className="hover:text-[#143D2B] transition-colors">
-                  ⚖️ Human Rights &amp; Palestine Advocacy
+                  5. Environment
                 </Link>
               </li>
             </ul>

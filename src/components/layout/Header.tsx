@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { useTranslations, useLocale } from "next-intl";
 import { Link, usePathname } from "@/i18n/routing";
 import {
   Heart,
@@ -14,16 +13,10 @@ import {
 } from "lucide-react";
 
 export function Header() {
-  const t = useTranslations("common");
-  const locale = useLocale();
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [mobileWorkOpen, setMobileWorkOpen] = useState(false);
   const [mobileAboutOpen, setMobileAboutOpen] = useState(false);
-
-  const isRtl = locale === "ur";
-  const otherLocale = locale === "en" ? "ur" : "en";
-  const otherLocaleLabel = locale === "en" ? "اردو" : "English";
 
   const workItems = [
     { href: "/our-work/human-rights", label: "Human Rights Advocacy", icon: "⚖️" },
@@ -102,17 +95,6 @@ export function Header() {
               <Globe className="w-3 h-3 text-[#009ee2] shrink-0" />
               <span className="hidden xs:inline sm:inline">Donate Globally</span>
               <span className="xs:hidden sm:hidden">Donate</span>
-            </Link>
-
-            <span className="text-white/40">|</span>
-
-            {/* Language Switcher */}
-            <Link
-              href={pathname}
-              locale={otherLocale}
-              className="inline-flex items-center gap-1 text-white hover:text-white/80 text-[11px] font-medium transition-colors whitespace-nowrap shrink-0"
-            >
-              <span>{otherLocaleLabel}</span>
             </Link>
           </div>
         </div>
@@ -336,20 +318,6 @@ export function Header() {
             >
               Contact
             </Link>
-
-            {/* Language Switcher inside mobile drawer */}
-            <div className="pt-3 mt-2 border-t border-slate-200 flex items-center justify-between px-3 text-xs text-slate-500">
-              <span>Language:</span>
-              <Link
-                href={pathname}
-                locale={otherLocale}
-                onClick={() => setMobileMenuOpen(false)}
-                className="inline-flex items-center gap-1.5 bg-[#009ee2] text-white px-3 py-1.5 rounded-lg font-bold"
-              >
-                <Globe className="w-3.5 h-3.5" />
-                <span>Switch to {otherLocaleLabel}</span>
-              </Link>
-            </div>
           </div>
         )}
       </nav>

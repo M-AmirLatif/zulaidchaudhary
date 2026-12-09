@@ -140,7 +140,7 @@ export function CoreInitiativesCarousel() {
             </div>
 
             {/* 02: Health & Medical Relief (8 Cols) */}
-            <div className="lg:col-span-8 bg-white rounded-3xl border border-[#CADBD0] shadow-sm p-6 sm:p-7 flex flex-col justify-between gap-5">
+            <div className="lg:col-span-8 bg-white rounded-3xl border border-[#CADBD0] shadow-sm p-6 sm:p-7 flex flex-col gap-5">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E5EDE7]">
                 <div className="flex items-center gap-3">
                   <span className="w-9 h-9 rounded-xl bg-[#143D2B] text-white font-serif font-bold text-sm flex items-center justify-center shrink-0">
@@ -174,7 +174,7 @@ export function CoreInitiativesCarousel() {
                 </div>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 flex-1">
                 {HEALTH_SUBCATEGORIES.map((sub) => {
                   const Icon = sub.icon;
                   return (

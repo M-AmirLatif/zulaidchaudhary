@@ -8,12 +8,12 @@ export function HospitalFeatureSection() {
       <div className="max-w-7xl mx-auto">
         <div className="bg-white rounded-3xl border border-emerald-200/80 shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-stretch">
           {/* Left: Architectural Elevation Image */}
-          <div className="lg:col-span-5 relative min-h-[340px] sm:min-h-[420px] bg-slate-900">
+          <div className="lg:col-span-5 relative h-[380px] sm:h-[440px] lg:h-auto lg:min-h-[450px]">
             <Image
               src="/images/hospitalimg.jpg"
               alt="ZCF - General and Welfare Hospital, Opposite Govt Primary School, Dabklan Road, Tehsil Shorkot"
               fill
-              className="object-contain sm:object-cover object-center"
+              className="object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
             <div className="absolute top-4 left-4">

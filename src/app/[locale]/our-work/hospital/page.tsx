@@ -156,12 +156,12 @@ export default function HospitalPage() {
 
         {/* Official Hospital Building Elevation Showcase */}
         <div className="grid grid-cols-1 md:grid-cols-12 gap-6 w-full items-stretch">
-          <div className="md:col-span-7 relative h-80 sm:h-[420px] rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-slate-900">
+          <div className="md:col-span-7 relative h-[380px] sm:h-[440px] rounded-3xl overflow-hidden shadow-md border border-slate-200">
             <Image
               src="/images/hospitalimg.jpg"
               alt="ZCF - General and Welfare Hospital Architectural Elevation, Dabklan Road, Shorkot"
               fill
-              className="object-contain sm:object-cover object-center"
+              className="object-cover object-center"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
             <div className="absolute bottom-5 left-5 right-5 text-white">
@@ -205,10 +205,10 @@ export default function HospitalPage() {
         </div>
 
         {/* 2. Navigation Tabs */}
-        <div className="flex items-center justify-center gap-2 border-b border-zinc-200 pb-2">
+        <div className="flex flex-wrap items-center justify-center gap-2 border-b border-zinc-200 pb-3">
           <button
             onClick={() => setActiveTab("vision")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "vision"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
@@ -219,7 +219,7 @@ export default function HospitalPage() {
 
           <button
             onClick={() => setActiveTab("facilities")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "facilities"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
@@ -230,7 +230,7 @@ export default function HospitalPage() {
 
           <button
             onClick={() => setActiveTab("updates")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "updates"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"

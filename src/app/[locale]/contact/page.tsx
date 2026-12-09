@@ -204,7 +204,8 @@ export default function ContactPage() {
                       required
                       value={contactName}
                       onChange={(e) => setContactName(e.target.value)}
-                      className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream"
+                      placeholder="e.g. Muhammad Ahmed"
+                      className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream placeholder:text-zinc-400"
                     />
                   </div>
 
@@ -215,7 +216,8 @@ export default function ContactPage() {
                       required
                       value={contactEmail}
                       onChange={(e) => setContactEmail(e.target.value)}
-                      className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream"
+                      placeholder="e.g. name@example.com"
+                      className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream placeholder:text-zinc-400"
                     />
                   </div>
                 </div>
@@ -227,7 +229,8 @@ export default function ContactPage() {
                     required
                     value={contactSubject}
                     onChange={(e) => setContactSubject(e.target.value)}
-                    className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream"
+                    placeholder="e.g. Hospital inquiry, volunteering, or donation"
+                    className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream placeholder:text-zinc-400"
                   />
                 </div>
 
@@ -238,7 +241,8 @@ export default function ContactPage() {
                     required
                     value={contactMessage}
                     onChange={(e) => setContactMessage(e.target.value)}
-                    className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream"
+                    placeholder="Write your message, inquiry, or feedback here..."
+                    className="p-3 rounded-xl border border-zinc-300 focus:outline-none focus:border-accent-gold bg-surface-cream placeholder:text-zinc-400"
                   />
                 </div>
 

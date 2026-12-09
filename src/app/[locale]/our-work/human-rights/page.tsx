@@ -79,9 +79,9 @@ export default function HumanRightsPage() {
       <div className="max-w-6xl mx-auto flex flex-col gap-12">
         {/* 1. Header Banner */}
         <div className="flex flex-col gap-4 text-center items-center">
-          <div className="inline-flex items-center gap-2 bg-red-100 text-alert-red border border-red-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide">
-            <Scale className="w-4 h-4" />
-            <span>HUMAN RIGHTS, JUSTICE & PEACEFUL ADVOCACY</span>
+          <div className="inline-flex items-center justify-center gap-2 bg-red-100 text-alert-red border border-red-200 px-3.5 sm:px-4 py-1.5 rounded-xl sm:rounded-full text-[11px] sm:text-xs font-bold tracking-wide text-center leading-snug max-w-full">
+            <Scale className="w-4 h-4 shrink-0" />
+            <span>HUMAN RIGHTS, JUSTICE &amp; PEACEFUL ADVOCACY</span>
           </div>
 
           <h1 className="font-serif font-bold text-3xl sm:text-5xl text-primary-900 tracking-tight max-w-3xl">
@@ -127,10 +127,10 @@ export default function HumanRightsPage() {
         </div>
 
         {/* 2. Navigation Tabs */}
-        <div className="flex items-center justify-center gap-2 border-b border-zinc-200 pb-2">
+        <div className="flex flex-wrap items-center justify-center gap-2 border-b border-zinc-200 pb-3">
           <button
             onClick={() => setActiveTab("pillars")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "pillars"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
@@ -141,7 +141,7 @@ export default function HumanRightsPage() {
 
           <button
             onClick={() => setActiveTab("briefings")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "briefings"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"

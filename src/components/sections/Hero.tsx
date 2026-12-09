@@ -442,22 +442,21 @@ export function Hero() {
 
             </div>
 
-            {/* Custom Amount + Red Donate Button */}
-            <div className="flex items-center gap-3 w-full md:w-auto justify-end">
+            {/* Custom Amount + Donate Button */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full md:w-auto justify-end">
               <input
                 type="number"
                 placeholder={`Other Amount (${currency})`}
                 value={customAmount}
                 onChange={(e) => setCustomAmount(e.target.value)}
-                className="w-36 sm:w-48 bg-white text-xs font-bold text-slate-800 p-2.5 rounded-lg border border-[#badfc4] focus:outline-none focus:ring-2 focus:ring-[#16a34a] [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
+                className="w-full sm:w-48 bg-white text-xs font-bold text-slate-800 py-3 px-3.5 rounded-lg border border-[#badfc4] focus:outline-none focus:ring-2 focus:ring-[#16a34a] [appearance:textfield] [&::-webkit-outer-spin-button]:appearance-none [&::-webkit-inner-spin-button]:appearance-none"
               />
 
-              {/* MTJ Exact Solid Red Donate Button */}
               <Link
                 href={`/donate?amount=${effectiveAmount}&currency=${currency}&project=${encodeURIComponent(
                   selectedProject
                 )}&type=${givingType}&freq=${frequency}`}
-                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-extrabold px-8 py-3 rounded-xl text-sm sm:text-base shadow-lg transition-all hover:scale-105 flex items-center gap-2 whitespace-nowrap shrink-0"
+                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-extrabold px-8 py-3 rounded-xl text-sm sm:text-base shadow-lg transition-all hover:scale-105 flex items-center justify-center gap-2 whitespace-nowrap shrink-0"
               >
                 <Heart className="w-4 h-4 fill-white" />
                 <span>Donate</span>

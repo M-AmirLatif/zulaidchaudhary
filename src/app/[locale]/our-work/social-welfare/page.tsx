@@ -147,10 +147,10 @@ export default function SocialWelfarePage() {
         </div>
 
         {/* 2. Navigation Tabs */}
-        <div className="flex items-center justify-center gap-2 border-b border-zinc-200 pb-2">
+        <div className="flex flex-wrap items-center justify-center gap-2 border-b border-zinc-200 pb-3">
           <button
             onClick={() => setActiveTab("programs")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "programs"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"
@@ -161,7 +161,7 @@ export default function SocialWelfarePage() {
 
           <button
             onClick={() => setActiveTab("apply")}
-            className={`px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all ${
+            className={`px-4 py-2 rounded-xl sm:rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all ${
               activeTab === "apply"
                 ? "bg-[#0F5132] text-white shadow-md"
                 : "bg-white text-zinc-600 hover:bg-zinc-100"

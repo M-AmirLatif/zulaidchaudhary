@@ -215,6 +215,35 @@ export default function AnimalWelfarePage() {
           ))}
         </div>
 
+        {/* Documented Animal Rescue Case Story (Moved from Homepage) */}
+        <div className="bg-white rounded-3xl border border-[#CADBD0] shadow-md overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch">
+          <div className="md:col-span-5 relative min-h-[260px]">
+            <Image
+              src="/images/programs/animal_welfare.jpg"
+              alt="Trauma Recovery for Overburdened Cart Donkey"
+              fill
+              className="object-cover"
+            />
+            <div className="absolute top-4 left-4 bg-[#143D2B] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              Verified Rescue Log #0042
+            </div>
+          </div>
+          <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center gap-3">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#B48327]">
+              Field Animal Care Case Record
+            </span>
+            <h3 className="font-serif font-bold text-xl sm:text-2xl text-[#143D2B]">
+              Trauma Recovery for Overburdened Cart Donkey
+            </h3>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Emergency roadside veterinary treatment for a working cart equine suffering deep harness lacerations and leg fracture near Shorkot bypass.
+            </p>
+            <blockquote className="text-xs sm:text-sm italic text-slate-700 bg-[#F6F8F6] border-s-4 border-[#1D5C3E] p-3.5 rounded-e-xl">
+              &ldquo;The animal received full splinting, antibiotics, and rest at our partner sanctuary.&rdquo;
+            </blockquote>
+          </div>
+        </div>
+
         {/* Interactive Rescue Action: Report an Injured Animal & Track Rescue */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           

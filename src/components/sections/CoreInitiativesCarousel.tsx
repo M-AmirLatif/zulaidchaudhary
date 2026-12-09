@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { Link } from "@/i18n/routing";
-import { ArrowRight, Heart, Stethoscope, Pill } from "lucide-react";
+import { ArrowRight, Heart, Stethoscope, Pill, Building2 } from "lucide-react";
 
 const HEALTH_SUBCATEGORIES = [
   {
@@ -10,6 +10,7 @@ const HEALTH_SUBCATEGORIES = [
     subtitle: "OPD Consultations & Pharmacy Aid",
     desc: "Zero-fee physician consultations, diagnostic tests, and essential prescription medicines arranged for deserving families across District Jhang.",
     image: "/images/programs/healthcare.jpg",
+    imagePosition: "object-center",
     href: "/our-work/medical-assistance",
     icon: Pill,
     cta: "Apply / Learn More",
@@ -21,20 +22,14 @@ const HEALTH_SUBCATEGORIES = [
     subtitle: "~25–30 Patients Treated to Date",
     desc: "Direct clinical sponsorship for complex surgeries and hospital procedures supervised by Dr. Muhammad Khalid Abbas & Dr. Muhammad Zahid Abbas.",
     image: "/images/2ndimg.jpg",
+    imagePosition: "object-[center_35%]",
     href: "/our-work/medical-assistance?tab=cases",
     icon: Stethoscope,
     cta: "View Surgical Aid",
   },
 ];
 
-const CORE_CATEGORIES = [
-  {
-    number: "01",
-    title: "Human Rights Advocacy",
-    desc: "Defending fundamental rights, legal due process, and peaceful humanitarian advocacy within Pakistan and internationally.",
-    image: "/images/programs/human_rights.jpg",
-    href: "/our-work/human-rights",
-  },
+const REMAINING_CATEGORIES = [
   {
     number: "03",
     title: "Food & Ration",
@@ -71,92 +66,142 @@ export function CoreInitiativesCarousel() {
             Five Pillars of Humanitarian Action
           </h2>
           <p className="mt-3 text-sm sm:text-base text-slate-600">
-            Every contribution is directed across five structured humanitarian categories with complete accountability.
+            Every contribution is directed across five structured humanitarian categories in clear sequential order.
           </p>
         </div>
 
-        {/* Category 01: Human Rights Advocacy (Featured Top Row or Grid) */}
         <div className="w-full mt-12 flex flex-col gap-8">
-          {/* Category 02: HEALTH (Full Structured Hierarchy Card with i, ii, iii) */}
-          <div className="bg-white rounded-3xl border border-[#CADBD0] shadow-md overflow-hidden p-6 sm:p-8 flex flex-col gap-6">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-[#E5EDE7]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 rounded-xl bg-[#143D2B] text-white font-serif font-bold text-base flex items-center justify-center shrink-0">
-                  02
-                </span>
-                <div>
-                  <span className="text-[11px] uppercase tracking-widest font-bold text-[#B48327] block">
-                    Primary Flagship Category
+          {/* Top Row: 01 (Human Rights Advocacy) + 02 (Health) in Exact Sequential Order */}
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+            {/* 01: Human Rights Advocacy (4 Cols) */}
+            <div className="lg:col-span-4 bg-white rounded-3xl border border-[#CADBD0] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg transition-all group">
+              <div>
+                <div className="relative h-52 w-full overflow-hidden">
+                  <Image
+                    src="/images/programs/human_rights.jpg"
+                    alt="Human Rights Advocacy"
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-xs font-extrabold px-3 py-1 rounded-lg shadow">
+                    01
+                  </div>
+                </div>
+
+                <div className="p-6 flex flex-col gap-2.5">
+                  <span className="text-[11px] uppercase tracking-widest font-bold text-[#B48327]">
+                    Justice &amp; Legal Due Process
                   </span>
-                  <h3 className="font-serif font-extrabold text-xl sm:text-2xl text-[#143D2B]">
-                    Health &amp; Medical Relief
+                  <h3 className="font-serif font-extrabold text-xl text-[#143D2B]">
+                    01. Human Rights Advocacy
                   </h3>
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                    Defending fundamental rights, legal due process, and peaceful humanitarian advocacy within Pakistan and internationally.
+                  </p>
                 </div>
               </div>
 
-              <Link
-                href="/donate?project=2.%20Health"
-                className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5 self-start sm:self-auto"
-              >
-                <Heart className="w-3.5 h-3.5 fill-white" />
-                <span>Support Health Programs</span>
-              </Link>
+              <div className="p-6 pt-0">
+                <Link
+                  href="/our-work/human-rights"
+                  className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"
+                >
+                  <span>Explore Human Rights</span>
+                  <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                </Link>
+              </div>
             </div>
 
-            {/* 2 Medical Treatment Sub-Categories: (ii), (iii) — (i) Hospital is showcased above */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {HEALTH_SUBCATEGORIES.map((sub) => {
-                const Icon = sub.icon;
-                return (
-                  <div
-                    key={sub.id}
-                    className="bg-[#F6F8F6] rounded-2xl border border-[#D2E0D6] overflow-hidden flex flex-col justify-between group hover:shadow-md transition-all"
-                  >
-                    <div>
-                      <div className="relative h-48 w-full overflow-hidden">
-                        <Image
-                          src={sub.image}
-                          alt={sub.title}
-                          fill
-                          className="object-cover object-top group-hover:scale-105 transition-transform duration-500"
-                        />
-                        <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-[11px] font-bold px-2.5 py-1 rounded-lg shadow">
-                          {sub.numeral} {sub.title}
-                        </div>
-                      </div>
-
-                      <div className="p-5 flex flex-col gap-2">
-                        <div className="flex items-center gap-2 text-xs font-bold text-[#B48327]">
-                          <Icon className="w-4 h-4 shrink-0" />
-                          <span>{sub.subtitle}</span>
-                        </div>
-                        <h4 className="font-serif font-bold text-lg text-[#143D2B]">
-                          {sub.numeral} {sub.title}
-                        </h4>
-                        <p className="text-xs text-slate-600 leading-relaxed">
-                          {sub.desc}
-                        </p>
-                      </div>
-                    </div>
-
-                    <div className="px-5 pb-5">
-                      <Link
-                        href={sub.href}
-                        className="w-full bg-white hover:bg-[#143D2B] text-[#143D2B] hover:text-white border border-[#CADBD0] font-bold py-2.5 px-4 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
-                      >
-                        <span>{sub.cta}</span>
-                        <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
-                      </Link>
-                    </div>
+            {/* 02: Health & Medical Relief (8 Cols) */}
+            <div className="lg:col-span-8 bg-white rounded-3xl border border-[#CADBD0] shadow-sm p-6 sm:p-7 flex flex-col justify-between gap-5">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[#E5EDE7]">
+                <div className="flex items-center gap-3">
+                  <span className="w-9 h-9 rounded-xl bg-[#143D2B] text-white font-serif font-bold text-sm flex items-center justify-center shrink-0">
+                    02
+                  </span>
+                  <div>
+                    <span className="text-[11px] uppercase tracking-widest font-bold text-[#B48327] block">
+                      Primary Flagship Category
+                    </span>
+                    <h3 className="font-serif font-extrabold text-xl sm:text-2xl text-[#143D2B]">
+                      02. Health &amp; Medical Relief
+                    </h3>
                   </div>
-                );
-              })}
+                </div>
+
+                <Link
+                  href="/our-work/hospital"
+                  className="inline-flex items-center gap-1.5 bg-[#EDF2EE] hover:bg-[#DDE7E0] text-[#143D2B] border border-[#CADBD0] font-bold text-xs px-3.5 py-2 rounded-full transition-colors self-start sm:self-auto"
+                >
+                  <Building2 className="w-3.5 h-3.5 text-[#B48327]" />
+                  <span>(i) Hospital Featured Above</span>
+                </Link>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                {HEALTH_SUBCATEGORIES.map((sub) => {
+                  const Icon = sub.icon;
+                  return (
+                    <div
+                      key={sub.id}
+                      className="bg-[#F6F8F6] rounded-2xl border border-[#D2E0D6] overflow-hidden flex flex-col justify-between group hover:shadow-md transition-all"
+                    >
+                      <div>
+                        <div className="relative h-44 w-full overflow-hidden">
+                          <Image
+                            src={sub.image}
+                            alt={sub.title}
+                            fill
+                            className={`object-cover ${sub.imagePosition} group-hover:scale-105 transition-transform duration-500`}
+                          />
+                          <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-[11px] font-bold px-2.5 py-1 rounded-lg shadow">
+                            {sub.numeral} {sub.title}
+                          </div>
+                        </div>
+
+                        <div className="p-4 flex flex-col gap-1.5">
+                          <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#B48327]">
+                            <Icon className="w-3.5 h-3.5 shrink-0" />
+                            <span>{sub.subtitle}</span>
+                          </div>
+                          <h4 className="font-serif font-bold text-base text-[#143D2B]">
+                            {sub.numeral} {sub.title}
+                          </h4>
+                          <p className="text-xs text-slate-600 leading-relaxed">
+                            {sub.desc}
+                          </p>
+                        </div>
+                      </div>
+
+                      <div className="px-4 pb-4">
+                        <Link
+                          href={sub.href}
+                          className="w-full bg-white hover:bg-[#143D2B] text-[#143D2B] hover:text-white border border-[#CADBD0] font-bold py-2 px-4 rounded-xl text-xs transition-colors flex items-center justify-center gap-1.5 shadow-sm"
+                        >
+                          <span>{sub.cta}</span>
+                          <ArrowRight className="w-3.5 h-3.5 rtl:rotate-180" />
+                        </Link>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="pt-2 flex justify-end">
+                <Link
+                  href="/donate?project=2.%20Health"
+                  className="bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-sm transition-all inline-flex items-center gap-1.5"
+                >
+                  <Heart className="w-3.5 h-3.5 fill-white" />
+                  <span>Support Health Programs</span>
+                </Link>
+              </div>
             </div>
           </div>
 
-          {/* Categories 01, 03, 04, 05 in Clean 4-Column Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {CORE_CATEGORIES.map((cat) => (
+          {/* Bottom Row: 03 (Food & Ration), 04 (Animal Care), 05 (Environment) */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {REMAINING_CATEGORIES.map((cat) => (
               <div
                 key={cat.number}
                 className="bg-white rounded-2xl border border-[#CADBD0] overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 group"
@@ -169,14 +214,14 @@ export function CoreInitiativesCarousel() {
                       fill
                       className="object-cover group-hover:scale-105 transition-transform duration-500"
                     />
-                    <div className="absolute top-3 left-3 bg-white/95 text-[#143D2B] text-xs font-extrabold px-2.5 py-1 rounded-lg shadow">
+                    <div className="absolute top-3 left-3 bg-[#143D2B] text-white text-xs font-extrabold px-3 py-1 rounded-lg shadow">
                       {cat.number}
                     </div>
                   </div>
 
                   <div className="p-5 flex flex-col gap-2">
                     <h3 className="font-serif font-bold text-lg text-[#143D2B]">
-                      {cat.title}
+                      {cat.number}. {cat.title}
                     </h3>
                     <p className="text-xs text-slate-600 leading-relaxed">
                       {cat.desc}
@@ -184,7 +229,7 @@ export function CoreInitiativesCarousel() {
                   </div>
                 </div>
 
-                <div className="p-5 pt-0 flex flex-col gap-2">
+                <div className="p-5 pt-0">
                   <Link
                     href={cat.href}
                     className="w-full bg-[#143D2B] hover:bg-[#1D5C3E] text-white font-bold py-2.5 px-4 rounded-xl text-xs transition-all flex items-center justify-center gap-1.5"

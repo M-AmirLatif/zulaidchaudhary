@@ -44,12 +44,9 @@ export function RealPeopleStories() {
     <section className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white border-b border-slate-100">
       <div className="max-w-7xl mx-auto flex flex-col items-center">
         
-        {/* MTJ Exact Subtitle Pill */}
-        <div className="flex items-center gap-2 text-amber-600 font-bold text-xs uppercase tracking-widest mb-2">
-          <span className="w-8 h-[2px] bg-amber-500 inline-block" />
-          <span>Verified Patient Videos &amp; Stories of Hope</span>
-          <span className="w-8 h-[2px] bg-amber-500 inline-block" />
-        </div>
+        <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#B48327] mb-2">
+          Verified Patient Videos &amp; Stories of Hope
+        </span>
 
         <h2 className="font-serif font-extrabold text-2xl sm:text-4xl lg:text-[40px] text-slate-900 tracking-tight leading-tight text-center">
           Real People: Real Impact

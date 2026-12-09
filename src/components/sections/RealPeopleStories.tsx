@@ -29,7 +29,7 @@ const STORIES = [
     id: "story-3",
     title: "Trauma Recovery for Overburdened Cart Donkey",
     category: "Animal Welfare",
-    image: "/images/3rdimg.jpg",
+    image: "/images/programs/animal_welfare.jpg",
     video: null,
     desc: "Emergency roadside veterinary treatment for a working cart equine suffering deep harness lacerations and leg fracture near Shorkot bypass.",
     quote: "The animal received full splinting, antibiotics, and rest at our partner sanctuary.",

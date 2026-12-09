@@ -154,41 +154,52 @@ export default function HospitalPage() {
           </div>
         </div>
 
-        {/* Visual Dual Photo Showcase */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full">
-          <div className="relative h-64 sm:h-72 rounded-3xl overflow-hidden shadow-md border border-slate-200">
+        {/* Official Hospital Building Elevation Showcase */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 w-full items-stretch">
+          <div className="md:col-span-7 relative h-80 sm:h-[420px] rounded-3xl overflow-hidden shadow-md border border-slate-200 bg-slate-900">
             <Image
-              src="/images/programs/hospital_construction.jpg"
-              alt="ZCF General & Welfare Hospital Construction Site Shorkot"
+              src="/images/hospitalimg.jpg"
+              alt="ZCF - General and Welfare Hospital Architectural Elevation, Dabklan Road, Shorkot"
               fill
-              className="object-cover"
+              className="object-contain sm:object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent pointer-events-none" />
             <div className="absolute bottom-5 left-5 right-5 text-white">
               <span className="text-[11px] uppercase font-bold tracking-wider bg-white/20 backdrop-blur px-2.5 py-1 rounded-full inline-block mb-1.5">
                 Shorkot Healthcare Facility
               </span>
               <h3 className="text-lg sm:text-xl font-bold font-serif text-white">
-                ZCF - General and Welfare Hospital Groundwork
+                ZCF - General and Welfare Hospital Elevation
               </h3>
             </div>
           </div>
 
-          <div className="relative h-64 sm:h-72 rounded-3xl overflow-hidden shadow-md border border-slate-200">
-            <Image
-              src="/images/3rdimg.jpg"
-              alt="Hospital Groundwork & Vision"
-              fill
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />
-            <div className="absolute bottom-5 left-5 right-5 text-white">
-              <span className="text-[11px] uppercase font-bold tracking-wider bg-white/20 backdrop-blur px-2.5 py-1 rounded-full inline-block mb-1.5">
-                Dabklan Road Site
+          <div className="md:col-span-5 bg-white rounded-3xl border border-emerald-200 p-6 sm:p-8 shadow-sm flex flex-col justify-between gap-4">
+            <div className="flex flex-col gap-3">
+              <span className="text-[11px] uppercase font-bold tracking-wider bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full self-start">
+                Dabklan Road Permanent Site
               </span>
-              <h3 className="text-lg sm:text-xl font-bold font-serif text-white">
+              <h3 className="text-xl sm:text-2xl font-bold font-serif text-primary-900">
                 Under Active Construction in Tehsil Shorkot
               </h3>
+              <p className="text-xs sm:text-sm text-charcoal-muted leading-relaxed">
+                Located opposite Govt Primary School, Dabklan Road, Tehsil Shorkot, District Jhang. Designed as a multi-floor charitable clinical center for zero-fee emergency, surgical, and outpatient care.
+              </p>
+            </div>
+
+            <div className="bg-surface-cream rounded-2xl p-4 border border-zinc-200 flex flex-col gap-2 text-xs">
+              <div className="flex justify-between">
+                <span className="text-zinc-500">Supervising Physicians:</span>
+                <span className="font-bold text-primary-900 text-right">Dr. Khalid &amp; Dr. Zahid Abbas</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-zinc-500">Helpline:</span>
+                <span className="font-mono font-bold text-emerald-700">0302-1102682</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-zinc-500">WhatsApp / JazzCash:</span>
+                <span className="font-mono font-bold text-[#005972]">0301-6242067</span>
+              </div>
             </div>
           </div>
         </div>

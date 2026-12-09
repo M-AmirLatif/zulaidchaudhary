@@ -48,7 +48,7 @@ const INITIATIVES = [
     title: "ZCF - General and Welfare Hospital",
     desc: "Actively constructing ZCF - General and Welfare Hospital opposite Govt Primary School, Dabklan Road, Tehsil Shorkot for zero-fee care.",
     icon: "🏗️",
-    image: "/images/programs/hospital_construction.jpg",
+    image: "/images/hospitalimg.jpg",
     href: "/our-work/hospital",
     accent: "bg-sky-50 text-[#009ee2] border-sky-200",
     btnColor: "bg-[#009ee2] hover:bg-[#0085be]",

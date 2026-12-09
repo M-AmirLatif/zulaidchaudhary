@@ -652,7 +652,7 @@ export const mockArticles: ArticleRecord[] = [
     excerpt: "Cart donkeys and draught horses endure immense physical strain on urban roads. Why animal welfare is an integral component of civil compassion.",
     content: `In bustling fruit markets and industrial fringes, thousands of draught equines carry excessive loads under grueling weather conditions. Most receive minimal veterinary inspection and suffer untreated harness wounds.\n\nOur animal rescue and mobile veterinary initiatives target preventative care: free wound dressing, harness education, hydration troughs, and emergency rescue for hit-and-run victims. Compassion for voiceless animals reflects the moral temperature of any society.`,
     readTime: "4 min read",
-    featuredImage: "/images/3rdimg.jpg",
+    featuredImage: "/images/programs/animal_welfare.jpg",
     tags: ["Animal Welfare", "Equine Care", "Founder Column"],
     status: "PUBLISHED",
     publishedAt: "2026-11-16T15:30:00Z",

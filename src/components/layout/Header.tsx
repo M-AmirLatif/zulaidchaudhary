@@ -166,13 +166,6 @@ export function Header() {
             </div>
 
             <Link
-              href="/projects"
-              className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
-            >
-              Projects
-            </Link>
-
-            <Link
               href="/get-involved"
               className="hover:text-[#0B462B] transition-colors whitespace-nowrap"
             >
@@ -300,14 +293,6 @@ export function Header() {
                 </div>
               )}
             </div>
-
-            <Link
-              href="/projects"
-              onClick={() => setMobileMenuOpen(false)}
-              className="px-3.5 py-2 rounded-lg hover:bg-slate-100 text-slate-800 font-semibold"
-            >
-              Projects
-            </Link>
 
             <Link
               href="/get-involved"

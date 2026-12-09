@@ -48,8 +48,8 @@ const HERO_SLIDES = [
     titleEn: "Real Ground Impact, 100% Verified Records",
     subtitleEn:
       "Zero administrative inflation. Direct pharmacy subsidies, ethical healthcare, and community empowerment with complete digital transparency.",
-    primaryCtaText: "Explore Projects",
-    primaryCtaLink: "/projects",
+    primaryCtaText: "Explore Programs",
+    primaryCtaLink: "/our-work",
   },
 ];
 
@@ -179,10 +179,10 @@ export function Hero() {
                 <span>{current.primaryCtaText}</span>
               </Link>
               <Link
-                href="/projects"
+                href="/our-work"
                 className="bg-white hover:bg-[#EDF2EE] border border-[#C2D4C8] text-[#143D2B] font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all text-sm"
               >
-                View Live Projects
+                Explore Programs
               </Link>
             </div>
           </div>

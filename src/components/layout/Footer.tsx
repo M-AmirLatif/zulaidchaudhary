@@ -35,7 +35,7 @@ export function Footer() {
             </Link>
 
             <p className="text-xs text-slate-600 leading-relaxed font-sans">
-              An emerging international humanitarian organization founded by Zulaid Chaudhary, dedicated to free surgical healthcare access, construction of ZCF - General and Welfare Hospital in Shorkot, community relief across District Jhang, working animal equine care, and lawful human rights advocacy.
+              An emerging international humanitarian organization founded by Zulaid Chaudhary, dedicated to free surgical healthcare access, construction of ZCF - General and Welfare Hospital in Shorkot, food security across District Jhang, animal welfare &amp; protection, climate action, and lawful human rights advocacy.
             </p>
 
             {/* Founder Official Contact & JazzCash Quick Strip */}
@@ -57,23 +57,6 @@ export function Footer() {
                   JazzCash: 0301-6242067 (Zulaid Chaudhary)
                 </span>
               </div>
-            </div>
-
-            {/* Live Case & Application Tracking Quick CTA */}
-            <div className="mt-2 p-3 rounded-2xl bg-white border border-[#CADBD0] shadow-sm flex items-center justify-between gap-3">
-              <div className="flex items-center gap-2.5">
-                <Search className="w-4 h-4 text-[#143D2B] shrink-0" />
-                <div className="flex flex-col">
-                  <span className="text-xs font-bold text-slate-900">Track Case or Application</span>
-                  <span className="text-[10px] text-slate-500">Real-time status across all foundation modules</span>
-                </div>
-              </div>
-              <Link
-                href="/track"
-                className="px-3.5 py-1.5 rounded-full bg-[#143D2B] text-white font-bold text-xs hover:bg-[#1D5C3E] transition-colors whitespace-nowrap shadow-sm"
-              >
-                Track Now
-              </Link>
             </div>
 
             {/* Founder Social Media Circular Links */}
@@ -181,6 +164,23 @@ export function Footer() {
                   <span>Volunteer Code of Conduct</span>
                 </Link>
               </div>
+
+              {/* Live Case & Application Tracking Quick CTA */}
+              <div className="mt-2 p-3 rounded-2xl bg-white border border-[#CADBD0] shadow-sm flex items-center justify-between gap-3">
+                <div className="flex items-center gap-2">
+                  <Search className="w-4 h-4 text-[#143D2B] shrink-0" />
+                  <div className="flex flex-col">
+                    <span className="text-xs font-bold text-slate-900">Track Case / Request</span>
+                    <span className="text-[10px] text-slate-500">Real-time foundation status</span>
+                  </div>
+                </div>
+                <Link
+                  href="/track"
+                  className="px-3 py-1.5 rounded-full bg-[#143D2B] text-white font-bold text-[11px] hover:bg-[#1D5C3E] transition-colors whitespace-nowrap shadow-sm"
+                >
+                  Track Now
+                </Link>
+              </div>
             </div>
           </div>
 
@@ -257,6 +257,14 @@ export function Footer() {
               <li><Link href="/track" className="hover:text-[#143D2B] transition-colors">Status Tracker</Link></li>
               <li><Link href="/contact" className="hover:text-[#143D2B] transition-colors">Contact &amp; Complaints</Link></li>
             </ul>
+            <div className="pt-2">
+              <Link
+                href="/donate"
+                className="inline-flex items-center justify-center w-full bg-[#B48327] hover:bg-[#9A6E1C] text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-sm transition-colors"
+              >
+                Donate Now
+              </Link>
+            </div>
           </div>
 
         </div>

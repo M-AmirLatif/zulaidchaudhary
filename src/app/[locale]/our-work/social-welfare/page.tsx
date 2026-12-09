@@ -20,27 +20,27 @@ import {
 const AID_PROGRAMS = [
   {
     icon: "🌾",
-    title: "Monthly Family Ration Packs",
+    title: "Food & Ration Distribution",
     badge: "Food Security",
-    desc: "Comprehensive monthly ration parcels containing certified flour (atta), basmati rice, cooking oil, lentils (daal), sugar, tea, and dry milk for deserving widow-led families.",
+    desc: "Organized food and ration distribution reaching deserving households with essential staple supplies in a dignified, transparent manner.",
   },
   {
-    icon: "💊",
-    title: "Chronic Medicine & Pharmacy Pool",
-    badge: "Healthcare Relief",
-    desc: "Direct pharmacy subsidies for seniors and chronically ill patients requiring monthly insulin, cardiovascular hypertension medicines, and asthma inhalers.",
+    icon: "📦",
+    title: "Monthly Family Ration Packages",
+    badge: "Monthly Relief",
+    desc: "Structured monthly family ration packages designed to help low-income households meet their core daily nutritional needs.",
   },
   {
-    icon: "❄️",
-    title: "Winter Relief & Warm Blankets",
-    badge: "Seasonal Aid",
-    desc: "Distributing warm quilts, blankets, thermal shawls, and dry firewood to vulnerable families living in uninsulated dwellings across harsh winter regions.",
+    icon: "🏠",
+    title: "Humanitarian Support for Poor Families",
+    badge: "Family Assistance",
+    desc: "Direct humanitarian support for poor families facing severe economic hardship, prioritized through verified community need assessments.",
   },
   {
     icon: "🤝",
-    title: "Emergency Hardship Grants",
-    badge: "Direct Support",
-    desc: "One-time verified financial assistance to protect families from eviction, sudden parental bereavement, or loss of livelihood.",
+    title: "Support for Widowed Mothers & Vulnerable Communities",
+    badge: "Vulnerable Outreach",
+    desc: "Dedicated assistance focused on widowed mothers and vulnerable communities so essential food and humanitarian relief reaches them reliably.",
   },
 ];
 
@@ -223,7 +223,7 @@ export default function SocialWelfarePage() {
                   Fund a Month of Nutrition for Deserving Children
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-300 max-w-lg leading-relaxed">
-                  Every food ration parcel and prescription medicine package is tracked with receipts and direct recipient verification.
+                  Every food and ration distribution package is tracked with clear allocation records and direct recipient verification.
                 </p>
               </div>
 
@@ -232,7 +232,7 @@ export default function SocialWelfarePage() {
                 className="bg-[#DC2626] hover:bg-[#B91C1C] text-white font-bold px-8 py-3.5 rounded-full text-xs sm:text-sm shadow-xl transition-all hover:scale-105 whitespace-nowrap flex items-center gap-2"
               >
                 <Heart className="w-4 h-4 fill-white" />
-                <span>Donate Food & Medicine</span>
+                <span>Donate for Food &amp; Ration</span>
               </Link>
             </div>
           </div>

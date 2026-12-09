@@ -18,31 +18,45 @@ import {
 
 const ECO_PROJECTS = [
   {
+    icon: "🌍",
+    title: "Climate Change Awareness",
+    badge: "Awareness",
+    desc: "Public education and community awareness initiatives highlighting climate resilience, sustainable habits, and local environmental responsibility.",
+    metrics: "Community Education & Outreach",
+  },
+  {
     icon: "🌱",
-    title: "Tree Plantation Campaigns & Climate Change Awareness",
-    badge: "Climate Resilience",
-    desc: "Planting native trees (Neem, Peepal, Shisham, Moringa) and conducting climate change awareness sessions in urban heat-islands and rural perimeters to combat smog and restore biodiversity.",
-    metrics: "Native Sapling & Awareness Drives",
+    title: "Tree Plantation Campaigns",
+    badge: "Afforestation",
+    desc: "Organized tree plantation campaigns in local neighborhoods, roadsides, and shared community spaces to expand green cover.",
+    metrics: "Community Tree Plantation Drives",
+  },
+  {
+    icon: "✨",
+    title: "Clean Environment Initiatives",
+    badge: "Clean Environment",
+    desc: "Clean environment initiatives focused on neighborhood cleanliness, waste awareness, and healthier public surroundings.",
+    metrics: "Clean Neighborhood Drives",
   },
   {
     icon: "💧",
-    title: "Clean Drinking Water Projects & Water Conservation",
-    badge: "Clean Water Access",
-    desc: "Installing solar-powered deep bore water filtration systems and promoting community water conservation in drought-affected and arsenic-heavy rural areas.",
-    metrics: "Clean Potable Water for Communities",
+    title: "Clean Drinking Water Projects",
+    badge: "Clean Water",
+    desc: "Clean drinking water projects aimed at providing safe, accessible potable water for underserved families and communities.",
+    metrics: "Safe Drinking Water Access",
   },
   {
-    icon: "🚯",
-    title: "Clean Environment Initiatives & Waste Reduction",
-    badge: "Zero Waste Stewardship",
-    desc: "Community clean-up drives, cloth bag distributions, and plastic waste reduction initiatives to keep neighborhoods, canals, and agricultural land clean.",
-    metrics: "Community-Led Clean Drives",
+    icon: "🚰",
+    title: "Water Conservation",
+    badge: "Conservation",
+    desc: "Promoting practical water conservation practices and responsible community water stewardship to protect local water resources.",
+    metrics: "Water Stewardship Programs",
   },
   {
     icon: "⚖️",
-    title: "Environmental Advocacy & Habitat Protection",
-    badge: "Policy & Ecosystems",
-    desc: "Peaceful environmental advocacy for sustainable land and water stewardship, alongside preserving indigenous tree canopies and local wildlife habitats.",
+    title: "Environmental Advocacy",
+    badge: "Advocacy",
+    desc: "Peaceful environmental advocacy encouraging sustainable policies, resource protection, and collective care for the natural environment.",
     metrics: "Environmental Stewardship Advocacy",
   },
 ];
@@ -189,7 +203,7 @@ export default function EnvironmentPage() {
         {/* 3. Tab 1: Ecological Initiatives */}
         {activeTab === "programs" && (
           <div className="flex flex-col gap-10 animate-in fade-in">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
               {ECO_PROJECTS.map((p) => (
                 <div
                   key={p.title}

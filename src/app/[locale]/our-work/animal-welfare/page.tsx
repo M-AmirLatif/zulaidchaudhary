@@ -18,31 +18,31 @@ import {
 
 const RESCUE_TYPES = [
   {
-    id: "stray_animals",
-    title: "Stray Dogs & Street Cats Care",
-    badge: "Urban Companion Animals",
-    desc: "Emergency trauma response for hit-and-run victims, mass street animal feeding, wound dressing, anti-rabies vaccination, and compassionate community shelter.",
-    icon: "🐕",
+    id: "animal_healthcare_vet",
+    title: "Animal Healthcare & Veterinary Services",
+    badge: "Healthcare & Veterinary",
+    desc: "Providing essential animal healthcare, clinical checkups, wound care, and veterinary services for injured and sick animals.",
+    icon: "🩺",
   },
   {
-    id: "equine_welfare",
-    title: "Equine & Working Draught Animals",
-    badge: "Donkeys & Cart Horses",
-    desc: "Targeting the thousands of overburdened cart donkeys and working horses in wholesale markets with free veterinary inspection, hoof trimming, wound treatments, and harness welfare.",
-    icon: "🐎",
+    id: "rescue_rehabilitation",
+    title: "Rescue & Rehabilitation of Injured Animals",
+    badge: "Rescue & Recovery",
+    desc: "Coordinated rescue and rehabilitation of injured animals, ensuring safe recovery, medical treatment, and compassionate care.",
+    icon: "🐾",
   },
   {
-    id: "wildlife_birds",
-    title: "Wildlife & Avian Rescue",
-    badge: "Birds & Native Fauna",
-    desc: "Rescuing black kites, raptors, and migratory birds injured by chemical kite string or power line entanglements, rehabilitating and releasing them back into natural habitats.",
-    icon: "🦅",
+    id: "cruelty_protection",
+    title: "Protection Against Animal Cruelty",
+    badge: "Anti-Cruelty Protection",
+    desc: "Taking peaceful, lawful action for protection against animal cruelty, neglect, and abuse through community reporting and field follow-up.",
+    icon: "🛡️",
   },
   {
-    id: "anti_cruelty",
-    title: "Cruelty Reporting & Anti-Poaching",
-    badge: "Advocacy & Lawful Protection",
-    desc: "Investigating severe animal abuse cases, raising legal awareness against dog fighting and illegal hunting, and partnering with certified animal welfare authorities.",
+    id: "animal_rights_advocacy",
+    title: "Animal Rights Advocacy",
+    badge: "Rights & Awareness",
+    desc: "Promoting animal rights advocacy, humane treatment standards, and public awareness to build a compassionate society for all living beings.",
     icon: "⚖️",
   },
 ];
@@ -182,13 +182,13 @@ export default function AnimalWelfarePage() {
                 Ground Care
               </span>
               <h3 className="text-lg sm:text-xl font-bold font-serif text-white">
-                Equine & Street Stray Rescue Services
+                Rescue &amp; Rehabilitation of Injured Animals
               </h3>
             </div>
           </div>
         </div>
 
-        {/* 4 Dedicated Rescue Types Grid */}
+        {/* 4 Core Pillars Grid (Matched to Program Description) */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {RESCUE_TYPES.map((type) => (
             <div
@@ -213,35 +213,6 @@ export default function AnimalWelfarePage() {
               </p>
             </div>
           ))}
-        </div>
-
-        {/* Documented Animal Rescue Case Story (Moved from Homepage) */}
-        <div className="bg-white rounded-3xl border border-[#CADBD0] shadow-md overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch">
-          <div className="md:col-span-5 relative min-h-[260px]">
-            <Image
-              src="/images/programs/animal_welfare.jpg"
-              alt="Trauma Recovery for Overburdened Cart Donkey"
-              fill
-              className="object-cover"
-            />
-            <div className="absolute top-4 left-4 bg-[#143D2B] text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
-              Verified Rescue Log #0042
-            </div>
-          </div>
-          <div className="md:col-span-7 p-6 sm:p-8 flex flex-col justify-center gap-3">
-            <span className="text-xs font-bold uppercase tracking-wider text-[#B48327]">
-              Field Animal Care Case Record
-            </span>
-            <h3 className="font-serif font-bold text-xl sm:text-2xl text-[#143D2B]">
-              Trauma Recovery for Overburdened Cart Donkey
-            </h3>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              Emergency roadside veterinary treatment for a working cart equine suffering deep harness lacerations and leg fracture near Shorkot bypass.
-            </p>
-            <blockquote className="text-xs sm:text-sm italic text-slate-700 bg-[#F6F8F6] border-s-4 border-[#1D5C3E] p-3.5 rounded-e-xl">
-              &ldquo;The animal received full splinting, antibiotics, and rest at our partner sanctuary.&rdquo;
-            </blockquote>
-          </div>
         </div>
 
         {/* Interactive Rescue Action: Report an Injured Animal & Track Rescue */}
